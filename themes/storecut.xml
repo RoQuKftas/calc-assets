@@ -10,7 +10,7 @@
 <meta content='A free calculator for App Store and Google Play fees: what a paid app, in-app purchase or subscription nets in each storefront and payment route, with the official rate, its source and the date it took effect.' name='description'/>
 <meta content='#2f3fd0' name='theme-color'/>
 <b:skin><![CDATA[/* Stylesheet lives in https://roqukftas.github.io/calc-assets/storecut/style.css — see the <link> below. */]]></b:skin>
-<link href='https://roqukftas.github.io/calc-assets/storecut/style.css?v=4484ede5' rel='stylesheet'/>
+<link href='https://roqukftas.github.io/calc-assets/storecut/style.css?v=1cdd19f5' rel='stylesheet'/>
 </head>
 <body>
 
@@ -70,6 +70,6 @@
     </div>
   </div>
 </footer>
-<script src='https://roqukftas.github.io/calc-assets/storecut/app.js?v=4484ede5' defer='defer'></script>
+<script src='https://roqukftas.github.io/calc-assets/storecut/app.js?v=1cdd19f5' defer='defer'></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <meta content='#0f5c6b' name='theme-color'/>
 <script type='application/ld+json'>{"@context": "https://schema.org", "@type": "Organization", "@id": "https://dutycut.blogspot.com/#organization", "name": "DutyCut", "url": "https://dutycut.blogspot.com/", "logo": "https://dutycut.blogspot.com/favicon.ico", "email": "zaqswdekuhvca+importduty@gmail.com", "description": "An independent, single-author reference for de minimis thresholds, duty, VAT/GST and carrier advance fees on low-value imports, with every rate tied to its government source and effective date.", "knowsAbout": ["customs duty", "de minimis thresholds", "import VAT", "carrier duty-advance fees", "landed cost"]}</script>
 <b:skin><![CDATA[/* Stylesheet lives in https://roqukftas.github.io/calc-assets/dutycut/style.css — see the <link> below. */]]></b:skin>
-<link href='https://roqukftas.github.io/calc-assets/dutycut/style.css?v=dc5a1f4b' rel='stylesheet'/>
+<link href='https://roqukftas.github.io/calc-assets/dutycut/style.css?v=aa533050' rel='stylesheet'/>
 </head>
 <body>
 
@@ -72,6 +72,6 @@
   </div>
   <p class='wrap foot-network'>More calculators by the same maker: <a href="https://storecut.blogspot.com" rel="noopener">StoreCut</a> · <a href="https://payoutmath.netlify.app" rel="noopener">PayoutMath</a> · <a href="https://roqukftas.github.io/kaithorne/" rel="noopener">Kai Thorne</a> · PlateCut <span class="muted">(not yet published)</span>.</p>
 </footer>
-<script src='https://roqukftas.github.io/calc-assets/dutycut/app.js?v=dc5a1f4b' defer='defer'></script>
+<script src='https://roqukftas.github.io/calc-assets/dutycut/app.js?v=aa533050' defer='defer'></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <meta content='A free calculator for restaurant delivery commissions: what DoorDash, Uber Eats, Grubhub, Deliveroo and Just Eat keep, what lands in your account, and the menu price that covers it. Official rates, sources and dates.' name='description'/>
 <meta content='#b83a2a' name='theme-color'/>
 <b:skin><![CDATA[/* Stylesheet lives in https://roqukftas.github.io/calc-assets/platecut/style.css — see the <link> below. */]]></b:skin>
-<link href='https://roqukftas.github.io/calc-assets/platecut/style.css?v=648d834e' rel='stylesheet'/>
+<link href='https://roqukftas.github.io/calc-assets/platecut/style.css?v=4df4a07d' rel='stylesheet'/>
 </head>
 <body>
 
@@ -70,6 +70,6 @@
     </div>
   </div>
 </footer>
-<script src='https://roqukftas.github.io/calc-assets/platecut/app.js?v=648d834e' defer='defer'></script>
+<script src='https://roqukftas.github.io/calc-assets/platecut/app.js?v=4df4a07d' defer='defer'></script>
 </body>
 </html>
