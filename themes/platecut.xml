@@ -10,17 +10,17 @@
 <meta content='A free calculator for restaurant delivery commissions: what DoorDash, Uber Eats, Grubhub, Deliveroo and Just Eat keep, what lands in your account, and the menu price that covers it. Official rates, sources and dates.' name='description'/>
 <meta content='#b83a2a' name='theme-color'/>
 <b:skin><![CDATA[/* Stylesheet lives in https://roqukftas.github.io/calc-assets/platecut/style.css — see the <link> below. */]]></b:skin>
-<link href='https://roqukftas.github.io/calc-assets/platecut/style.css?v=4df4a07d' rel='stylesheet'/>
+<link href='https://roqukftas.github.io/calc-assets/platecut/style.css?v=d90d5d8f' rel='stylesheet'/>
 </head>
 <body>
 
 <header class='site-header'>
   <div class='wrap header-inner'>
-    <a class='brand' href='https://platecut.blogspot.com/' aria-label='PlateCut home'>
+    <a class='brand' href='https://platecut.blogspot.com/p/calculator.html' aria-label='PlateCut home'>
       <svg width='26' height='26' viewBox='0 0 24 24' aria-hidden='true'><rect x='1' y='1' width='22' height='22' rx='6' fill='#b83a2a'/><path d='M4.5 12.5h15' stroke='#fff' stroke-width='2' stroke-linecap='round'/><path d='M7 17a5.2 5.2 0 0 1 10 0z' fill='#fff'/><circle cx='9.4' cy='7.4' r='1.4' fill='#fff'/><circle cx='14.6' cy='7.4' r='1.4' fill='#fff'/></svg>
       <span>PlateCut</span>
     </a>
-    <nav class='site-nav' aria-label='Main'><a href='https://platecut.blogspot.com/'>Calculator</a><a href='https://platecut.blogspot.com/platforms/'>Platforms</a><a href='https://platecut.blogspot.com/fee-caps/'>Fee caps</a><a href='https://platecut.blogspot.com/markup/'>Menu markup</a><a href='https://platecut.blogspot.com/compare/'>Compare</a><a href='https://platecut.blogspot.com/method/'>Method</a></nav>
+    <nav class='site-nav' aria-label='Main'><a href='https://platecut.blogspot.com/p/calculator.html'>Calculator</a><a href='https://platecut.blogspot.com/p/delivery-platforms-and-their-commission.html'>Platforms</a><a href='https://platecut.blogspot.com/p/us-city-delivery-fee-caps-8-cities.html'>Fee caps</a><a href='https://platecut.blogspot.com/p/delivery-app-menu-markup-what-to-charge.html'>Menu markup</a><a href='https://platecut.blogspot.com/p/doordash-vs-uber-eats-vs-grubhub.html'>Compare</a><a href='https://platecut.blogspot.com/p/method-how-the-rates-are-sourced-and.html'>Method</a></nav>
   </div>
 </header>
 <main id='main'>
@@ -32,7 +32,7 @@
             <p class='eyebrow'>PlateCut</p>
             <h1>Every page on this site</h1>
             <p class='lede'>What delivery apps take from a restaurant — plan by plan, city by city.</p>
-            <p class='sub'>Start with the <a href='https://platecut.blogspot.com/'>calculator</a>, or jump to a
+            <p class='sub'>Start with the <a href='https://platecut.blogspot.com/p/calculator.html'>calculator</a>, or jump to a
             platform, a plan or a city below. Every rate carries its source and its date.</p>
           </section>
           <section class='wrap'>
@@ -62,14 +62,14 @@
     </div>
     <div>
       <p class='foot-head'>Pages</p>
-      <ul><li><a href='https://platecut.blogspot.com/'>Calculator</a></li><li><a href='https://platecut.blogspot.com/platforms/'>All platforms</a></li><li><a href='https://platecut.blogspot.com/fee-caps/'>City fee caps</a></li><li><a href='https://platecut.blogspot.com/markup/'>Menu markup</a></li><li><a href='https://platecut.blogspot.com/compare/'>Compare platforms</a></li></ul>
+      <ul><li><a href='https://platecut.blogspot.com/p/calculator.html'>Calculator</a></li><li><a href='https://platecut.blogspot.com/p/delivery-platforms-and-their-commission.html'>All platforms</a></li><li><a href='https://platecut.blogspot.com/p/us-city-delivery-fee-caps-8-cities.html'>City fee caps</a></li><li><a href='https://platecut.blogspot.com/p/delivery-app-menu-markup-what-to-charge.html'>Menu markup</a></li><li><a href='https://platecut.blogspot.com/p/doordash-vs-uber-eats-vs-grubhub.html'>Compare platforms</a></li></ul>
     </div>
     <div>
       <p class='foot-head'>About the data</p>
-      <ul><li><a href='https://platecut.blogspot.com/method/'>Method and sources</a></li><li><a href='https://platecut.blogspot.com/about/'>About</a></li><li><a href='https://platecut.blogspot.com/contact/'>Contact</a></li><li><a href='https://platecut.blogspot.com/privacy/'>Privacy</a></li><li><a href='https://platecut.blogspot.com/terms/'>Terms</a></li></ul>
+      <ul><li><a href='https://platecut.blogspot.com/p/method-how-the-rates-are-sourced-and.html'>Method and sources</a></li><li><a href='https://platecut.blogspot.com/p/about-platecut.html'>About</a></li><li><a href='https://platecut.blogspot.com/p/contact.html'>Contact</a></li><li><a href='https://platecut.blogspot.com/p/privacy.html'>Privacy</a></li><li><a href='https://platecut.blogspot.com/p/terms-of-use.html'>Terms</a></li></ul>
     </div>
   </div>
 </footer>
-<script src='https://roqukftas.github.io/calc-assets/platecut/app.js?v=4df4a07d' defer='defer'></script>
+<script src='https://roqukftas.github.io/calc-assets/platecut/app.js?v=d90d5d8f' defer='defer'></script>
 </body>
 </html>

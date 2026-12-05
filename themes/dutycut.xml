@@ -10,17 +10,17 @@
 <meta content='#0f5c6b' name='theme-color'/>
 <script type='application/ld+json'>{"@context": "https://schema.org", "@type": "Organization", "@id": "https://dutycut.blogspot.com/#organization", "name": "DutyCut", "url": "https://dutycut.blogspot.com/", "logo": "https://dutycut.blogspot.com/favicon.ico", "email": "zaqswdekuhvca+importduty@gmail.com", "description": "An independent, single-author reference for de minimis thresholds, duty, VAT/GST and carrier advance fees on low-value imports, with every rate tied to its government source and effective date.", "knowsAbout": ["customs duty", "de minimis thresholds", "import VAT", "carrier duty-advance fees", "landed cost"]}</script>
 <b:skin><![CDATA[/* Stylesheet lives in https://roqukftas.github.io/calc-assets/dutycut/style.css — see the <link> below. */]]></b:skin>
-<link href='https://roqukftas.github.io/calc-assets/dutycut/style.css?v=aa533050' rel='stylesheet'/>
+<link href='https://roqukftas.github.io/calc-assets/dutycut/style.css?v=1df5c831' rel='stylesheet'/>
 </head>
 <body>
 
 <header class='site-header'>
   <div class='wrap header-inner'>
-    <a class='brand' href='https://dutycut.blogspot.com/' aria-label='DutyCut home'>
+    <a class='brand' href='https://dutycut.blogspot.com/p/calculator.html' aria-label='DutyCut home'>
       <svg width='26' height='26' viewBox='0 0 24 24' aria-hidden='true'><rect x='1' y='1' width='22' height='22' rx='6' fill='#0f5c6b'/><path d='M9.2 8.4h6.4l1.6 3.2v5.6H5.6v-5.6z' fill='#fff'/><path d='M9.6 13.2h4.8' stroke='#0f5c6b' stroke-width='1.3' stroke-linecap='round'/><path d='M8 17.4h8' stroke='#fff' stroke-width='1.4' stroke-linecap='round'/></svg>
       <span>DutyCut</span>
     </a>
-    <nav class='site-nav' aria-label='Main'><a href='https://dutycut.blogspot.com/'>Calculator</a><a href='https://dutycut.blogspot.com/countries/'>Countries</a><a href='https://dutycut.blogspot.com/corridors/'>Corridors</a><a href='https://dutycut.blogspot.com/fees/'>Fees</a><a href='https://dutycut.blogspot.com/items/'>Items</a><a href='https://dutycut.blogspot.com/compare/'>Compare</a><a href='https://dutycut.blogspot.com/jumps/'>Lines</a><a href='https://dutycut.blogspot.com/decide/'>Decisions</a><a href='https://dutycut.blogspot.com/method/'>Method</a></nav>
+    <nav class='site-nav' aria-label='Main'><a href='https://dutycut.blogspot.com/p/calculator.html'>Calculator</a><a href='https://dutycut.blogspot.com/p/de-minimis-thresholds-by-country-2026.html'>Countries</a><a href='https://dutycut.blogspot.com/p/import-corridors-china-the-us-and-the.html'>Corridors</a><a href='https://dutycut.blogspot.com/p/carrier-advance-fees-and-customs-entry.html'>Fees</a><a href='https://dutycut.blogspot.com/p/import-duty-by-item-category-what-loses.html'>Items</a><a href='https://dutycut.blogspot.com/p/de-minimis-thresholds-side-by-side-2026.html'>Compare</a><a href='https://dutycut.blogspot.com/2026/12/every-de-minimis-line-priced-either-side.html'>Lines</a><a href='https://dutycut.blogspot.com/p/should-i-split-bundle-or-pay-at-checkout.html'>Decisions</a><a href='https://dutycut.blogspot.com/p/method-and-sources-how-every-figure-is.html'>Method</a></nav>
   </div>
 </header>
 <main id='main'>
@@ -32,7 +32,7 @@
             <p class='eyebrow'>DutyCut</p>
             <h1>Every page on this site</h1>
             <p class='lede'>What a parcel costs beyond the goods — country by country, dated.</p>
-            <p class='sub'>Start with the <a href='https://dutycut.blogspot.com/'>calculator</a>, or jump to a
+            <p class='sub'>Start with the <a href='https://dutycut.blogspot.com/p/calculator.html'>calculator</a>, or jump to a
             destination, a corridor or a fee below. Every threshold carries its source and
             its date.</p>
           </section>
@@ -63,15 +63,15 @@
     </div>
     <div>
       <p class='foot-head'>Pages</p>
-      <ul><li><a href='https://dutycut.blogspot.com/'>Calculator</a></li><li><a href='https://dutycut.blogspot.com/countries/'>All destinations</a></li><li><a href='https://dutycut.blogspot.com/corridors/'>Corridors</a></li><li><a href='https://dutycut.blogspot.com/fees/'>Carrier and entry fees</a></li><li><a href='https://dutycut.blogspot.com/items/'>Item categories</a></li></ul>
+      <ul><li><a href='https://dutycut.blogspot.com/p/calculator.html'>Calculator</a></li><li><a href='https://dutycut.blogspot.com/p/de-minimis-thresholds-by-country-2026.html'>All destinations</a></li><li><a href='https://dutycut.blogspot.com/p/import-corridors-china-the-us-and-the.html'>Corridors</a></li><li><a href='https://dutycut.blogspot.com/p/carrier-advance-fees-and-customs-entry.html'>Carrier and entry fees</a></li><li><a href='https://dutycut.blogspot.com/p/import-duty-by-item-category-what-loses.html'>Item categories</a></li></ul>
     </div>
     <div>
       <p class='foot-head'>About the data</p>
-      <ul><li><a href='https://dutycut.blogspot.com/method/'>Method and sources</a></li><li><a href='https://dutycut.blogspot.com/timeline/'>What changed</a></li><li><a href='https://dutycut.blogspot.com/about/'>About</a></li><li><a href='https://dutycut.blogspot.com/contact/'>Contact</a></li><li><a href='https://dutycut.blogspot.com/privacy/'>Privacy</a></li><li><a href='https://dutycut.blogspot.com/terms/'>Terms</a></li><li><a href='https://dutycut.blogspot.com/jumps/'>Where the cost jumps</a></li><li><a href='https://dutycut.blogspot.com/decide/'>Decisions</a></li></ul>
+      <ul><li><a href='https://dutycut.blogspot.com/p/method-and-sources-how-every-figure-is.html'>Method and sources</a></li><li><a href='https://dutycut.blogspot.com/p/import-rule-changes-2020-2029-the-de.html'>What changed</a></li><li><a href='https://dutycut.blogspot.com/p/about-dutycut.html'>About</a></li><li><a href='https://dutycut.blogspot.com/p/contact-dutycut.html'>Contact</a></li><li><a href='https://dutycut.blogspot.com/p/privacy.html'>Privacy</a></li><li><a href='https://dutycut.blogspot.com/p/terms.html'>Terms</a></li><li><a href='https://dutycut.blogspot.com/2026/12/every-de-minimis-line-priced-either-side.html'>Where the cost jumps</a></li><li><a href='https://dutycut.blogspot.com/p/should-i-split-bundle-or-pay-at-checkout.html'>Decisions</a></li></ul>
     </div>
   </div>
   <p class='wrap foot-network'>More calculators by the same maker: <a href="https://storecut.blogspot.com" rel="noopener">StoreCut</a> · <a href="https://payoutmath.netlify.app" rel="noopener">PayoutMath</a> · <a href="https://roqukftas.github.io/kaithorne/" rel="noopener">Kai Thorne</a> · PlateCut <span class="muted">(not yet published)</span>.</p>
 </footer>
-<script src='https://roqukftas.github.io/calc-assets/dutycut/app.js?v=aa533050' defer='defer'></script>
+<script src='https://roqukftas.github.io/calc-assets/dutycut/app.js?v=1df5c831' defer='defer'></script>
 </body>
 </html>

@@ -306,7 +306,9 @@
     if (root.getAttribute("data-bound") === "1") { return; }
     root.setAttribute("data-bound", "1");
 
-    var fields = find(root, "data-fields", "form");
+    /* The markup carries a bare `data-fields` attribute; find() compares the
+       attribute value, so fall back to an attribute-presence lookup. */
+    var fields = find(root, "data-fields", "form") || (root.querySelector ? root.querySelector("[data-fields]") : null);
     if (!fields) { return; }
 
     var start = destination(root.getAttribute("data-dest")) || DUTYCUT.destinations[0];
