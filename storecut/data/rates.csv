@@ -1,0 +1,379 @@
+store,market,product,route,program,install,state,component,percent,total_take,unpublished,net_on_9.99,checked
+apple,united-states,one-time,iap,standard,new,current,App Store commission,30.0,30.0,0,6.99,2026-12-04
+apple,united-states,one-time,link,standard,new,current,Store services commission,0.0,0.0,0,9.99,2026-12-04
+apple,united-states,one-time,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,united-states,one-time,link,small-business,new,current,Store services commission,0.0,0.0,0,9.99,2026-12-04
+apple,united-states,subscription-first-year,iap,standard,new,current,App Store commission,30.0,30.0,0,6.99,2026-12-04
+apple,united-states,subscription-first-year,link,standard,new,current,Store services commission,0.0,0.0,0,9.99,2026-12-04
+apple,united-states,subscription-first-year,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,united-states,subscription-first-year,link,small-business,new,current,Store services commission,0.0,0.0,0,9.99,2026-12-04
+apple,united-states,subscription-renewal,iap,standard,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,united-states,subscription-renewal,link,standard,new,current,Store services commission,0.0,0.0,0,9.99,2026-12-04
+apple,united-states,subscription-renewal,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,united-states,subscription-renewal,link,small-business,new,current,Store services commission,0.0,0.0,0,9.99,2026-12-04
+apple,european-union,one-time,iap,standard,new,current,App Store commission,26.0,26.0,0,7.39,2026-12-04
+apple,european-union,one-time,alt,standard,new,current,App Store commission,20.0,20.0,0,7.99,2026-12-04
+apple,european-union,one-time,link,standard,new,current,Store services commission,15.0,15.0,0,8.49,2026-12-04
+apple,european-union,one-time,marketplace,standard,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,european-union,one-time,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,european-union,one-time,alt,small-business,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,european-union,one-time,link,small-business,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,european-union,one-time,marketplace,small-business,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,european-union,subscription-first-year,iap,standard,new,current,App Store commission,26.0,26.0,0,7.39,2026-12-04
+apple,european-union,subscription-first-year,alt,standard,new,current,App Store commission,20.0,20.0,0,7.99,2026-12-04
+apple,european-union,subscription-first-year,link,standard,new,current,Store services commission,15.0,15.0,0,8.49,2026-12-04
+apple,european-union,subscription-first-year,marketplace,standard,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,european-union,subscription-first-year,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,european-union,subscription-first-year,alt,small-business,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,european-union,subscription-first-year,link,small-business,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,european-union,subscription-first-year,marketplace,small-business,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,european-union,subscription-renewal,iap,standard,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,european-union,subscription-renewal,alt,standard,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,european-union,subscription-renewal,link,standard,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,european-union,subscription-renewal,marketplace,standard,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,european-union,subscription-renewal,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,european-union,subscription-renewal,alt,small-business,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,european-union,subscription-renewal,link,small-business,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,european-union,subscription-renewal,marketplace,small-business,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,japan,one-time,iap,standard,new,current,App Store commission,21.0,26.0,0,7.39,2026-12-04
+apple,japan,one-time,iap,standard,new,current,Apple payment processing fee,5.0,26.0,0,7.39,2026-12-04
+apple,japan,one-time,alt,standard,new,current,App Store commission,21.0,21.0,0,7.89,2026-12-04
+apple,japan,one-time,link,standard,new,current,Store services commission,15.0,15.0,0,8.49,2026-12-04
+apple,japan,one-time,marketplace,standard,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,japan,one-time,iap,small-business,new,current,App Store commission,10.0,15.0,0,8.49,2026-12-04
+apple,japan,one-time,iap,small-business,new,current,Apple payment processing fee,5.0,15.0,0,8.49,2026-12-04
+apple,japan,one-time,alt,small-business,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,japan,one-time,link,small-business,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,japan,one-time,marketplace,small-business,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,japan,subscription-first-year,iap,standard,new,current,App Store commission,21.0,26.0,0,7.39,2026-12-04
+apple,japan,subscription-first-year,iap,standard,new,current,Apple payment processing fee,5.0,26.0,0,7.39,2026-12-04
+apple,japan,subscription-first-year,alt,standard,new,current,App Store commission,21.0,21.0,0,7.89,2026-12-04
+apple,japan,subscription-first-year,link,standard,new,current,Store services commission,15.0,15.0,0,8.49,2026-12-04
+apple,japan,subscription-first-year,marketplace,standard,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,japan,subscription-first-year,iap,small-business,new,current,App Store commission,10.0,15.0,0,8.49,2026-12-04
+apple,japan,subscription-first-year,iap,small-business,new,current,Apple payment processing fee,5.0,15.0,0,8.49,2026-12-04
+apple,japan,subscription-first-year,alt,small-business,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,japan,subscription-first-year,link,small-business,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,japan,subscription-first-year,marketplace,small-business,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,japan,subscription-renewal,iap,standard,new,current,App Store commission,10.0,15.0,0,8.49,2026-12-04
+apple,japan,subscription-renewal,iap,standard,new,current,Apple payment processing fee,5.0,15.0,0,8.49,2026-12-04
+apple,japan,subscription-renewal,alt,standard,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,japan,subscription-renewal,link,standard,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,japan,subscription-renewal,marketplace,standard,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,japan,subscription-renewal,iap,small-business,new,current,App Store commission,10.0,15.0,0,8.49,2026-12-04
+apple,japan,subscription-renewal,iap,small-business,new,current,Apple payment processing fee,5.0,15.0,0,8.49,2026-12-04
+apple,japan,subscription-renewal,alt,small-business,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,japan,subscription-renewal,link,small-business,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,japan,subscription-renewal,marketplace,small-business,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,south-korea,one-time,iap,standard,new,current,App Store commission,30.0,30.0,0,6.99,2026-12-04
+apple,south-korea,one-time,alt,standard,new,current,App Store commission,26.0,26.0,0,7.39,2026-12-04
+apple,south-korea,one-time,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,south-korea,one-time,alt,small-business,new,current,App Store commission,,0.0,1,9.99,2026-12-04
+apple,south-korea,subscription-first-year,iap,standard,new,current,App Store commission,30.0,30.0,0,6.99,2026-12-04
+apple,south-korea,subscription-first-year,alt,standard,new,current,App Store commission,26.0,26.0,0,7.39,2026-12-04
+apple,south-korea,subscription-first-year,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,south-korea,subscription-first-year,alt,small-business,new,current,App Store commission,,0.0,1,9.99,2026-12-04
+apple,south-korea,subscription-renewal,iap,standard,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,south-korea,subscription-renewal,alt,standard,new,current,App Store commission,,0.0,1,9.99,2026-12-04
+apple,south-korea,subscription-renewal,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,south-korea,subscription-renewal,alt,small-business,new,current,App Store commission,,0.0,1,9.99,2026-12-04
+apple,china-mainland,one-time,iap,standard,new,current,App Store commission,25.0,25.0,0,7.49,2026-12-04
+apple,china-mainland,one-time,iap,small-business,new,current,App Store commission,12.0,12.0,0,8.79,2026-12-04
+apple,china-mainland,subscription-first-year,iap,standard,new,current,App Store commission,25.0,25.0,0,7.49,2026-12-04
+apple,china-mainland,subscription-first-year,iap,small-business,new,current,App Store commission,12.0,12.0,0,8.79,2026-12-04
+apple,china-mainland,subscription-renewal,iap,standard,new,current,App Store commission,12.0,12.0,0,8.79,2026-12-04
+apple,china-mainland,subscription-renewal,iap,small-business,new,current,App Store commission,12.0,12.0,0,8.79,2026-12-04
+apple,taiwan,one-time,iap,standard,new,current,App Store commission,26.0,26.0,0,7.39,2026-12-04
+apple,taiwan,one-time,iap,small-business,new,current,App Store commission,,0.0,1,9.99,2026-12-04
+apple,taiwan,subscription-first-year,iap,standard,new,current,App Store commission,26.0,26.0,0,7.39,2026-12-04
+apple,taiwan,subscription-first-year,iap,small-business,new,current,App Store commission,,0.0,1,9.99,2026-12-04
+apple,taiwan,subscription-renewal,iap,standard,new,current,App Store commission,,0.0,1,9.99,2026-12-04
+apple,taiwan,subscription-renewal,iap,small-business,new,current,App Store commission,,0.0,1,9.99,2026-12-04
+apple,brazil,one-time,iap,standard,new,current,App Store commission,21.0,26.0,0,7.39,2026-12-04
+apple,brazil,one-time,iap,standard,new,current,Apple payment processing fee,5.0,26.0,0,7.39,2026-12-04
+apple,brazil,one-time,alt,standard,new,current,App Store commission,21.0,21.0,0,7.89,2026-12-04
+apple,brazil,one-time,link,standard,new,current,Store services commission,15.0,15.0,0,8.49,2026-12-04
+apple,brazil,one-time,marketplace,standard,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,brazil,one-time,iap,small-business,new,current,App Store commission,10.0,15.0,0,8.49,2026-12-04
+apple,brazil,one-time,iap,small-business,new,current,Apple payment processing fee,5.0,15.0,0,8.49,2026-12-04
+apple,brazil,one-time,alt,small-business,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,brazil,one-time,link,small-business,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,brazil,one-time,marketplace,small-business,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,brazil,subscription-first-year,iap,standard,new,current,App Store commission,21.0,26.0,0,7.39,2026-12-04
+apple,brazil,subscription-first-year,iap,standard,new,current,Apple payment processing fee,5.0,26.0,0,7.39,2026-12-04
+apple,brazil,subscription-first-year,alt,standard,new,current,App Store commission,21.0,21.0,0,7.89,2026-12-04
+apple,brazil,subscription-first-year,link,standard,new,current,Store services commission,15.0,15.0,0,8.49,2026-12-04
+apple,brazil,subscription-first-year,marketplace,standard,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,brazil,subscription-first-year,iap,small-business,new,current,App Store commission,10.0,15.0,0,8.49,2026-12-04
+apple,brazil,subscription-first-year,iap,small-business,new,current,Apple payment processing fee,5.0,15.0,0,8.49,2026-12-04
+apple,brazil,subscription-first-year,alt,small-business,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,brazil,subscription-first-year,link,small-business,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,brazil,subscription-first-year,marketplace,small-business,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,brazil,subscription-renewal,iap,standard,new,current,App Store commission,10.0,15.0,0,8.49,2026-12-04
+apple,brazil,subscription-renewal,iap,standard,new,current,Apple payment processing fee,5.0,15.0,0,8.49,2026-12-04
+apple,brazil,subscription-renewal,alt,standard,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,brazil,subscription-renewal,link,standard,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,brazil,subscription-renewal,marketplace,standard,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,brazil,subscription-renewal,iap,small-business,new,current,App Store commission,10.0,15.0,0,8.49,2026-12-04
+apple,brazil,subscription-renewal,iap,small-business,new,current,Apple payment processing fee,5.0,15.0,0,8.49,2026-12-04
+apple,brazil,subscription-renewal,alt,small-business,new,current,App Store commission,10.0,10.0,0,8.99,2026-12-04
+apple,brazil,subscription-renewal,link,small-business,new,current,Store services commission,10.0,10.0,0,8.99,2026-12-04
+apple,brazil,subscription-renewal,marketplace,small-business,new,current,Core Technology Commission,5.0,5.0,0,9.49,2026-12-04
+apple,rest-of-world,one-time,iap,standard,new,current,App Store commission,30.0,30.0,0,6.99,2026-12-04
+apple,rest-of-world,one-time,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,rest-of-world,subscription-first-year,iap,standard,new,current,App Store commission,30.0,30.0,0,6.99,2026-12-04
+apple,rest-of-world,subscription-first-year,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,rest-of-world,subscription-renewal,iap,standard,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+apple,rest-of-world,subscription-renewal,iap,small-business,new,current,App Store commission,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,play,standard,new,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,united-states-uk-eea,one-time,play,program,new,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,united-states-uk-eea,one-time,play,first-1m,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,play,standard,existing,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,united-states-uk-eea,one-time,play,program,existing,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,united-states-uk-eea,one-time,play,first-1m,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,standard,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,program,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,first-1m,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,standard,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,program,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,first-1m,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,play,standard,new,after,Service fee,20.0,25.0,0,7.49,2026-12-04
+google,united-states-uk-eea,one-time,play,standard,new,after,Billing fee,5.0,25.0,0,7.49,2026-12-04
+google,united-states-uk-eea,one-time,alt,standard,new,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,united-states-uk-eea,one-time,web,standard,new,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,united-states-uk-eea,one-time,play,program,new,after,Service fee,15.0,20.0,0,7.99,2026-12-04
+google,united-states-uk-eea,one-time,play,program,new,after,Billing fee,5.0,20.0,0,7.99,2026-12-04
+google,united-states-uk-eea,one-time,alt,program,new,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,web,program,new,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,play,first-1m,new,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,play,first-1m,new,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,alt,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,one-time,web,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,one-time,play,standard,existing,after,Service fee,25.0,30.0,0,6.99,2026-12-04
+google,united-states-uk-eea,one-time,play,standard,existing,after,Billing fee,5.0,30.0,0,6.99,2026-12-04
+google,united-states-uk-eea,one-time,alt,standard,existing,after,Service fee,25.0,25.0,0,7.49,2026-12-04
+google,united-states-uk-eea,one-time,web,standard,existing,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,united-states-uk-eea,one-time,play,program,existing,after,Service fee,20.0,25.0,0,7.49,2026-12-04
+google,united-states-uk-eea,one-time,play,program,existing,after,Billing fee,5.0,25.0,0,7.49,2026-12-04
+google,united-states-uk-eea,one-time,alt,program,existing,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,united-states-uk-eea,one-time,web,program,existing,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,play,first-1m,existing,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,play,first-1m,existing,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,one-time,alt,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,one-time,web,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,play,standard,new,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,standard,new,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,alt,standard,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,web,standard,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,play,program,new,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,program,new,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,alt,program,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,web,program,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,play,first-1m,new,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,first-1m,new,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,alt,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,web,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,play,standard,existing,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,standard,existing,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,alt,standard,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,web,standard,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,play,program,existing,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,program,existing,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,alt,program,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,web,program,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,play,first-1m,existing,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,play,first-1m,existing,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,united-states-uk-eea,subscription,alt,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,united-states-uk-eea,subscription,web,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,one-time,play,standard,new,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,australia-japan,one-time,play,program,new,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,australia-japan,one-time,play,first-1m,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,one-time,play,standard,existing,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,australia-japan,one-time,play,program,existing,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,australia-japan,one-time,play,first-1m,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,standard,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,program,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,first-1m,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,standard,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,program,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,first-1m,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,one-time,play,standard,new,after,Service fee,20.0,25.0,0,7.49,2026-12-04
+google,australia-japan,one-time,play,standard,new,after,Billing fee,5.0,25.0,0,7.49,2026-12-04
+google,australia-japan,one-time,alt,standard,new,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,australia-japan,one-time,web,standard,new,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,australia-japan,one-time,play,program,new,after,Service fee,15.0,20.0,0,7.99,2026-12-04
+google,australia-japan,one-time,play,program,new,after,Billing fee,5.0,20.0,0,7.99,2026-12-04
+google,australia-japan,one-time,alt,program,new,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,one-time,web,program,new,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,one-time,play,first-1m,new,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,australia-japan,one-time,play,first-1m,new,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,australia-japan,one-time,alt,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,one-time,web,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,one-time,play,standard,existing,after,Service fee,25.0,30.0,0,6.99,2026-12-04
+google,australia-japan,one-time,play,standard,existing,after,Billing fee,5.0,30.0,0,6.99,2026-12-04
+google,australia-japan,one-time,alt,standard,existing,after,Service fee,25.0,25.0,0,7.49,2026-12-04
+google,australia-japan,one-time,web,standard,existing,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,australia-japan,one-time,play,program,existing,after,Service fee,20.0,25.0,0,7.49,2026-12-04
+google,australia-japan,one-time,play,program,existing,after,Billing fee,5.0,25.0,0,7.49,2026-12-04
+google,australia-japan,one-time,alt,program,existing,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,australia-japan,one-time,web,program,existing,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,australia-japan,one-time,play,first-1m,existing,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,australia-japan,one-time,play,first-1m,existing,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,australia-japan,one-time,alt,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,one-time,web,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,play,standard,new,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,standard,new,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,alt,standard,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,web,standard,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,play,program,new,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,program,new,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,alt,program,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,web,program,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,play,first-1m,new,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,first-1m,new,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,alt,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,web,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,play,standard,existing,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,standard,existing,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,alt,standard,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,web,standard,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,play,program,existing,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,program,existing,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,alt,program,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,web,program,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,play,first-1m,existing,after,Service fee,10.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,play,first-1m,existing,after,Billing fee,5.0,15.0,0,8.49,2026-12-04
+google,australia-japan,subscription,alt,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,australia-japan,subscription,web,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,one-time,play,standard,new,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,standard,new,before,Service fee,26.0,26.0,0,7.39,2026-12-04
+google,korea-turkey-south-africa,one-time,play,program,new,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,program,new,before,Service fee,26.0,26.0,0,7.39,2026-12-04
+google,korea-turkey-south-africa,one-time,play,first-1m,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,first-1m,new,before,Service fee,11.0,11.0,0,8.89,2026-12-04
+google,korea-turkey-south-africa,one-time,play,standard,existing,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,standard,existing,before,Service fee,26.0,26.0,0,7.39,2026-12-04
+google,korea-turkey-south-africa,one-time,play,program,existing,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,program,existing,before,Service fee,26.0,26.0,0,7.39,2026-12-04
+google,korea-turkey-south-africa,one-time,play,first-1m,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,first-1m,existing,before,Service fee,11.0,11.0,0,8.89,2026-12-04
+google,korea-turkey-south-africa,subscription,play,standard,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,standard,new,before,Service fee,11.0,11.0,0,8.89,2026-12-04
+google,korea-turkey-south-africa,subscription,play,program,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,program,new,before,Service fee,11.0,11.0,0,8.89,2026-12-04
+google,korea-turkey-south-africa,subscription,play,first-1m,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,first-1m,new,before,Service fee,11.0,11.0,0,8.89,2026-12-04
+google,korea-turkey-south-africa,subscription,play,standard,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,standard,existing,before,Service fee,11.0,11.0,0,8.89,2026-12-04
+google,korea-turkey-south-africa,subscription,play,program,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,program,existing,before,Service fee,11.0,11.0,0,8.89,2026-12-04
+google,korea-turkey-south-africa,subscription,play,first-1m,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,first-1m,existing,before,Service fee,11.0,11.0,0,8.89,2026-12-04
+google,korea-turkey-south-africa,one-time,play,standard,new,after,Service fee,20.0,20.0,1,7.99,2026-12-04
+google,korea-turkey-south-africa,one-time,play,standard,new,after,Billing fee,,20.0,1,7.99,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,standard,new,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,korea-turkey-south-africa,one-time,web,standard,new,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,korea-turkey-south-africa,one-time,play,program,new,after,Service fee,15.0,15.0,1,8.49,2026-12-04
+google,korea-turkey-south-africa,one-time,play,program,new,after,Billing fee,,15.0,1,8.49,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,program,new,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,one-time,web,program,new,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,one-time,play,first-1m,new,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,one-time,play,first-1m,new,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,one-time,web,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,one-time,play,standard,existing,after,Service fee,25.0,25.0,1,7.49,2026-12-04
+google,korea-turkey-south-africa,one-time,play,standard,existing,after,Billing fee,,25.0,1,7.49,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,standard,existing,after,Service fee,25.0,25.0,0,7.49,2026-12-04
+google,korea-turkey-south-africa,one-time,web,standard,existing,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,korea-turkey-south-africa,one-time,play,program,existing,after,Service fee,20.0,20.0,1,7.99,2026-12-04
+google,korea-turkey-south-africa,one-time,play,program,existing,after,Billing fee,,20.0,1,7.99,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,program,existing,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,korea-turkey-south-africa,one-time,web,program,existing,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,korea-turkey-south-africa,one-time,play,first-1m,existing,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,one-time,play,first-1m,existing,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,one-time,alt,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,one-time,web,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,standard,new,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,standard,new,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,standard,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,web,standard,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,program,new,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,program,new,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,program,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,web,program,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,first-1m,new,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,first-1m,new,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,web,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,standard,existing,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,standard,existing,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,standard,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,web,standard,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,program,existing,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,program,existing,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,program,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,web,program,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,first-1m,existing,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,play,first-1m,existing,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,alt,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,korea-turkey-south-africa,subscription,web,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,one-time,play,standard,new,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,rest-of-world,one-time,play,program,new,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,rest-of-world,one-time,play,first-1m,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,one-time,play,standard,existing,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,rest-of-world,one-time,play,program,existing,before,Service fee,30.0,30.0,0,6.99,2026-12-04
+google,rest-of-world,one-time,play,first-1m,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,subscription,play,standard,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,subscription,play,program,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,subscription,play,first-1m,new,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,subscription,play,standard,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,subscription,play,program,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,subscription,play,first-1m,existing,before,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,one-time,play,standard,new,after,Service fee,20.0,20.0,1,7.99,2026-12-04
+google,rest-of-world,one-time,play,standard,new,after,Billing fee,,20.0,1,7.99,2026-12-04
+google,rest-of-world,one-time,alt,standard,new,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,rest-of-world,one-time,web,standard,new,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,rest-of-world,one-time,play,program,new,after,Service fee,15.0,15.0,1,8.49,2026-12-04
+google,rest-of-world,one-time,play,program,new,after,Billing fee,,15.0,1,8.49,2026-12-04
+google,rest-of-world,one-time,alt,program,new,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,one-time,web,program,new,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,one-time,play,first-1m,new,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,rest-of-world,one-time,play,first-1m,new,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,rest-of-world,one-time,alt,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,one-time,web,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,one-time,play,standard,existing,after,Service fee,25.0,25.0,1,7.49,2026-12-04
+google,rest-of-world,one-time,play,standard,existing,after,Billing fee,,25.0,1,7.49,2026-12-04
+google,rest-of-world,one-time,alt,standard,existing,after,Service fee,25.0,25.0,0,7.49,2026-12-04
+google,rest-of-world,one-time,web,standard,existing,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,rest-of-world,one-time,play,program,existing,after,Service fee,20.0,20.0,1,7.99,2026-12-04
+google,rest-of-world,one-time,play,program,existing,after,Billing fee,,20.0,1,7.99,2026-12-04
+google,rest-of-world,one-time,alt,program,existing,after,Service fee,20.0,20.0,0,7.99,2026-12-04
+google,rest-of-world,one-time,web,program,existing,after,Service fee,15.0,15.0,0,8.49,2026-12-04
+google,rest-of-world,one-time,play,first-1m,existing,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,rest-of-world,one-time,play,first-1m,existing,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,rest-of-world,one-time,alt,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,one-time,web,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,play,standard,new,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,play,standard,new,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,alt,standard,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,web,standard,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,play,program,new,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,play,program,new,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,alt,program,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,web,program,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,play,first-1m,new,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,play,first-1m,new,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,alt,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,web,first-1m,new,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,play,standard,existing,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,play,standard,existing,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,alt,standard,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,web,standard,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,play,program,existing,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,play,program,existing,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,alt,program,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,web,program,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,play,first-1m,existing,after,Service fee,10.0,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,play,first-1m,existing,after,Billing fee,,10.0,1,8.99,2026-12-04
+google,rest-of-world,subscription,alt,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04
+google,rest-of-world,subscription,web,first-1m,existing,after,Service fee,10.0,10.0,0,8.99,2026-12-04

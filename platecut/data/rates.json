@@ -1,0 +1,2485 @@
+{
+ "site": {
+  "name": "PlateCut",
+  "base": "https://platecut.blogspot.com",
+  "checked": "2026-12-04"
+ },
+ "markets": [
+  {
+   "id": "us",
+   "name": "United States",
+   "short": "US",
+   "currency": "USD",
+   "symbol": "$",
+   "default_price": 30.0,
+   "sample_prices": [
+    15,
+    20,
+    25,
+    30,
+    40,
+    50
+   ]
+  },
+  {
+   "id": "ca",
+   "name": "Canada",
+   "short": "CA",
+   "currency": "CAD",
+   "symbol": "CA$",
+   "default_price": 35.0,
+   "sample_prices": [
+    20,
+    25,
+    30,
+    35,
+    50,
+    70
+   ]
+  },
+  {
+   "id": "uk",
+   "name": "United Kingdom",
+   "short": "UK",
+   "currency": "GBP",
+   "symbol": "£",
+   "default_price": 25.0,
+   "sample_prices": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    40
+   ]
+  }
+ ],
+ "platforms": [
+  {
+   "id": "doordash",
+   "name": "DoorDash",
+   "markets": [
+    "us",
+    "ca"
+   ],
+   "blurb": "One national commission table per country, three plans, and a 6% pickup rate in the US (10%/8% in Canada). Card processing is inside the commission."
+  },
+  {
+   "id": "uber-eats",
+   "name": "Uber Eats",
+   "markets": [
+    "us",
+    "ca",
+    "uk"
+   ],
+   "blurb": "Four ways to be paid (Lite, Plus, Premium, self-delivery) plus pickup, and a separate 5% surcharge on Uber One member orders on Plus."
+  },
+  {
+   "id": "grubhub",
+   "name": "Grubhub",
+   "markets": [
+    "us"
+   ],
+   "blurb": "Marketing commission and delivery priced separately, plus an order processing fee of 3.05% + $0.30 that the marketing rate does not cover."
+  },
+  {
+   "id": "deliveroo",
+   "name": "Deliveroo",
+   "markets": [
+    "uk"
+   ],
+   "blurb": "Publishes no standard UK commission at all; one rate appears in its terms."
+  },
+  {
+   "id": "just-eat",
+   "name": "Just Eat",
+   "markets": [
+    "uk"
+   ],
+   "blurb": "Two published UK rates: 14% when you deliver, 30% when Just Eat does, both plus VAT."
+  },
+  {
+   "id": "direct",
+   "name": "Your own ordering",
+   "markets": [
+    "us",
+    "ca"
+   ],
+   "blurb": "Commission-free ordering on your own site: card processing at 2.9% + 30c, or the platform's own white-label product, whose processing fee is not always published."
+  }
+ ],
+ "plans": [
+  {
+   "id": "dd-us-basic",
+   "platform": "doordash",
+   "market": "us",
+   "name": "Basic",
+   "label": "DoorDash Basic",
+   "effective": "2026-12-04",
+   "headline": "15% on delivery orders, 6% on pickup, and no separate card fee.",
+   "summary": "The lowest delivery commission DoorDash publishes in the US. Listed in the app with a standard customer delivery fee and no DashPass placement.",
+   "fixed": 0.0,
+   "notes": [
+    "DoorDash's pricing page states that the commission covers credit card processing, so no processing line is added here.",
+    "Basic includes a 7-day 0% intro rate in the US and Canada; Plus and Premier get 30 days.",
+    "The tablet is $6 a week after the trial, which is a cost per store and not a percentage, so it is not in these tables."
+   ],
+   "sources": [
+    [
+     "DoorDash merchant pricing (US)",
+     "https://merchants.doordash.com/en-us/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "dd-us-plus",
+   "platform": "doordash",
+   "market": "us",
+   "name": "Plus",
+   "label": "DoorDash Plus",
+   "effective": "2026-12-04",
+   "headline": "25% on delivery, 6% on pickup, DashPass customers included.",
+   "summary": "The plan DoorDash says most new merchants start on: a wider delivery radius, a lower customer delivery fee, and DashPass members at no extra commission.",
+   "fixed": 0.0,
+   "notes": [
+    "DashPass members order more often and spend more per order according to DoorDash; the commission on their orders is the same 25%.",
+    "No separate payment processing fee is charged on marketplace orders."
+   ],
+   "sources": [
+    [
+     "DoorDash merchant pricing (US)",
+     "https://merchants.doordash.com/en-us/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "dd-us-premier",
+   "platform": "doordash",
+   "market": "us",
+   "name": "Premier",
+   "label": "DoorDash Premier",
+   "effective": "2026-12-04",
+   "headline": "30% on delivery, 6% on pickup, plus a commission rebate guarantee.",
+   "summary": "The highest US commission: widest delivery range, a managed Sponsored Listing, and a rebate of that month's commission if you accept fewer than 20 orders.",
+   "fixed": 0.0,
+   "notes": [
+    "The rebate applies for the location's first six months as a Premier partner, with fewer than five cancelled orders and 90% of posted hours kept.",
+    "30% is also the rate quoted in DoorDash's own answer to \"30% commission will kill my margins\", alongside the 6% pickup rate."
+   ],
+   "sources": [
+    [
+     "DoorDash merchant pricing (US)",
+     "https://merchants.doordash.com/en-us/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "dd-us-pickup",
+   "platform": "doordash",
+   "market": "us",
+   "name": "Pickup",
+   "label": "DoorDash Pickup",
+   "effective": "2026-12-04",
+   "headline": "6% on pickup orders, on every plan.",
+   "summary": "Pickup is not a plan of its own: it is a 6% commission on every DoorDash plan, conditioned on in-app prices matching your in-store prices.",
+   "fixed": 0.0,
+   "notes": [
+    "6% pickup is available to US partners who comply with the merchant terms, including matching pickup menu prices to in-store prices.",
+    "DoorDash's own FAQ points restaurants at pickup as the answer to a 30% delivery commission: \"pickup orders are just 6% on every plan\"."
+   ],
+   "sources": [
+    [
+     "DoorDash merchant pricing (US)",
+     "https://merchants.doordash.com/en-us/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "dd-ca-basic",
+   "platform": "doordash",
+   "market": "ca",
+   "name": "Basic",
+   "label": "DoorDash Basic (Canada)",
+   "effective": "2026-12-04",
+   "headline": "20% on delivery orders and 10% on pickup in Canada.",
+   "summary": "Canada starts higher than the US: 20% on delivery on the entry plan, with a 7-day 0% intro rate and no payment processing fee.",
+   "fixed": 0.0,
+   "notes": [
+    "DoorDash's Canadian page promises \"zero payment processing fees\" on every partnership plan.",
+    "Pickup is 10% on Basic and 8% on Plus and Premier — the reverse of the US, where pickup is 6% on every plan.",
+    "Tablet fee in Canada is CA$3 a week after the trial."
+   ],
+   "sources": [
+    [
+     "DoorDash merchant pricing (Canada)",
+     "https://merchants.doordash.com/en-ca/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "dd-ca-plus",
+   "platform": "doordash",
+   "market": "ca",
+   "name": "Plus",
+   "label": "DoorDash Plus (Canada)",
+   "effective": "2026-12-04",
+   "headline": "25% on delivery, 8% on pickup in Canada.",
+   "summary": "The Canadian middle plan: lower customer delivery fee, DashPass access, and a 30-day 0% intro rate.",
+   "fixed": 0.0,
+   "notes": [
+    "No payment processing fee is charged on top of the commission."
+   ],
+   "sources": [
+    [
+     "DoorDash merchant pricing (Canada)",
+     "https://merchants.doordash.com/en-ca/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "dd-ca-premier",
+   "platform": "doordash",
+   "market": "ca",
+   "name": "Premier",
+   "label": "DoorDash Premier (Canada)",
+   "effective": "2026-12-04",
+   "headline": "29% on delivery, 8% on pickup, plus a CA$50 marketing rebate.",
+   "summary": "Canada's top plan is 29%, one point under the US 30%, and includes a CA$50 rebate on CA$100 of monthly marketing spend.",
+   "fixed": 0.0,
+   "notes": [
+    "The marketing rebate requires at least CA$100 of spend in the month."
+   ],
+   "sources": [
+    [
+     "DoorDash merchant pricing (Canada)",
+     "https://merchants.doordash.com/en-ca/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-lite",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Lite",
+   "label": "Uber Eats Lite",
+   "effective": "2026-03-11",
+   "headline": "20% on delivery orders since 11 March 2026 — it was 15% before.",
+   "summary": "The entry plan, and the one whose price moved: Uber raised the US Lite marketplace fee from 15% to 20% on 11 March 2026. Lite merchants cannot join Uber One.",
+   "fixed": 0.0,
+   "notes": [
+    "Uber's own fee-change notice sets Lite at 20% from 11 March 2026, up from 15%.",
+    "In select cities the Lite rate is lower by law or by market: 15% delivery in Washington DC, Minneapolis, Los Angeles County, San Francisco, Seattle, Spokane, Alameda and Palm Springs; 23% in New York City, which includes the city's 5% basic service and 3% transaction fees.",
+    "Pickup is 7% with validated in-store pricing and 10% without it."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ],
+    [
+     "Marketplace fee change, 11 March 2026",
+     "https://help.uber.com/merchants-and-restaurants/article/uber-eats-marketplace-fee-changes--?nodeId=2cec9c6f-a7b8-47b5-8cc8-07c8a2c24569"
+    ],
+    [
+     "Merchant terms, fees table",
+     "https://www.uber.com/us/en/legal/uber-eats-merchant-terms-and-conditions/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-plus",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Plus",
+   "label": "Uber Eats Plus",
+   "effective": "2026-03-11",
+   "headline": "25% on delivery, and 30% on orders from Uber One members.",
+   "summary": "Plus stayed at 25% when Lite moved, but since 11 March 2026 an order from an Uber One member costs 5 points more — 30%.",
+   "fixed": 0.0,
+   "notes": [
+    "Uber's terms: \"Plus Package: 25%, provided that for orders delivered to Renewable Membership Customers the Marketplace Fee will be 30%.\"",
+    "Plus includes a 30-day 0% intro rate, a lower customer delivery fee, and ads."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ],
+    [
+     "Merchant terms, fees table",
+     "https://www.uber.com/us/en/legal/uber-eats-merchant-terms-and-conditions/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-premium",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Premium",
+   "label": "Uber Eats Premium",
+   "effective": "2026-03-11",
+   "headline": "30% on delivery, Uber One included at no extra fee.",
+   "summary": "Uber's top US plan: 30% on every delivery order including Uber One members, the lowest customer delivery fee, and a fee rebate if you get fewer than 20 orders a month.",
+   "fixed": 0.0,
+   "notes": [
+    "Premium was unchanged by the March 2026 fee change.",
+    "The first-six-months rebate requires fewer than three cancellations a month and 95% of posted hours online."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-self",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Self-delivery",
+   "label": "Uber Eats Self-delivery",
+   "effective": "2026-03-11",
+   "headline": "15% when your own staff deliver, 7% on pickup.",
+   "summary": "The cheapest way onto the Uber Eats marketplace with a US restaurant: 15% and your own drivers. Using Uber's couriers for an overflow order costs 25%.",
+   "fixed": 0.0,
+   "notes": [
+    "Uber's terms call this the Merchant Managed Delivery Channel: 15%.",
+    "Orders you hand to Uber's network because your staff cannot cover them are charged 25%.",
+    "Self-delivery is not shown in the app's home screen, search or category results the way the marketplace plans are."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ],
+    [
+     "Merchant terms, fees table",
+     "https://www.uber.com/us/en/legal/uber-eats-merchant-terms-and-conditions/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-pickup",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Pickup",
+   "label": "Uber Eats Pickup",
+   "effective": "2026-03-11",
+   "headline": "7% on pickup with validated in-store pricing, 10% without.",
+   "summary": "Pickup is available on every Uber Eats plan. The rate is 7% only if you prove your in-app pickup prices match your in-store prices; otherwise 10%.",
+   "fixed": 0.0,
+   "notes": [
+    "Uber's fee-change notice: pickup rose from 6% to 7% on 11 March 2026, and pickup submissions had to arrive by 11:59pm on 6 March 2026 to qualify on time.",
+    "Without validated in-store pricing the pickup fee is 10%.",
+    "Dine Out orders are 0% until 1 January 2027 and 7% from that date."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ],
+    [
+     "Marketplace fee change, 11 March 2026",
+     "https://help.uber.com/merchants-and-restaurants/article/uber-eats-marketplace-fee-changes--?nodeId=2cec9c6f-a7b8-47b5-8cc8-07c8a2c24569"
+    ],
+    [
+     "Merchant terms, fees table",
+     "https://www.uber.com/us/en/legal/uber-eats-merchant-terms-and-conditions/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-plus-one",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Plus, Uber One orders",
+   "label": "Uber Eats Plus (Uber One orders)",
+   "effective": "2026-03-11",
+   "headline": "30% on an order from an Uber One member.",
+   "summary": "The same Plus plan, charged at 30% instead of 25% because the customer is an Uber One member. Uber's merchant terms set this rate; it is not a separate plan a restaurant can buy.",
+   "fixed": 0.0,
+   "notes": [
+    "Uber's terms: \"Plus Package: 25%, provided that for orders delivered to Renewable Membership Customers the Marketplace Fee will be 30%.\"",
+    "A restaurant cannot choose which orders come from members, so a Plus menu is underpriced by five points on those orders unless it is priced for this row."
+   ],
+   "sources": [
+    [
+     "Merchant terms, fees table",
+     "https://www.uber.com/us/en/legal/uber-eats-merchant-terms-and-conditions/"
+    ],
+    [
+     "Uber Eats US pricing",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-ca-lite",
+   "platform": "uber-eats",
+   "market": "ca",
+   "name": "Lite",
+   "label": "Uber Eats Lite (Canada)",
+   "effective": "2026-12-04",
+   "headline": "20% on delivery and 10% on pickup in Canada.",
+   "summary": "Canada's Lite plan is 20% on delivery, with a 10% pickup fee when in-store prices are validated and 15% when they are not.",
+   "fixed": 0.0,
+   "notes": [
+    "An unvalidated pickup rate of 15% applies instead of 10%.",
+    "Uber's Canadian page also prices Uber Direct (distance-based, no commission) and Webshop (2.9% order processing on your own ordering site)."
+   ],
+   "sources": [
+    [
+     "Uber Eats Canada pricing",
+     "https://merchants.ubereats.com/ca/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-ca-plus",
+   "platform": "uber-eats",
+   "market": "ca",
+   "name": "Plus",
+   "label": "Uber Eats Plus (Canada)",
+   "effective": "2026-12-04",
+   "headline": "25% on delivery, plus 5% on Uber One member orders.",
+   "summary": "Canada's Plus plan is 25%, with Uber One member orders costing 5 points more, and 10% on pickup.",
+   "fixed": 0.0,
+   "notes": [
+    "Uber One benefits on Plus orders cost an extra 5% in Canada, as in the US."
+   ],
+   "sources": [
+    [
+     "Uber Eats Canada pricing",
+     "https://merchants.ubereats.com/ca/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-ca-premium",
+   "platform": "uber-eats",
+   "market": "ca",
+   "name": "Premium",
+   "label": "Uber Eats Premium (Canada)",
+   "effective": "2026-12-04",
+   "headline": "30% on delivery, Uber One included, 10% pickup.",
+   "summary": "Canada's top plan: 30% on delivery, the lowest customer delivery fee, and ads credit matching up to CA$50 a month.",
+   "fixed": 0.0,
+   "notes": [
+    "Uber One member orders carry no surcharge on Premium."
+   ],
+   "sources": [
+    [
+     "Uber Eats Canada pricing",
+     "https://merchants.ubereats.com/ca/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-ca-self",
+   "platform": "uber-eats",
+   "market": "ca",
+   "name": "Self-delivery",
+   "label": "Uber Eats Self-delivery (Canada)",
+   "effective": "2026-12-04",
+   "headline": "15% when your own staff deliver in Canada.",
+   "summary": "Canada's self-delivery rate is 15%, with 25% for orders handed to Uber's courier network.",
+   "fixed": 0.0,
+   "notes": [
+    "Overflow orders delivered by Uber's network are charged 25%."
+   ],
+   "sources": [
+    [
+     "Uber Eats Canada pricing",
+     "https://merchants.ubereats.com/ca/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-ca-webshop",
+   "platform": "uber-eats",
+   "market": "ca",
+   "name": "Webshop",
+   "label": "Uber Eats Webshop (Canada)",
+   "effective": "2026-12-04",
+   "headline": "Commission-free ordering on your own site, at 2.9% processing.",
+   "summary": "Uber's white-label ordering site for Canadian restaurants carries no commission, only a published 2.9% order processing fee.",
+   "fixed": 0.0,
+   "notes": [
+    "This is the closest thing to a published direct-ordering price from any of the three big platforms: 2.9%, no commission."
+   ],
+   "sources": [
+    [
+     "Uber Eats Canada pricing (Webshop)",
+     "https://merchants.ubereats.com/ca/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-uk-delivery",
+   "platform": "uber-eats",
+   "market": "uk",
+   "name": "Uber Delivery",
+   "label": "Uber Eats UK, Uber Delivery",
+   "effective": "2026-12-04",
+   "headline": "30% plus VAT, 33% on Uber One member orders.",
+   "summary": "The UK has one Ubereats delivery rate rather than three plans: 30% of the order excluding VAT, plus VAT on the fee, and 33% on Uber One orders.",
+   "fixed": 0.0,
+   "notes": [
+    "Uber's UK page prints the fee percentages excluding VAT, so 30% of a GBP 25 order is GBP 7.50 plus GBP 1.50 VAT.",
+    "The UK activation fee is GBP 650 excluding VAT, covering tablet, printer, menu creation and photography.",
+    "Virtual restaurants pay the same fee."
+   ],
+   "sources": [
+    [
+     "Uber Eats UK pricing",
+     "https://merchants.ubereats.com/gb/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-uk-one",
+   "platform": "uber-eats",
+   "market": "uk",
+   "name": "Uber Delivery, Uber One orders",
+   "label": "Uber Eats UK, Uber One orders",
+   "effective": "2026-12-04",
+   "headline": "33% plus VAT on orders from Uber One members.",
+   "summary": "One in three points of commission in the UK is the Uber One surcharge: 33% instead of 30% when a member orders.",
+   "fixed": 0.0,
+   "notes": [
+    "Whether an order comes from a member is Uber's data, not yours; the surcharge appears on the statement."
+   ],
+   "sources": [
+    [
+     "Uber Eats UK pricing",
+     "https://merchants.ubereats.com/gb/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-uk-self",
+   "platform": "uber-eats",
+   "market": "uk",
+   "name": "Self-Delivery",
+   "label": "Uber Eats UK, self-delivery",
+   "effective": "2026-12-04",
+   "headline": "13% plus VAT when your own staff deliver.",
+   "summary": "Thirteen percent plus VAT is the cheapest published route onto the Uber Eats marketplace in the UK.",
+   "fixed": 0.0,
+   "notes": [
+    "The same 13% applies to virtual restaurants using their own staff."
+   ],
+   "sources": [
+    [
+     "Uber Eats UK pricing",
+     "https://merchants.ubereats.com/gb/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-uk-pickup",
+   "platform": "uber-eats",
+   "market": "uk",
+   "name": "Pick-up",
+   "label": "Uber Eats UK, pickup",
+   "effective": "2026-12-04",
+   "headline": "13% plus VAT on collection orders.",
+   "summary": "Collection is priced the same as self-delivery in the UK: 13% plus VAT.",
+   "fixed": 0.0,
+   "notes": [
+    "Collection is not available for virtual restaurants."
+   ],
+   "sources": [
+    [
+     "Uber Eats UK pricing",
+     "https://merchants.ubereats.com/gb/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "gh-us-basic",
+   "platform": "grubhub",
+   "market": "us",
+   "name": "Basic",
+   "label": "Grubhub Basic",
+   "effective": "2026-12-04",
+   "headline": "5% marketing commission, your own drivers, plus 3.05% + $0.30 processing.",
+   "summary": "Grubhub's cheapest plan is a 5% marketing commission. Deliver with your own staff and that is the whole commission; the order processing fee still applies.",
+   "fixed": 0.3,
+   "notes": [
+    "Grubhub's pricing footnote: the commissions \"do not include payment processing fees\".",
+    "The order processing fee is \"currently 3.05% plus $0.30\", in Grubhub's own free trial addendum.",
+    "There is no separate pickup rate: pickup carries the plan's marketing commission."
+   ],
+   "sources": [
+    [
+     "Grubhub pricing and fees",
+     "https://get.grubhub.com/grubhub-pricing-and-fees/"
+    ],
+    [
+     "Order processing fee, 3.05% + $0.30",
+     "https://get.grubhub.com/free-trial-period-addendum/"
+    ]
+   ]
+  },
+  {
+   "id": "gh-us-basic-delivered",
+   "platform": "grubhub",
+   "market": "us",
+   "name": "Basic, Grubhub delivers",
+   "twin_of": "gh-us-basic",
+   "label": "Grubhub Basic + Grubhub Delivery",
+   "effective": "2026-12-04",
+   "headline": "5% marketing plus 10% delivery, plus 3.05% + $0.30 processing.",
+   "summary": "When Grubhub's fleet delivers, a 10% delivery fee is added to the plan's marketing commission: 15% on Basic before card processing.",
+   "fixed": 0.3,
+   "notes": [
+    "Grubhub Delivery starts at 10%; pricing in select markets may differ.",
+    "Supplemental Delivery, for orders outside your own range, also starts at 10% and is charged only when used."
+   ],
+   "sources": [
+    [
+     "Grubhub pricing and fees",
+     "https://get.grubhub.com/grubhub-pricing-and-fees/"
+    ],
+    [
+     "How Grubhub calculates the delivery fee (10%)",
+     "https://www.grubhub.com/answers/how-does-grubhub-calculate-delivery-fee"
+    ]
+   ]
+  },
+  {
+   "id": "gh-us-plus",
+   "platform": "grubhub",
+   "market": "us",
+   "name": "Plus",
+   "label": "Grubhub Plus",
+   "effective": "2026-12-04",
+   "headline": "15% marketing commission, own drivers, plus processing.",
+   "summary": "The middle plan: 15% marketing, a lower customer delivery fee, ad credit equal to your rate, and 3.05% + $0.30 processing on top.",
+   "fixed": 0.3,
+   "notes": [
+    "Grubhub describes the plans as Basic, Plus and All-access; older material still calls the top plan Premium."
+   ],
+   "sources": [
+    [
+     "Grubhub pricing and fees",
+     "https://get.grubhub.com/grubhub-pricing-and-fees/"
+    ]
+   ]
+  },
+  {
+   "id": "gh-us-plus-delivered",
+   "platform": "grubhub",
+   "market": "us",
+   "name": "Plus, Grubhub delivers",
+   "twin_of": "gh-us-plus",
+   "label": "Grubhub Plus + Grubhub Delivery",
+   "effective": "2026-12-04",
+   "headline": "15% marketing plus 10% delivery, plus processing.",
+   "summary": "25% of the order before card processing — the same headline number as Uber Eats Plus, with a fixed 30 cents added on top.",
+   "fixed": 0.3,
+   "notes": [
+    "The 10% delivery fee is in addition to the marketing commission, not a replacement for it."
+   ],
+   "sources": [
+    [
+     "Grubhub pricing and fees",
+     "https://get.grubhub.com/grubhub-pricing-and-fees/"
+    ]
+   ]
+  },
+  {
+   "id": "gh-us-all",
+   "platform": "grubhub",
+   "market": "us",
+   "name": "All-access",
+   "label": "Grubhub All-access",
+   "effective": "2026-12-04",
+   "headline": "20% marketing commission, own drivers, plus processing.",
+   "summary": "The top marketing rate: 20% with your own drivers, and the lowest customer delivery fee of the three plans.",
+   "fixed": 0.3,
+   "notes": [
+    "Grubhub's New York City page lists the same three tiers and \"delivery fees start at 10%\"; the city's caps apply to how those fees are structured."
+   ],
+   "sources": [
+    [
+     "Grubhub pricing and fees",
+     "https://get.grubhub.com/grubhub-pricing-and-fees/"
+    ],
+    [
+     "Grubhub pricing and fees, New York City",
+     "https://get.grubhub.com/grubhub-pricing-and-fees-new-york/"
+    ]
+   ]
+  },
+  {
+   "id": "gh-us-all-delivered",
+   "platform": "grubhub",
+   "market": "us",
+   "name": "All-access, Grubhub delivers",
+   "twin_of": "gh-us-all",
+   "label": "Grubhub All-access + Grubhub Delivery",
+   "effective": "2026-12-04",
+   "headline": "20% marketing plus 10% delivery, plus 3.05% + $0.30.",
+   "summary": "The most expensive Grubhub combination: 30% before card processing, and the fixed 30 cents that makes small orders expensive.",
+   "fixed": 0.3,
+   "notes": [
+    "On a $15 order the 30 cents alone is 2% of the bill on top of the 33.05%."
+   ],
+   "sources": [
+    [
+     "Grubhub pricing and fees",
+     "https://get.grubhub.com/grubhub-pricing-and-fees/"
+    ]
+   ]
+  },
+  {
+   "id": "dl-uk-core",
+   "platform": "deliveroo",
+   "market": "uk",
+   "name": "Core delivery",
+   "label": "Deliveroo core delivery",
+   "effective": "2026-12-04",
+   "headline": "No published commission. Deliveroo prices it restaurant by restaurant.",
+   "summary": "Deliveroo's partner page says only that it charges \"a commission on completed orders\". The terms say the fee is a percentage of order value including VAT, plus VAT — and never print the percentage.",
+   "fixed": 0.0,
+   "notes": [
+    "This site does not print a number for Deliveroo's standard rate, because Deliveroo does not.",
+    "The percentage applies to GMV inclusive of VAT, and VAT at 20% is then charged on the fee itself."
+   ],
+   "sources": [
+    [
+     "Deliveroo partner page",
+     "https://merchants.deliveroo.com/en-GB"
+    ],
+    [
+     "Deliveroo partner terms",
+     "https://merchants.deliveroo.com/legal/terms"
+    ]
+   ]
+  },
+  {
+   "id": "dl-uk-mplus",
+   "platform": "deliveroo",
+   "market": "uk",
+   "name": "Marketplace+",
+   "label": "Deliveroo Marketplace+",
+   "effective": "2026-12-04",
+   "headline": "Your own riders, still no published percentage.",
+   "summary": "Marketplace+ lets you deliver with your own staff and still reach Deliveroo customers. The fee is unpublished in the same way as core delivery.",
+   "fixed": 0.0,
+   "notes": [
+    "Marketplace+ partners can set their own delivery radius, delivery fee and minimum order."
+   ],
+   "sources": [
+    [
+     "Deliveroo partner page",
+     "https://merchants.deliveroo.com/en-GB"
+    ],
+    [
+     "Deliveroo Marketplace+",
+     "https://merchants.deliveroo.com/what-we-offer/marketplace"
+    ]
+   ]
+  },
+  {
+   "id": "dl-uk-mplus-riders",
+   "platform": "deliveroo",
+   "market": "uk",
+   "name": "Marketplace+ with Deliveroo riders",
+   "label": "Deliveroo Marketplace+ with the rider network",
+   "effective": "2026-12-04",
+   "headline": "35% plus VAT — the only percentage Deliveroo prints.",
+   "summary": "When Deliveroo's rider network is switched on for a Marketplace+ partner, its rider-network terms set the fee at 35% plus VAT of order value including VAT.",
+   "fixed": 0.0,
+   "notes": [
+    "35% is not a standard Deliveroo rate; it applies to selected Marketplace+ partners while the rider network service is active, and can be changed by written agreement.",
+    "Because the percentage is charged on order value including VAT, the effective take before reclaiming VAT is 42% of the net food value."
+   ],
+   "sources": [
+    [
+     "Deliveroo partner terms, M+ rider network",
+     "https://merchants.deliveroo.com/legal/terms"
+    ]
+   ]
+  },
+  {
+   "id": "dl-uk-pickup",
+   "platform": "deliveroo",
+   "market": "uk",
+   "name": "Pick-up",
+   "label": "Deliveroo Pick-up",
+   "effective": "2026-12-04",
+   "headline": "A separate Pickup Service Fee — also unpublished.",
+   "summary": "Deliveroo's terms name a Pickup Service Fee calculated the same way as the others, and publish no percentage for it.",
+   "fixed": 0.0,
+   "notes": [
+    "For a pickup rate you have to read your agreement and your weekly invoice; there is no public number."
+   ],
+   "sources": [
+    [
+     "Deliveroo partner terms",
+     "https://merchants.deliveroo.com/legal/terms"
+    ]
+   ]
+  },
+  {
+   "id": "je-uk-own",
+   "platform": "just-eat",
+   "market": "uk",
+   "name": "You deliver",
+   "label": "Just Eat, you deliver",
+   "effective": "2026-12-04",
+   "headline": "14% plus VAT when your own drivers deliver.",
+   "summary": "Just Eat publishes its UK rates: 14% plus VAT on orders you accept and deliver with your own drivers — GBP 3.36 on a GBP 20 order.",
+   "fixed": 0.0,
+   "notes": [
+    "Just Eat's own example: on a GBP 20 order the commission is GBP 3.36 (GBP 2.80 plus 56p VAT)."
+   ],
+   "sources": [
+    [
+     "Just Eat partner sign-up (commission FAQ)",
+     "https://www.just-eat.co.uk/partner/signup/"
+    ],
+    [
+     "Just Eat partner terms (UK)",
+     "https://takeaway-restaurant-portal.s3.eu-west-1.amazonaws.com/partnersTerms/uk/TC_Restaurants_UK.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "je-uk-delivered",
+   "platform": "just-eat",
+   "market": "uk",
+   "name": "Just Eat delivers",
+   "label": "Just Eat, delivered",
+   "effective": "2026-12-04",
+   "headline": "30% plus VAT when Just Eat's couriers deliver.",
+   "summary": "The delivered rate is more than double the self-delivery rate: 30% plus VAT, or GBP 7.20 on a GBP 20 order.",
+   "fixed": 0.0,
+   "notes": [
+    "Just Eat's example: GBP 6.00 plus GBP 1.20 VAT on a GBP 20 order."
+   ],
+   "sources": [
+    [
+     "Just Eat partner sign-up (commission FAQ)",
+     "https://www.just-eat.co.uk/partner/signup/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-lite-nyc",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Lite, New York City",
+   "label": "Uber Eats Lite, New York City",
+   "effective": "2026-12-04",
+   "city": true,
+   "headline": "23% on delivery and 8% on pickup, with the city's fees built in.",
+   "summary": "Uber's own New York footnote: Lite starts at 23% for delivery and 8% for pickup/BYOC, and those fees include the city's 5% basic service fee, 15% delivery fee and 3% transaction fee.",
+   "fixed": 0.0,
+   "notes": [
+    "This is the one city where a platform prints its rate in the shape the statute requires, so the sum can be read against the cap line by line.",
+    "The city allows an enhanced service fee of up to 20% on top, but only from an app that also offers a plan at the 5% basic service fee."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing (New York footnote)",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ],
+    [
+     "NYC DCWP, Restaurants Using Delivery Apps",
+     "https://www.nyc.gov/site/dca/businesses/Restaurants-Using-Delivery-Apps.page"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-lite-dc",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Lite, Washington DC",
+   "label": "Uber Eats Lite, Washington DC",
+   "effective": "2026-12-04",
+   "city": true,
+   "headline": "15% on delivery in the District.",
+   "summary": "Uber's US page lists Washington, DC Lite at a 15% marketplace fee for delivery orders, matching the District's 15% cap for delivered orders.",
+   "fixed": 0.0,
+   "notes": [
+    "The District caps the total at 15% for delivered orders and 5% where the platform does not deliver."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing (city footnotes)",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-lite-sf",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Lite, San Francisco",
+   "label": "Uber Eats Lite, San Francisco",
+   "effective": "2026-12-04",
+   "city": true,
+   "headline": "15% on delivery and BYOC.",
+   "summary": "Uber's US page lists San Francisco Lite at a 15% marketplace fee for delivery and BYOC orders, the exact number in the city's cap.",
+   "fixed": 0.0,
+   "notes": [
+    "Covered restaurants are non-formula-retail restaurants in the city."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing (city footnotes)",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-lite-seattle",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Lite, Seattle",
+   "label": "Uber Eats Lite, Seattle",
+   "effective": "2026-12-04",
+   "city": true,
+   "headline": "15% on delivery and BYOC.",
+   "summary": "Uber's US page lists Seattle Lite at a 15% marketplace fee for delivery and BYOC orders, matching SMC 7.30.032's cap.",
+   "fixed": 0.0,
+   "notes": [
+    "Seattle's cap covers delivery services only; card processing is outside its definition."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing (city footnotes)",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-lite-minneapolis",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Lite, Minneapolis",
+   "label": "Uber Eats Lite, Minneapolis",
+   "effective": "2026-12-04",
+   "city": true,
+   "headline": "15% on delivery.",
+   "summary": "Uber's US page lists Minneapolis Lite at a 15% marketplace fee for delivery orders, matching chapter 353's cap.",
+   "fixed": 0.0,
+   "notes": [
+    "Convenience and grocery stores are outside the ordinance."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing (city footnotes)",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-lite-philadelphia",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Lite, Philadelphia",
+   "label": "Uber Eats Lite, Philadelphia",
+   "effective": "2026-12-04",
+   "city": true,
+   "headline": "15% total, split 10% delivery and 5% other, with 5% pickup.",
+   "summary": "Uber's US page: Philadelphia Lite starts at a 15% total marketplace fee for delivery orders, structured as 10% for delivery and 5% for any other fee, and 5% for pickup/BYOC.",
+   "fixed": 0.0,
+   "notes": [
+    "The city's cap is 10% for delivery plus 5% for any other fee, so Uber's structure follows the statute exactly."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing (city footnotes)",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ]
+   ]
+  },
+  {
+   "id": "ue-us-lite-portland",
+   "platform": "uber-eats",
+   "market": "us",
+   "name": "Lite, Portland",
+   "label": "Uber Eats Lite, Portland",
+   "effective": "2026-12-04",
+   "city": true,
+   "headline": "15% delivery and 4% pickup, plus payment processing.",
+   "summary": "Uber's US page: Portland Lite starts at a 15% marketplace fee for delivery and 4% for pickup, plus any applicable payment processing transaction fees — which the city allows to be passed through at cost.",
+   "fixed": 0.0,
+   "notes": [
+    "Portland lets a platform pass on the processor's charge at exactly what the processor charged it, with proof on request. The amount is not published, so the net here is a maximum."
+   ],
+   "sources": [
+    [
+     "Uber Eats US pricing (Portland footnote)",
+     "https://merchants.ubereats.com/us/en/pricing/"
+    ],
+    [
+     "Portland City Code chapter 7.27",
+     "https://www.portland.gov/code/7/27"
+    ]
+   ]
+  },
+  {
+   "id": "own-stripe-us",
+   "platform": "direct",
+   "market": "us",
+   "name": "Stripe checkout",
+   "label": "Own site, Stripe",
+   "effective": "2026-12-04",
+   "headline": "2.9% + 30c per domestic card charge, and no commission at all.",
+   "summary": "The baseline for direct ordering: Stripe's published US rate of 2.9% + 30 cents on a successful domestic card charge, with no commission to any delivery app.",
+   "fixed": 0.3,
+   "notes": [
+    "Stripe's rate is 2.9% + 30c for domestic cards; +0.5% for manually entered cards and +1.5% for international cards.",
+    "This is the price of the payment only. Hosting, your own rider or courier, packaging and marketing are not in it."
+   ],
+   "sources": [
+    [
+     "Stripe pricing",
+     "https://stripe.com/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "own-dd-online-us",
+   "platform": "direct",
+   "market": "us",
+   "name": "DoorDash Online Ordering",
+   "label": "Own site, DoorDash Online Ordering",
+   "effective": "2026-12-04",
+   "headline": "Commission-free, but it carries a payment processing fee of an unpublished amount.",
+   "summary": "DoorDash's white-label ordering puts no commission on the order and no monthly software fee. Its pricing page says the orders carry a payment processing fee and does not print the amount.",
+   "fixed": 0.0,
+   "notes": [
+    "DoorDash's FAQ: \"Online Ordering orders are commission-free but do carry a payment processing fee.\"",
+    "The page publishes no percentage or fixed amount for that processing fee, so this site shows the net as a maximum rather than inventing the missing line."
+   ],
+   "sources": [
+    [
+     "DoorDash merchant pricing (US), Online Ordering",
+     "https://merchants.doordash.com/en-us/pricing"
+    ]
+   ]
+  },
+  {
+   "id": "own-ue-webshop-ca",
+   "platform": "direct",
+   "market": "ca",
+   "name": "Uber Eats Webshop",
+   "label": "Own site, Uber Eats Webshop",
+   "effective": "2026-12-04",
+   "headline": "2.9% order processing and no commission, from Uber's own page.",
+   "summary": "The only one of the three big platforms that prints the processing rate for its own-ordering product: Uber Eats Webshop in Canada is 2.9% with no commission.",
+   "fixed": 0.0,
+   "notes": [
+    "Uber's Canadian pricing page describes Webshop as \"a commission-free online ordering site that you control\" with a 2.9% order processing fee."
+   ],
+   "sources": [
+    [
+     "Uber Eats Canada pricing (Webshop)",
+     "https://merchants.ubereats.com/ca/en/pricing/"
+    ]
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "key": "dd-us-basic|delivery",
+   "plan": "dd-us-basic",
+   "platform": "doordash",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery commission",
+     "pct": 15.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-us-basic|pickup",
+   "plan": "dd-us-basic",
+   "platform": "doordash",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup commission",
+     "pct": 6.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-us-plus|delivery",
+   "plan": "dd-us-plus",
+   "platform": "doordash",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery commission",
+     "pct": 25.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-us-plus|pickup",
+   "plan": "dd-us-plus",
+   "platform": "doordash",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup commission",
+     "pct": 6.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-us-premier|delivery",
+   "plan": "dd-us-premier",
+   "platform": "doordash",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery commission",
+     "pct": 30.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-us-premier|pickup",
+   "plan": "dd-us-premier",
+   "platform": "doordash",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup commission",
+     "pct": 6.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-us-pickup|pickup",
+   "plan": "dd-us-pickup",
+   "platform": "doordash",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup commission",
+     "pct": 6.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-us-pickup|delivery",
+   "plan": "dd-us-pickup",
+   "platform": "doordash",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery commission",
+     "pct": 15.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-ca-basic|delivery",
+   "plan": "dd-ca-basic",
+   "platform": "doordash",
+   "market": "ca",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery commission",
+     "pct": 20.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-ca-basic|pickup",
+   "plan": "dd-ca-basic",
+   "platform": "doordash",
+   "market": "ca",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup commission",
+     "pct": 10.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-ca-plus|delivery",
+   "plan": "dd-ca-plus",
+   "platform": "doordash",
+   "market": "ca",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery commission",
+     "pct": 25.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-ca-plus|pickup",
+   "plan": "dd-ca-plus",
+   "platform": "doordash",
+   "market": "ca",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup commission",
+     "pct": 8.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-ca-premier|delivery",
+   "plan": "dd-ca-premier",
+   "platform": "doordash",
+   "market": "ca",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery commission",
+     "pct": 29.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dd-ca-premier|pickup",
+   "plan": "dd-ca-premier",
+   "platform": "doordash",
+   "market": "ca",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup commission",
+     "pct": 8.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite|delivery",
+   "plan": "ue-us-lite",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 20.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite|pickup",
+   "plan": "ue-us-lite",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 7.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-plus|delivery",
+   "plan": "ue-us-plus",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 25.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-plus|pickup",
+   "plan": "ue-us-plus",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 7.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-premium|delivery",
+   "plan": "ue-us-premium",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 30.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-premium|pickup",
+   "plan": "ue-us-premium",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 7.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-self|delivery",
+   "plan": "ue-us-self",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Self-delivery fee",
+     "pct": 15.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-self|pickup",
+   "plan": "ue-us-self",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 7.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-pickup|pickup",
+   "plan": "ue-us-pickup",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 7.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-pickup|delivery",
+   "plan": "ue-us-pickup",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 20.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-plus-one|delivery",
+   "plan": "ue-us-plus-one",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee, Uber One order",
+     "pct": 30.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-plus-one|pickup",
+   "plan": "ue-us-plus-one",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 7.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-ca-lite|delivery",
+   "plan": "ue-ca-lite",
+   "platform": "uber-eats",
+   "market": "ca",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 20.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-ca-lite|pickup",
+   "plan": "ue-ca-lite",
+   "platform": "uber-eats",
+   "market": "ca",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 10.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-ca-plus|delivery",
+   "plan": "ue-ca-plus",
+   "platform": "uber-eats",
+   "market": "ca",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 25.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-ca-plus|pickup",
+   "plan": "ue-ca-plus",
+   "platform": "uber-eats",
+   "market": "ca",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 10.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-ca-premium|delivery",
+   "plan": "ue-ca-premium",
+   "platform": "uber-eats",
+   "market": "ca",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 30.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-ca-premium|pickup",
+   "plan": "ue-ca-premium",
+   "platform": "uber-eats",
+   "market": "ca",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 10.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-ca-self|delivery",
+   "plan": "ue-ca-self",
+   "platform": "uber-eats",
+   "market": "ca",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Self-delivery fee",
+     "pct": 15.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-ca-self|pickup",
+   "plan": "ue-ca-self",
+   "platform": "uber-eats",
+   "market": "ca",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (validated in-store pricing)",
+     "pct": 10.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-ca-webshop|direct",
+   "plan": "ue-ca-webshop",
+   "platform": "uber-eats",
+   "market": "ca",
+   "channel": "direct",
+   "components": [
+    {
+     "name": "Order processing",
+     "pct": 2.9
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-uk-delivery|delivery",
+   "plan": "ue-uk-delivery",
+   "platform": "uber-eats",
+   "market": "uk",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery fee (excl. VAT)",
+     "pct": 30.0
+    },
+    {
+     "name": "VAT on the fee (20%)",
+     "pct": 6.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-uk-one|delivery",
+   "plan": "ue-uk-one",
+   "platform": "uber-eats",
+   "market": "uk",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery fee, Uber One (excl. VAT)",
+     "pct": 33.0
+    },
+    {
+     "name": "VAT on the fee (20%)",
+     "pct": 6.6
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-uk-self|self",
+   "plan": "ue-uk-self",
+   "platform": "uber-eats",
+   "market": "uk",
+   "channel": "self",
+   "components": [
+    {
+     "name": "Self-delivery fee (excl. VAT)",
+     "pct": 13.0
+    },
+    {
+     "name": "VAT on the fee (20%)",
+     "pct": 2.6
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-uk-pickup|pickup",
+   "plan": "ue-uk-pickup",
+   "platform": "uber-eats",
+   "market": "uk",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup fee (excl. VAT)",
+     "pct": 13.0
+    },
+    {
+     "name": "VAT on the fee (20%)",
+     "pct": 2.6
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "gh-us-basic|self",
+   "plan": "gh-us-basic",
+   "platform": "grubhub",
+   "market": "us",
+   "channel": "self",
+   "components": [
+    {
+     "name": "Marketing commission",
+     "pct": 5.0
+    },
+    {
+     "name": "Order processing",
+     "pct": 3.05
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "gh-us-basic|pickup",
+   "plan": "gh-us-basic",
+   "platform": "grubhub",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Marketing commission",
+     "pct": 5.0
+    },
+    {
+     "name": "Order processing",
+     "pct": 3.05
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "gh-us-basic-delivered|delivery",
+   "plan": "gh-us-basic-delivered",
+   "platform": "grubhub",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketing commission",
+     "pct": 5.0
+    },
+    {
+     "name": "Grubhub delivery fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Order processing",
+     "pct": 3.05
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "gh-us-plus|self",
+   "plan": "gh-us-plus",
+   "platform": "grubhub",
+   "market": "us",
+   "channel": "self",
+   "components": [
+    {
+     "name": "Marketing commission",
+     "pct": 15.0
+    },
+    {
+     "name": "Order processing",
+     "pct": 3.05
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "gh-us-plus|pickup",
+   "plan": "gh-us-plus",
+   "platform": "grubhub",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Marketing commission",
+     "pct": 15.0
+    },
+    {
+     "name": "Order processing",
+     "pct": 3.05
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "gh-us-plus-delivered|delivery",
+   "plan": "gh-us-plus-delivered",
+   "platform": "grubhub",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketing commission",
+     "pct": 15.0
+    },
+    {
+     "name": "Grubhub delivery fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Order processing",
+     "pct": 3.05
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "gh-us-all|self",
+   "plan": "gh-us-all",
+   "platform": "grubhub",
+   "market": "us",
+   "channel": "self",
+   "components": [
+    {
+     "name": "Marketing commission",
+     "pct": 20.0
+    },
+    {
+     "name": "Order processing",
+     "pct": 3.05
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "gh-us-all|pickup",
+   "plan": "gh-us-all",
+   "platform": "grubhub",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Marketing commission",
+     "pct": 20.0
+    },
+    {
+     "name": "Order processing",
+     "pct": 3.05
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "gh-us-all-delivered|delivery",
+   "plan": "gh-us-all-delivered",
+   "platform": "grubhub",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketing commission",
+     "pct": 20.0
+    },
+    {
+     "name": "Grubhub delivery fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Order processing",
+     "pct": 3.05
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "dl-uk-core|delivery",
+   "plan": "dl-uk-core",
+   "platform": "deliveroo",
+   "market": "uk",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Commission (not published)",
+     "pct": null
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dl-uk-mplus|self",
+   "plan": "dl-uk-mplus",
+   "platform": "deliveroo",
+   "market": "uk",
+   "channel": "self",
+   "components": [
+    {
+     "name": "Marketplace+ fee (not published)",
+     "pct": null
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dl-uk-mplus-riders|delivery",
+   "plan": "dl-uk-mplus-riders",
+   "platform": "deliveroo",
+   "market": "uk",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace+ fee, rider network (excl. VAT)",
+     "pct": 35.0
+    },
+    {
+     "name": "VAT on the fee (20%)",
+     "pct": 7.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "dl-uk-pickup|pickup",
+   "plan": "dl-uk-pickup",
+   "platform": "deliveroo",
+   "market": "uk",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Pickup service fee (not published)",
+     "pct": null
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "je-uk-own|self",
+   "plan": "je-uk-own",
+   "platform": "just-eat",
+   "market": "uk",
+   "channel": "self",
+   "components": [
+    {
+     "name": "Commission (excl. VAT)",
+     "pct": 14.0
+    },
+    {
+     "name": "VAT on the fee (20%)",
+     "pct": 2.8
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "je-uk-delivered|delivery",
+   "plan": "je-uk-delivered",
+   "platform": "just-eat",
+   "market": "uk",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Commission (excl. VAT)",
+     "pct": 30.0
+    },
+    {
+     "name": "VAT on the fee (20%)",
+     "pct": 6.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-nyc|delivery",
+   "plan": "ue-us-lite-nyc",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Basic service fee (5%)",
+     "pct": 5.0
+    },
+    {
+     "name": "Delivery fee (15%)",
+     "pct": 15.0
+    },
+    {
+     "name": "Transaction fee (3%)",
+     "pct": 3.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-nyc|pickup",
+   "plan": "ue-us-lite-nyc",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Basic service fee (5%)",
+     "pct": 5.0
+    },
+    {
+     "name": "Transaction fee (3%)",
+     "pct": 3.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-dc|delivery",
+   "plan": "ue-us-lite-dc",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 15.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-sf|delivery",
+   "plan": "ue-us-lite-sf",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 15.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-seattle|delivery",
+   "plan": "ue-us-lite-seattle",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 15.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-minneapolis|delivery",
+   "plan": "ue-us-lite-minneapolis",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Marketplace fee",
+     "pct": 15.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-philadelphia|delivery",
+   "plan": "ue-us-lite-philadelphia",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery fee (10%)",
+     "pct": 10.0
+    },
+    {
+     "name": "Other fees (5%)",
+     "pct": 5.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-philadelphia|pickup",
+   "plan": "ue-us-lite-philadelphia",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Marketplace fee, pickup",
+     "pct": 5.0
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-portland|delivery",
+   "plan": "ue-us-lite-portland",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "delivery",
+   "components": [
+    {
+     "name": "Delivery service fee",
+     "pct": 15.0
+    },
+    {
+     "name": "Payment processing (pass-through, not published)",
+     "pct": null
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "ue-us-lite-portland|pickup",
+   "plan": "ue-us-lite-portland",
+   "platform": "uber-eats",
+   "market": "us",
+   "channel": "pickup",
+   "components": [
+    {
+     "name": "Takeout service fee",
+     "pct": 4.0
+    },
+    {
+     "name": "Payment processing (pass-through, not published)",
+     "pct": null
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "own-stripe-us|direct",
+   "plan": "own-stripe-us",
+   "platform": "direct",
+   "market": "us",
+   "channel": "direct",
+   "components": [
+    {
+     "name": "Card processing (Stripe, domestic)",
+     "pct": 2.9
+    }
+   ],
+   "fixed": 0.3
+  },
+  {
+   "key": "own-dd-online-us|direct",
+   "plan": "own-dd-online-us",
+   "platform": "direct",
+   "market": "us",
+   "channel": "direct",
+   "components": [
+    {
+     "name": "Commission",
+     "pct": 0.0
+    },
+    {
+     "name": "Payment processing (amount not published)",
+     "pct": null
+    }
+   ],
+   "fixed": 0.0
+  },
+  {
+   "key": "own-ue-webshop-ca|direct",
+   "plan": "own-ue-webshop-ca",
+   "platform": "direct",
+   "market": "ca",
+   "channel": "direct",
+   "components": [
+    {
+     "name": "Order processing (Webshop)",
+     "pct": 2.9
+    }
+   ],
+   "fixed": 0.0
+  }
+ ],
+ "city_caps": [
+  {
+   "slug": "new-york-city",
+   "name": "New York City",
+   "state": "NY",
+   "status": "in force",
+   "effective": "2025-06-30",
+   "law": "NYC Administrative Code §20-563.3",
+   "law_name": "Local Law 79 of 2025 (amending Local Laws 100 and 103 of 2021)",
+   "basic_total": 23.0,
+   "max_total": 43.0,
+   "agency": "Department of Consumer and Worker Protection (DCWP)",
+   "headline": "Delivery 15%, basic service 5%, card processing 3%, and an optional enhanced service of up to 20%.",
+   "summary": "New York caps each kind of fee separately: a 15% delivery fee, a 5% basic service fee, a 3% transaction fee, and up to 20% for optional enhanced services. The cheapest legal package is 23% of the order; all four caps together reach 43%.",
+   "caps": [
+    {
+     "kind": "Delivery fee",
+     "pct": 15.0,
+     "note": "Per order or as a monthly average; the app must then deliver within at least 1 mile of the restaurant."
+    },
+    {
+     "kind": "Basic service fee",
+     "pct": 5.0,
+     "note": "Listing plus search visibility on every platform the app runs."
+    },
+    {
+     "kind": "Transaction fee",
+     "pct": 3.0,
+     "note": "More only where the app passes through exactly what its processor charged, with proof."
+    }
+   ],
+   "enhanced": {
+    "kind": "Enhanced service fee",
+    "pct": 20.0,
+    "note": "Optional, and only from an app that also offers a plan at the 5% basic service fee."
+   },
+   "changes": [
+    "Local Law 79 of 2025 added the enhanced service fee and took effect on 30 June 2025.",
+    "The underlying 15% / 5% / 3% caps date from 2021, when the city made its pandemic caps permanent.",
+    "Apps had 30 days from 30 June 2025 to tell existing restaurants what they offer and which caps apply; a later fee change takes effect at least 30 days after notice."
+   ],
+   "sources": [
+    [
+     "NYC DCWP, Restaurants Using Delivery Apps",
+     "https://www.nyc.gov/site/dca/businesses/Restaurants-Using-Delivery-Apps.page"
+    ],
+    [
+     "Local Law 79 of 2025, full text",
+     "https://legistar.council.nyc.gov/LegislationDetail.aspx?GUID=874ADD05-D520-4896-BA03-79A18349EADD&ID=6632578"
+    ]
+   ],
+   "complaint": "DCWP Online Services takes complaints about unlicensed apps and fee-cap violations."
+  },
+  {
+   "slug": "san-francisco",
+   "name": "San Francisco",
+   "state": "CA",
+   "status": "in force",
+   "effective": "2023-01-31",
+   "law": "San Francisco Police Code Article 53, §5302",
+   "law_name": "Ordinance 234-20 (2020), amended by Ordinance 164-22 (2022)",
+   "basic_total": 15.0,
+   "max_total": null,
+   "agency": "Office of Economic and Workforce Development (OEWD)",
+   "headline": "15% cap on all per-order fees, with a core-delivery exception since 31 January 2023.",
+   "summary": "San Francisco caps the total of every fee, commission or charge at 15% of the order's menu price. Since 31 January 2023 an app that offers every covered restaurant \"core delivery service\" for 15% or less may also sell more expensive plans.",
+   "caps": [
+    {
+     "kind": "All fees per online order",
+     "pct": 15.0,
+     "note": "Per order and over each fee period; the purchase price is the menu price, excluding tax and tips."
+    }
+   ],
+   "enhanced": null,
+   "changes": [
+    "The 15% cap arrived with Ordinance 234-20, effective 21 December 2020.",
+    "Ordinance 164-22 added the core-delivery exception from 31 January 2023: an app that offers listing, discoverability and delivery for 15% or less is no longer bound by the cap on its other plans.",
+    "Covered restaurants are non-formula-retail restaurants in the city; apps with at least 20 separately owned establishments are covered."
+   ],
+   "sources": [
+    [
+     "SF OEWD, FAQ on delivery service regulations",
+     "https://www.sf.gov/reports--november-2022--frequently-asked-questions-delivery-service-regulations"
+    ],
+    [
+     "Police Code §5302, cap on per-order fees",
+     "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-51752"
+    ]
+   ],
+   "complaint": "OEWD takes reports of suspected Article 53 violations; penalties run to $1,000 per violation."
+  },
+  {
+   "slug": "seattle",
+   "name": "Seattle",
+   "state": "WA",
+   "status": "in force",
+   "effective": "2022-08-03",
+   "law": "Seattle Municipal Code chapter 7.30, §7.30.032",
+   "law_name": "Ordinance 126639 (2022)",
+   "basic_total": 15.0,
+   "max_total": null,
+   "agency": "Department of Finance and Administrative Services",
+   "headline": "15% cap on delivery-service fees, with a written opt-out.",
+   "summary": "Seattle limits what a platform may charge a restaurant for delivery services to 15% of the order. A restaurant may opt out and pay more only if the platform also offers a package that includes delivery at 15% or less.",
+   "caps": [
+    {
+     "kind": "Delivery-service fee",
+     "pct": 15.0,
+     "note": "Per order, on the purchase price (menu price, excluding tax, tips and other fees)."
+    }
+   ],
+   "enhanced": null,
+   "changes": [
+    "Ordinance 126367 created chapter 7.30 in 2021; Ordinance 126639 replaced the temporary cap with the permanent one in August 2022.",
+    "The opt-out in §7.30.032.B requires the platform to offer a 15% delivery package, to provide it within 30 days of a written request, and to charge above 15% only for services beyond delivery."
+   ],
+   "sources": [
+    [
+     "Ordinance 126639, amending chapter 7.30 (full text)",
+     "https://seattle.legistar.com/LegislationDetail.aspx?FullText=1&GUID=4D7F0FD6-1C98-4702-93DE-466E38F91A1F&ID=5736884&Options=ID%7CText%7C&Search=delivery+cap"
+    ]
+   ],
+   "complaint": "Violations are a Class 1 civil infraction ($250 plus assessments) and can be reported to the Director of Finance and Administrative Services."
+  },
+  {
+   "slug": "philadelphia",
+   "name": "Philadelphia",
+   "state": "PA",
+   "status": "in force",
+   "effective": "2022-01-18",
+   "law": "Philadelphia Code §9-5104",
+   "law_name": "Bill No. 210670 (signed 18 January 2022)",
+   "basic_total": 15.0,
+   "max_total": null,
+   "agency": "Department of Commerce",
+   "headline": "10% for delivery plus 5% for every other fee — 15% in total.",
+   "summary": "Philadelphia splits the 15% differently from every other city: no more than 10% of the order for delivery and no more than 5% for any other fee. A restaurant can opt out and agree to higher fees, but only if a capped delivery-and-marketing option remains available.",
+   "caps": [
+    {
+     "kind": "Delivery fee",
+     "pct": 10.0,
+     "note": "§9-5104(1)(a)."
+    },
+    {
+     "kind": "Any other fee",
+     "pct": 5.0,
+     "note": "§9-5104(1)(b)."
+    }
+   ],
+   "enhanced": null,
+   "changes": [
+    "Bill No. 200344 created the caps for the public health emergency in 2020.",
+    "Bill No. 210670 made them apply to every agreement entered into, renewed, extended or amended after 30 November 2021, and added the opt-out conditions.",
+    "The chapter also sets escalating penalties for fee-cap violations, and bars an app from cutting driver pay or garnishing tips to pay for the cap."
+   ],
+   "sources": [
+    [
+     "City of Philadelphia, guidance on the 15% maximum",
+     "https://www.phila.gov/2023-08-23-guidance-on-maximum-delivery-fee-that-all-third-party-delivery-platforms-can-charge-food-businesses/"
+    ],
+    [
+     "Bill No. 210670 (Legistar record and text)",
+     "https://phila.legistar.com/LegislationDetail.aspx?GUID=4AD63195-783B-4B77-B23B-3A693A725AB5&ID=5143660"
+    ]
+   ],
+   "complaint": "Complaints go to the Department of Commerce, with a statement affirming the fee exceeds 10% and/or 5% and that no opt-out agreement is in force."
+  },
+  {
+   "slug": "minneapolis",
+   "name": "Minneapolis",
+   "state": "MN",
+   "status": "in force",
+   "effective": "2021-12-10",
+   "law": "Minneapolis Code of Ordinances chapter 353, §353.20",
+   "law_name": "Ordinance 2021-058",
+   "basic_total": 15.0,
+   "max_total": null,
+   "agency": "Business Licensing",
+   "headline": "15% commission for delivery, and no fee the restaurant did not agree to.",
+   "summary": "Minneapolis caps the commission for delivery at 15% of the menu price. A restaurant may choose to pay more for advertising or other services, and an app that offers a 15%-or-less delivery option may sell higher-priced plans.",
+   "caps": [
+    {
+     "kind": "Commission for delivery",
+     "pct": 15.0,
+     "note": "§353.20(c); the purchase price excludes tax, tips and other fees."
+    }
+   ],
+   "enhanced": null,
+   "changes": [
+    "Mayor Jacob Frey capped fees at 15% by emergency regulation in December 2020.",
+    "Ordinance 2021-058, adopted 10 December 2021, made the cap permanent and created chapter 353.",
+    "The chapter also bars fees a restaurant has not voluntarily agreed to, and charges for phone calls that produce no sale."
+   ],
+   "sources": [
+    [
+     "Minneapolis Code chapter 353 (Third-Party Delivery Services)",
+     "https://library.municode.com/mn/minneapolis/codes/code_of_ordinances?nodeId=COOR_TIT13LIBURE_CH353THRTDESE"
+    ],
+    [
+     "City of Minneapolis, ordinance request for council action (2021)",
+     "https://lims.minneapolismn.gov/Download/FileV2/25290/Third-Party-Delivery-Services-Ordinance-RCA-Nov-9-2021.pdf"
+    ]
+   ],
+   "complaint": "Written complaints go to the city's licensing official, who can issue administrative citations."
+  },
+  {
+   "slug": "washington-dc",
+   "name": "Washington, D.C.",
+   "state": "DC",
+   "status": "in force",
+   "effective": "2023-03-10",
+   "law": "District of Columbia Code §48-654",
+   "law_name": "Fair Meals Delivery Act of 2022 (D.C. Law 24-292)",
+   "basic_total": 15.0,
+   "max_total": null,
+   "agency": "Office of the Attorney General (consumer protection)",
+   "headline": "15% for delivered orders and 5% where the platform does not deliver.",
+   "summary": "The District caps the total of a platform's fees at 15% of the online order's purchase price, or 5% where the platform does not deliver the order. An app that offers core delivery at 15% or less escapes the cap.",
+   "caps": [
+    {
+     "kind": "All fees, delivered",
+     "pct": 15.0,
+     "note": "§48-654(a): the total per online order."
+    },
+    {
+     "kind": "All fees, not delivered",
+     "pct": 5.0,
+     "note": "Same subsection, where the platform does not deliver the order."
+    }
+   ],
+   "enhanced": null,
+   "changes": [
+    "D.C. Law 24-292 took effect on 10 March 2023, codifying a cap that had run as emergency legislation since 2020.",
+    "A platform that offers core delivery service at 15% or less, and notified existing restaurants within 30 days, is exempt from the 15% cap.",
+    "The chapter also requires customer-facing fee disclosure and a 4-mile minimum delivery radius."
+   ],
+   "sources": [
+    [
+     "D.C. Code §48-654, Limitation on fees",
+     "https://code.dccouncil.gov/us/dc/council/code/sections/48-654"
+    ],
+    [
+     "Fair Meals Delivery Act of 2022 (D.C. Law 24-292)",
+     "https://code.dccouncil.gov/us/dc/council/laws/24-292"
+    ]
+   ],
+   "complaint": "The Act is District law; a complaint about a platform's fees goes to the Office of the Attorney General."
+  },
+  {
+   "slug": "portland",
+   "name": "Portland",
+   "state": "OR",
+   "status": "in force",
+   "effective": "2023-03-01",
+   "law": "Portland City Code chapter 7.27, §7.27.020",
+   "law_name": "Ordinance 191126 (passed 4 January 2023)",
+   "basic_total": 15.0,
+   "max_total": null,
+   "agency": "Revenue Division",
+   "headline": "15% for delivery (minimum $1.50), 4% for takeout, plus a pass-through transaction fee.",
+   "summary": "Portland is the only city on this site with a separate takeout cap: 15% for delivery, 4% for orders the platform does not deliver, and a transaction fee passed through at no markup. Orders under $10 may be charged up to $1.50 instead of 15%.",
+   "caps": [
+    {
+     "kind": "Delivery service",
+     "pct": 15.0,
+     "note": "Orders under $10: maximum $1.50."
+    },
+    {
+     "kind": "Takeout service",
+     "pct": 4.0,
+     "note": "Orders the platform does not deliver."
+    },
+    {
+     "kind": "Transaction fee",
+     "pct": null,
+     "note": "Only the exact amount the payment processor charged the platform, with proof."
+    }
+   ],
+   "enhanced": null,
+   "changes": [
+    "A temporary 10% delivery / 5% takeout cap ran from 29 June 2020 to 28 February 2023.",
+    "Ordinance 191126 replaced it on 1 March 2023: delivery up to 15%, takeout down to 4%, and the transaction fee pass-through added.",
+    "An app that offers delivery at 15% or less and takeout at 4% or less may sell higher-priced services beyond those."
+   ],
+   "sources": [
+    [
+     "Portland City Code chapter 7.27",
+     "https://www.portland.gov/code/7/27"
+    ],
+    [
+     "Ordinance 191126 (passed 4 January 2023)",
+     "https://www.portland.gov/council/documents/ordinance/passed/191126"
+    ],
+    [
+     "Revenue Division, file a complaint",
+     "https://www.portland.gov/revenue/file-delivery-fee-complaint"
+    ]
+   ],
+   "complaint": "Complaints go to the Revenue Division, which enforces chapter 7.27."
+  },
+  {
+   "slug": "chicago",
+   "name": "Chicago",
+   "state": "IL",
+   "status": "expired",
+   "effective": "2021-10-31",
+   "law": "Chicago Ordinance 2021-2862 (expired)",
+   "law_name": "Chi Biz Strong Initiative delivery rules",
+   "basic_total": 0.0,
+   "max_total": null,
+   "agency": "Department of Business Affairs and Consumer Protection (BACP)",
+   "headline": "Chicago's 15% cap expired on 31 October 2021. There is no cap today.",
+   "summary": "Chicago capped third-party delivery fees at 15% during the pandemic and let every one of those rules lapse on 31 October 2021. Restaurants there now pay whatever their agreements say — 30% on DoorDash Premier is lawful in Chicago in a way it is not in New York or San Francisco.",
+   "caps": [],
+   "enhanced": null,
+   "changes": [
+    "Ordinance 2021-2862 took effect on 24 September 2021, allowing a 15% delivery option and higher fees where that option existed.",
+    "The city's BACP notice said all third-party food delivery fee-cap regulations would expire on 31 October 2021.",
+    "Illinois has no statewide cap, and no later Chicago cap was found when this page was checked."
+   ],
+   "sources": [
+    [
+     "Illinois State Bar Association, 2021 update on delivery legislation",
+     "https://www.isba.org/sections/foodlaw/newsletter/2021/12/2021updatethirdpartyfooddeliveryservicelawsuitsand"
+    ],
+    [
+     "Illinois Restaurant Association, notice on the expiry",
+     "https://www.illinoisrestaurants.org/news/576622/Delivery-Fee-Updates-RRF-Move-Blocked-OHare-Concessions.htm"
+    ],
+    [
+     "Chicago BACP, third-party delivery industry notice (5 August 2021)",
+     "https://www.chicago.gov/content/dam/city/depts/bacp/general/COVID-19/ThirdPartyDeliveryRegulations_IndustryNotice_8-5-21.pdf"
+    ]
+   ],
+   "complaint": "Fees above 15% are lawful today; a restaurant's remedy is its contract, not the city."
+  }
+ ],
+ "scheduled_changes": [
+  {
+   "date": "2027-01-01",
+   "platform": "uber-eats",
+   "market": "us",
+   "what": "Uber Eats Dine Out orders move from 0% to 7%",
+   "short": "Uber Eats Dine Out (US) 0% → 7%",
+   "source": [
+    "Uber Eats marketplace fee change",
+    "https://help.uber.com/merchants-and-restaurants/article/uber-eats-marketplace-fee-changes--?nodeId=2cec9c6f-a7b8-47b5-8cc8-07c8a2c24569"
+   ]
+  }
+ ],
+ "license": "Free to use with attribution and the checked date."
+}

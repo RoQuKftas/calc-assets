@@ -1,0 +1,108 @@
+record,key,plan,platform,market,channel,component,pct,published,fixed_per_order,currency,effective_from,source
+scenario,dd-us-basic|delivery,dd-us-basic,doordash,us,delivery,Delivery commission,15,yes,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,dd-us-basic|pickup,dd-us-basic,doordash,us,pickup,Pickup commission,6,yes,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,dd-us-plus|delivery,dd-us-plus,doordash,us,delivery,Delivery commission,25,yes,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,dd-us-plus|pickup,dd-us-plus,doordash,us,pickup,Pickup commission,6,yes,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,dd-us-premier|delivery,dd-us-premier,doordash,us,delivery,Delivery commission,30,yes,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,dd-us-premier|pickup,dd-us-premier,doordash,us,pickup,Pickup commission,6,yes,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,dd-us-pickup|pickup,dd-us-pickup,doordash,us,pickup,Pickup commission,6,yes,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,dd-us-pickup|delivery,dd-us-pickup,doordash,us,delivery,Delivery commission,15,yes,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,dd-ca-basic|delivery,dd-ca-basic,doordash,ca,delivery,Delivery commission,20,yes,,CAD,2026-12-04,https://merchants.doordash.com/en-ca/pricing
+scenario,dd-ca-basic|pickup,dd-ca-basic,doordash,ca,pickup,Pickup commission,10,yes,,CAD,2026-12-04,https://merchants.doordash.com/en-ca/pricing
+scenario,dd-ca-plus|delivery,dd-ca-plus,doordash,ca,delivery,Delivery commission,25,yes,,CAD,2026-12-04,https://merchants.doordash.com/en-ca/pricing
+scenario,dd-ca-plus|pickup,dd-ca-plus,doordash,ca,pickup,Pickup commission,8,yes,,CAD,2026-12-04,https://merchants.doordash.com/en-ca/pricing
+scenario,dd-ca-premier|delivery,dd-ca-premier,doordash,ca,delivery,Delivery commission,29,yes,,CAD,2026-12-04,https://merchants.doordash.com/en-ca/pricing
+scenario,dd-ca-premier|pickup,dd-ca-premier,doordash,ca,pickup,Pickup commission,8,yes,,CAD,2026-12-04,https://merchants.doordash.com/en-ca/pricing
+scenario,ue-us-lite|delivery,ue-us-lite,uber-eats,us,delivery,Marketplace fee,20,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite|pickup,ue-us-lite,uber-eats,us,pickup,Pickup fee (validated in-store pricing),7,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-plus|delivery,ue-us-plus,uber-eats,us,delivery,Marketplace fee,25,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-plus|pickup,ue-us-plus,uber-eats,us,pickup,Pickup fee (validated in-store pricing),7,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-premium|delivery,ue-us-premium,uber-eats,us,delivery,Marketplace fee,30,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-premium|pickup,ue-us-premium,uber-eats,us,pickup,Pickup fee (validated in-store pricing),7,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-self|delivery,ue-us-self,uber-eats,us,delivery,Self-delivery fee,15,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-self|pickup,ue-us-self,uber-eats,us,pickup,Pickup fee (validated in-store pricing),7,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-pickup|pickup,ue-us-pickup,uber-eats,us,pickup,Pickup fee (validated in-store pricing),7,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-pickup|delivery,ue-us-pickup,uber-eats,us,delivery,Marketplace fee,20,yes,,USD,2026-03-11,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-plus-one|delivery,ue-us-plus-one,uber-eats,us,delivery,"Marketplace fee, Uber One order",30,yes,,USD,2026-03-11,https://www.uber.com/us/en/legal/uber-eats-merchant-terms-and-conditions/
+scenario,ue-us-plus-one|pickup,ue-us-plus-one,uber-eats,us,pickup,Pickup fee (validated in-store pricing),7,yes,,USD,2026-03-11,https://www.uber.com/us/en/legal/uber-eats-merchant-terms-and-conditions/
+scenario,ue-ca-lite|delivery,ue-ca-lite,uber-eats,ca,delivery,Marketplace fee,20,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+scenario,ue-ca-lite|pickup,ue-ca-lite,uber-eats,ca,pickup,Pickup fee (validated in-store pricing),10,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+scenario,ue-ca-plus|delivery,ue-ca-plus,uber-eats,ca,delivery,Marketplace fee,25,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+scenario,ue-ca-plus|pickup,ue-ca-plus,uber-eats,ca,pickup,Pickup fee (validated in-store pricing),10,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+scenario,ue-ca-premium|delivery,ue-ca-premium,uber-eats,ca,delivery,Marketplace fee,30,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+scenario,ue-ca-premium|pickup,ue-ca-premium,uber-eats,ca,pickup,Pickup fee (validated in-store pricing),10,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+scenario,ue-ca-self|delivery,ue-ca-self,uber-eats,ca,delivery,Self-delivery fee,15,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+scenario,ue-ca-self|pickup,ue-ca-self,uber-eats,ca,pickup,Pickup fee (validated in-store pricing),10,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+scenario,ue-ca-webshop|direct,ue-ca-webshop,uber-eats,ca,direct,Order processing,2.9,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+scenario,ue-uk-delivery|delivery,ue-uk-delivery,uber-eats,uk,delivery,Delivery fee (excl. VAT),30,yes,,GBP,2026-12-04,https://merchants.ubereats.com/gb/en/pricing/
+scenario,ue-uk-delivery|delivery,ue-uk-delivery,uber-eats,uk,delivery,VAT on the fee (20%),6,yes,,GBP,2026-12-04,https://merchants.ubereats.com/gb/en/pricing/
+scenario,ue-uk-one|delivery,ue-uk-one,uber-eats,uk,delivery,"Delivery fee, Uber One (excl. VAT)",33,yes,,GBP,2026-12-04,https://merchants.ubereats.com/gb/en/pricing/
+scenario,ue-uk-one|delivery,ue-uk-one,uber-eats,uk,delivery,VAT on the fee (20%),6.6,yes,,GBP,2026-12-04,https://merchants.ubereats.com/gb/en/pricing/
+scenario,ue-uk-self|self,ue-uk-self,uber-eats,uk,self,Self-delivery fee (excl. VAT),13,yes,,GBP,2026-12-04,https://merchants.ubereats.com/gb/en/pricing/
+scenario,ue-uk-self|self,ue-uk-self,uber-eats,uk,self,VAT on the fee (20%),2.6,yes,,GBP,2026-12-04,https://merchants.ubereats.com/gb/en/pricing/
+scenario,ue-uk-pickup|pickup,ue-uk-pickup,uber-eats,uk,pickup,Pickup fee (excl. VAT),13,yes,,GBP,2026-12-04,https://merchants.ubereats.com/gb/en/pricing/
+scenario,ue-uk-pickup|pickup,ue-uk-pickup,uber-eats,uk,pickup,VAT on the fee (20%),2.6,yes,,GBP,2026-12-04,https://merchants.ubereats.com/gb/en/pricing/
+scenario,gh-us-basic|self,gh-us-basic,grubhub,us,self,Marketing commission,5,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-basic|self,gh-us-basic,grubhub,us,self,Order processing,3.05,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-basic|pickup,gh-us-basic,grubhub,us,pickup,Marketing commission,5,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-basic|pickup,gh-us-basic,grubhub,us,pickup,Order processing,3.05,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-basic-delivered|delivery,gh-us-basic-delivered,grubhub,us,delivery,Marketing commission,5,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-basic-delivered|delivery,gh-us-basic-delivered,grubhub,us,delivery,Grubhub delivery fee,10,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-basic-delivered|delivery,gh-us-basic-delivered,grubhub,us,delivery,Order processing,3.05,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-plus|self,gh-us-plus,grubhub,us,self,Marketing commission,15,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-plus|self,gh-us-plus,grubhub,us,self,Order processing,3.05,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-plus|pickup,gh-us-plus,grubhub,us,pickup,Marketing commission,15,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-plus|pickup,gh-us-plus,grubhub,us,pickup,Order processing,3.05,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-plus-delivered|delivery,gh-us-plus-delivered,grubhub,us,delivery,Marketing commission,15,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-plus-delivered|delivery,gh-us-plus-delivered,grubhub,us,delivery,Grubhub delivery fee,10,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-plus-delivered|delivery,gh-us-plus-delivered,grubhub,us,delivery,Order processing,3.05,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-all|self,gh-us-all,grubhub,us,self,Marketing commission,20,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-all|self,gh-us-all,grubhub,us,self,Order processing,3.05,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-all|pickup,gh-us-all,grubhub,us,pickup,Marketing commission,20,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-all|pickup,gh-us-all,grubhub,us,pickup,Order processing,3.05,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-all-delivered|delivery,gh-us-all-delivered,grubhub,us,delivery,Marketing commission,20,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-all-delivered|delivery,gh-us-all-delivered,grubhub,us,delivery,Grubhub delivery fee,10,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,gh-us-all-delivered|delivery,gh-us-all-delivered,grubhub,us,delivery,Order processing,3.05,yes,0.3,USD,2026-12-04,https://get.grubhub.com/grubhub-pricing-and-fees/
+scenario,dl-uk-core|delivery,dl-uk-core,deliveroo,uk,delivery,Commission (not published),,no,,GBP,2026-12-04,https://merchants.deliveroo.com/en-GB
+scenario,dl-uk-mplus|self,dl-uk-mplus,deliveroo,uk,self,Marketplace+ fee (not published),,no,,GBP,2026-12-04,https://merchants.deliveroo.com/en-GB
+scenario,dl-uk-mplus-riders|delivery,dl-uk-mplus-riders,deliveroo,uk,delivery,"Marketplace+ fee, rider network (excl. VAT)",35,yes,,GBP,2026-12-04,https://merchants.deliveroo.com/legal/terms
+scenario,dl-uk-mplus-riders|delivery,dl-uk-mplus-riders,deliveroo,uk,delivery,VAT on the fee (20%),7,yes,,GBP,2026-12-04,https://merchants.deliveroo.com/legal/terms
+scenario,dl-uk-pickup|pickup,dl-uk-pickup,deliveroo,uk,pickup,Pickup service fee (not published),,no,,GBP,2026-12-04,https://merchants.deliveroo.com/legal/terms
+scenario,je-uk-own|self,je-uk-own,just-eat,uk,self,Commission (excl. VAT),14,yes,,GBP,2026-12-04,https://www.just-eat.co.uk/partner/signup/
+scenario,je-uk-own|self,je-uk-own,just-eat,uk,self,VAT on the fee (20%),2.8,yes,,GBP,2026-12-04,https://www.just-eat.co.uk/partner/signup/
+scenario,je-uk-delivered|delivery,je-uk-delivered,just-eat,uk,delivery,Commission (excl. VAT),30,yes,,GBP,2026-12-04,https://www.just-eat.co.uk/partner/signup/
+scenario,je-uk-delivered|delivery,je-uk-delivered,just-eat,uk,delivery,VAT on the fee (20%),6,yes,,GBP,2026-12-04,https://www.just-eat.co.uk/partner/signup/
+scenario,ue-us-lite-nyc|delivery,ue-us-lite-nyc,uber-eats,us,delivery,Basic service fee (5%),5,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-nyc|delivery,ue-us-lite-nyc,uber-eats,us,delivery,Delivery fee (15%),15,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-nyc|delivery,ue-us-lite-nyc,uber-eats,us,delivery,Transaction fee (3%),3,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-nyc|pickup,ue-us-lite-nyc,uber-eats,us,pickup,Basic service fee (5%),5,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-nyc|pickup,ue-us-lite-nyc,uber-eats,us,pickup,Transaction fee (3%),3,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-dc|delivery,ue-us-lite-dc,uber-eats,us,delivery,Marketplace fee,15,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-sf|delivery,ue-us-lite-sf,uber-eats,us,delivery,Marketplace fee,15,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-seattle|delivery,ue-us-lite-seattle,uber-eats,us,delivery,Marketplace fee,15,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-minneapolis|delivery,ue-us-lite-minneapolis,uber-eats,us,delivery,Marketplace fee,15,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-philadelphia|delivery,ue-us-lite-philadelphia,uber-eats,us,delivery,Delivery fee (10%),10,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-philadelphia|delivery,ue-us-lite-philadelphia,uber-eats,us,delivery,Other fees (5%),5,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-philadelphia|pickup,ue-us-lite-philadelphia,uber-eats,us,pickup,"Marketplace fee, pickup",5,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-portland|delivery,ue-us-lite-portland,uber-eats,us,delivery,Delivery service fee,15,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-portland|delivery,ue-us-lite-portland,uber-eats,us,delivery,"Payment processing (pass-through, not published)",,no,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-portland|pickup,ue-us-lite-portland,uber-eats,us,pickup,Takeout service fee,4,yes,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,ue-us-lite-portland|pickup,ue-us-lite-portland,uber-eats,us,pickup,"Payment processing (pass-through, not published)",,no,,USD,2026-12-04,https://merchants.ubereats.com/us/en/pricing/
+scenario,own-stripe-us|direct,own-stripe-us,direct,us,direct,"Card processing (Stripe, domestic)",2.9,yes,0.3,USD,2026-12-04,https://stripe.com/pricing
+scenario,own-dd-online-us|direct,own-dd-online-us,direct,us,direct,Commission,0,yes,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,own-dd-online-us|direct,own-dd-online-us,direct,us,direct,Payment processing (amount not published),,no,,USD,2026-12-04,https://merchants.doordash.com/en-us/pricing
+scenario,own-ue-webshop-ca|direct,own-ue-webshop-ca,direct,ca,direct,Order processing (Webshop),2.9,yes,,CAD,2026-12-04,https://merchants.ubereats.com/ca/en/pricing/
+city_cap,new-york-city,NYC Administrative Code §20-563.3,city,us,,Delivery fee,15,yes,,USD,2025-06-30,https://www.nyc.gov/site/dca/businesses/Restaurants-Using-Delivery-Apps.page
+city_cap,new-york-city,NYC Administrative Code §20-563.3,city,us,,Basic service fee,5,yes,,USD,2025-06-30,https://www.nyc.gov/site/dca/businesses/Restaurants-Using-Delivery-Apps.page
+city_cap,new-york-city,NYC Administrative Code §20-563.3,city,us,,Transaction fee,3,yes,,USD,2025-06-30,https://www.nyc.gov/site/dca/businesses/Restaurants-Using-Delivery-Apps.page
+city_cap,new-york-city,NYC Administrative Code §20-563.3,city,us,,Enhanced service fee,20,yes,,USD,2025-06-30,https://www.nyc.gov/site/dca/businesses/Restaurants-Using-Delivery-Apps.page
+city_cap,san-francisco,"San Francisco Police Code Article 53, §5302",city,us,,All fees per online order,15,yes,,USD,2023-01-31,https://www.sf.gov/reports--november-2022--frequently-asked-questions-delivery-service-regulations
+city_cap,seattle,"Seattle Municipal Code chapter 7.30, §7.30.032",city,us,,Delivery-service fee,15,yes,,USD,2022-08-03,https://seattle.legistar.com/LegislationDetail.aspx?FullText=1&GUID=4D7F0FD6-1C98-4702-93DE-466E38F91A1F&ID=5736884&Options=ID%7CText%7C&Search=delivery+cap
+city_cap,philadelphia,Philadelphia Code §9-5104,city,us,,Delivery fee,10,yes,,USD,2022-01-18,https://www.phila.gov/2023-08-23-guidance-on-maximum-delivery-fee-that-all-third-party-delivery-platforms-can-charge-food-businesses/
+city_cap,philadelphia,Philadelphia Code §9-5104,city,us,,Any other fee,5,yes,,USD,2022-01-18,https://www.phila.gov/2023-08-23-guidance-on-maximum-delivery-fee-that-all-third-party-delivery-platforms-can-charge-food-businesses/
+city_cap,minneapolis,"Minneapolis Code of Ordinances chapter 353, §353.20",city,us,,Commission for delivery,15,yes,,USD,2021-12-10,https://library.municode.com/mn/minneapolis/codes/code_of_ordinances?nodeId=COOR_TIT13LIBURE_CH353THRTDESE
+city_cap,washington-dc,District of Columbia Code §48-654,city,us,,"All fees, delivered",15,yes,,USD,2023-03-10,https://code.dccouncil.gov/us/dc/council/code/sections/48-654
+city_cap,washington-dc,District of Columbia Code §48-654,city,us,,"All fees, not delivered",5,yes,,USD,2023-03-10,https://code.dccouncil.gov/us/dc/council/code/sections/48-654
+city_cap,portland,"Portland City Code chapter 7.27, §7.27.020",city,us,,Delivery service,15,yes,,USD,2023-03-01,https://www.portland.gov/code/7/27
+city_cap,portland,"Portland City Code chapter 7.27, §7.27.020",city,us,,Takeout service,4,yes,,USD,2023-03-01,https://www.portland.gov/code/7/27
+city_cap,portland,"Portland City Code chapter 7.27, §7.27.020",city,us,,Transaction fee,,no,,USD,2023-03-01,https://www.portland.gov/code/7/27

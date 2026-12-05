@@ -1,0 +1,1279 @@
+{
+ "checked": "2026-12-04",
+ "site": "DutyCut",
+ "license": "Free to reuse with attribution and the checked date.",
+ "destinations": [
+  {
+   "id": "us",
+   "name": "United States",
+   "currency": "USD",
+   "state": "suspended",
+   "effective": "2026-06-24",
+   "threshold": {
+    "amount": 800,
+    "currency": "USD",
+    "basis": "fair retail value",
+    "text": "$800 — suspended"
+   },
+   "tax": {
+    "name": "Sales tax",
+    "rate": null
+   },
+   "basis": "goods",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": null,
+     "label": "Every consignment",
+     "duty": {
+      "kind": "sum_rates"
+     },
+     "tax": {
+      "kind": "none"
+     }
+    }
+   ],
+   "gov_fee": {
+    "amount": 2.77,
+    "currency": "USD",
+    "label": "Informal entry fee (CBP)",
+    "short": "informal entry fee"
+   },
+   "carrier": {
+    "pct": 2.5,
+    "min": 17.5,
+    "currency": "USD"
+   },
+   "sources": [
+    {
+     "what": "CBP interim final rule suspending de minimis, all modes except mail (91 FR 37789)",
+     "url": "https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other"
+    },
+    {
+     "what": "CBP interim final rule for mail shipments and the new postal entry process",
+     "url": "https://www.federalregister.gov/documents/2026/06/24/2026-12669/indefinite-suspension-of-the-de-minimis-exemption-for-mail-shipments-and-new-postal-informal-entry"
+    },
+    {
+     "what": "CBP delayed-compliance extension for the postal process (2026-10-22)",
+     "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21600/indefinite-suspension-of-the-de-minimis-exemption-for-mail-shipments-and-new-postal-informal-entry"
+    },
+    {
+     "what": "Executive Order 14324, suspending duty-free de minimis for all countries (90 FR 37775)",
+     "url": "https://www.federalregister.gov/documents/2025/08/05/2025-14897/suspending-duty-free-de-minimis-treatment-for-all-countries"
+    },
+    {
+     "what": "Executive Order 14389, ending the IEEPA tariffs (91 FR 9339)",
+     "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03832/ending-certain-tariff-actions"
+    },
+    {
+     "what": "USTR statement on the Supreme Court's IEEPA decision, with the Section 301 rates",
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/february/ambassador-greer-issues-statement-supreme-court-ieepa-decision"
+    },
+    {
+     "what": "CRS, Active Presidential Tariff Actions in 2026 (updated 2026-10-08)",
+     "url": "https://www.congress.gov/crs-product/R49481"
+    },
+    {
+     "what": "CBP, customs user fees adjusted for fiscal year 2027 (91 FR 48398)",
+     "url": "https://www.federalregister.gov/documents/2026/07/31/2026-15530/customs-user-fees-to-be-adjusted-for-inflation-in-fiscal-year-2027"
+    },
+    {
+     "what": "CBP user fee table (current amounts)",
+     "url": "https://www.cbp.gov/trade/basic-import-export/user-fee-table"
+    }
+   ]
+  },
+  {
+   "id": "eu",
+   "name": "European Union",
+   "currency": "EUR",
+   "state": "abolished",
+   "effective": "2026-07-01",
+   "threshold": {
+    "amount": 150,
+    "currency": "EUR",
+    "basis": "intrinsic value",
+    "text": "€150 — abolished"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 19.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 150,
+     "label": "Up to €150",
+     "duty": {
+      "kind": "per_item",
+      "amount": 3.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    },
+    {
+     "max": null,
+     "label": "Above €150",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "European Commission, VAT rules and rates (standard rates by member state)",
+     "url": "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+    },
+    {
+     "what": "Council Regulation (EU) 2026/382: the €150 relief is deleted from 1 July 2026",
+     "url": "http://data.europa.eu/eli/reg/2026/382/oj"
+    },
+    {
+     "what": "European Commission, guidance on the €3 flat duty (2026-06-08)",
+     "url": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+     "what": "Delegated Regulation (EU) 2026/1022: what an 'item' is, and the H7 declaration",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601022"
+    },
+    {
+     "what": "European Commission, €3 customs duty and VAT guidelines (2026-06-16)",
+     "url": "https://vat-one-stop-shop.ec.europa.eu/eur-3-customs-duty-vat-guidelines-2026-06-16_en"
+    },
+    {
+     "what": "European Commission, EU customs reform overview",
+     "url": "https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en"
+    }
+   ]
+  },
+  {
+   "id": "uk",
+   "name": "United Kingdom",
+   "currency": "GBP",
+   "state": "in force",
+   "effective": "2021-01-01",
+   "threshold": {
+    "amount": 135,
+    "currency": "GBP",
+    "basis": "consignment value",
+    "text": "£135"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 20.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 135,
+     "label": "£135 or less",
+     "duty": {
+      "kind": "none"
+     },
+     "tax": {
+      "kind": "none",
+      "at_sale": true
+     }
+    },
+    {
+     "max": null,
+     "label": "Above £135",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "GOV.UK, tax and customs for goods sent from abroad",
+     "url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty"
+    },
+    {
+     "what": "HMRC, VAT and overseas goods sold directly to customers in the UK",
+     "url": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk"
+    },
+    {
+     "what": "HM Treasury, low value imports consultation response (July 2026)",
+     "url": "https://www.gov.uk/government/consultations/reforming-the-customs-treatment-of-low-value-imports-into-the-united-kingdom"
+    },
+    {
+     "what": "HMRC, overview of VAT on low-value imports (BIRDS handbook)",
+     "url": "https://www.gov.uk/guidance/technical-handbook-on-bulk-import-reduced-data-set-birds/overview-of-vat-on-low-value-imports"
+    }
+   ]
+  },
+  {
+   "id": "ca",
+   "name": "Canada",
+   "currency": "CAD",
+   "state": "in force",
+   "effective": "2020-07-01",
+   "threshold": {
+    "amount": 20,
+    "currency": "CAD",
+    "basis": "value for duty",
+    "text": "CA$20 courier, CA$150 from the US or Mexico"
+   },
+   "tax": {
+    "name": "GST/HST",
+    "rate": 5.0
+   },
+   "basis": "goods",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 20,
+     "label": "CA$20 or less (any origin)",
+     "duty": {
+      "kind": "none"
+     },
+     "tax": {
+      "kind": "none"
+     }
+    },
+    {
+     "max": null,
+     "label": "Above CA$20",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "CBSA, CUSMA low value shipment thresholds",
+     "url": "https://www.cbsa-asfc.gc.ca/services/cusma-aceum/lvs-efv-eng.html"
+    },
+    {
+     "what": "CBSA Memorandum D17-4-0, Courier Low Value Shipment Program (2026-11-21)",
+     "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d17/d17-4-0-eng.html"
+    },
+    {
+     "what": "CBSA, Customs Notice 26-28: CLVS moratorium lifted (2026-11-25)",
+     "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-28-eng.html"
+    },
+    {
+     "what": "CBSA customs notices index (where the 2026 surtax notices are published)",
+     "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/menu-eng.html"
+    }
+   ]
+  },
+  {
+   "id": "au",
+   "name": "Australia",
+   "currency": "AUD",
+   "state": "in force",
+   "effective": "2018-07-01",
+   "threshold": {
+    "amount": 1000,
+    "currency": "AUD",
+    "basis": "customs value",
+    "text": "A$1,000"
+   },
+   "tax": {
+    "name": "GST",
+    "rate": 10.0
+   },
+   "basis": "goods",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 1000,
+     "label": "A$1,000 or less",
+     "duty": {
+      "kind": "none"
+     },
+     "tax": {
+      "kind": "none",
+      "at_sale": true
+     }
+    },
+    {
+     "max": null,
+     "label": "Above A$1,000",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "ABF, import declarations and the A$1,000 threshold",
+     "url": "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import/import-declaration"
+    },
+    {
+     "what": "ATO, GST on low value imported goods",
+     "url": "https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/gst-for-non-resident-businesses/gst-on-low-value-imported-goods"
+    },
+    {
+     "what": "ABF Customs Notice 2021/01, definition of a consignment (updated 2026-07-09)",
+     "url": "https://www.abf.gov.au/help-and-support-subsite/CustomsNotices/2021-01.pdf"
+    }
+   ]
+  },
+  {
+   "id": "jp",
+   "name": "Japan",
+   "currency": "JPY",
+   "state": "in force",
+   "effective": "2026-04-01",
+   "threshold": {
+    "amount": 10000,
+    "currency": "JPY",
+    "basis": "customs value",
+    "text": "¥10,000"
+   },
+   "tax": {
+    "name": "Consumption tax",
+    "rate": 10.0
+   },
+   "basis": "cif",
+   "value_factor": 0.6,
+   "tiers": [
+    {
+     "max": 10000,
+     "label": "Customs value ¥10,000 or less",
+     "duty": {
+      "kind": "none"
+     },
+     "tax": {
+      "kind": "none"
+     }
+    },
+    {
+     "max": 200000,
+     "label": "Customs value to ¥200,000",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 5.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    },
+    {
+     "max": null,
+     "label": "Above ¥200,000",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 5.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "Japan Customs, FAQ 1006: duty exemption at ¥10,000 or less",
+     "url": "https://www.customs.go.jp/english/c-answer_e/imtsukan/1006_e.htm"
+    },
+    {
+     "what": "Japan Customs, simplified tariff rates for low-value consignments",
+     "url": "https://www.customs.go.jp/tsukan/kanizeiritsu.htm"
+    },
+    {
+     "what": "Japan Customs, passenger clearance allowances",
+     "url": "https://www.customs.go.jp/english/summary/passenger.htm"
+    }
+   ]
+  },
+  {
+   "id": "kr",
+   "name": "South Korea",
+   "currency": "USD",
+   "state": "in force",
+   "effective": "2020-07-01",
+   "threshold": {
+    "amount": 150,
+    "currency": "USD",
+    "basis": "goods price",
+    "text": "US$150, or US$200 from the United States"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 10.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 150,
+     "label": "US$150 or less",
+     "duty": {
+      "kind": "none"
+     },
+     "tax": {
+      "kind": "none"
+     }
+    },
+    {
+     "max": null,
+     "label": "Above US$150",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 8.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "Korea Customs Service, clearance procedures for express cargo",
+     "url": "https://customs.go.kr/kcs_english/cm/cntnts/cntntsView.do?cntntsId=2733&mi=8057"
+    },
+    {
+     "what": "Korea Customs Service, simplified clearance procedures (Korean)",
+     "url": "https://customs.go.kr/kcs/cm/cntnts/cntntsView.do?cntntsId=2807&mi=8457"
+    },
+    {
+     "what": "Consumer24 (Fair Trade Commission), overseas direct purchase FAQ",
+     "url": "https://www.consumer.go.kr/user/bbs/consumer/521/1280/bbsDataView/4930.do"
+    }
+   ]
+  },
+  {
+   "id": "sg",
+   "name": "Singapore",
+   "currency": "SGD",
+   "state": "in force",
+   "effective": "2023-01-01",
+   "threshold": {
+    "amount": 400,
+    "currency": "SGD",
+    "basis": "CIF value",
+    "text": "S$400"
+   },
+   "tax": {
+    "name": "GST",
+    "rate": 9.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 400,
+     "label": "CIF S$400 or less, by air or post",
+     "duty": {
+      "kind": "none"
+     },
+     "tax": {
+      "kind": "none",
+      "at_sale": true
+     }
+    },
+    {
+     "max": null,
+     "label": "Above S$400, or by sea or land",
+     "duty": {
+      "kind": "none"
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": false,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "Singapore Customs, importing by postal or courier service",
+     "url": "https://www.customs.gov.sg/doing-business/import-operations/import-procedures/importing-by-postal-or-courier-service/"
+    },
+    {
+     "what": "IRAS, GST on imported low-value goods",
+     "url": "https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/gst-on-imported-low-value-goods"
+    },
+    {
+     "what": "Singapore Customs, Overseas Vendor Registration regime",
+     "url": "https://www.customs.gov.sg/permits-and-licences/mandatory-requirements/overseas-vendor-registration-regime/"
+    }
+   ]
+  },
+  {
+   "id": "my",
+   "name": "Malaysia",
+   "currency": "MYR",
+   "state": "in force",
+   "effective": "2024-01-01",
+   "threshold": {
+    "amount": 500,
+    "currency": "MYR",
+    "basis": "CIF value",
+    "text": "RM500"
+   },
+   "tax": {
+    "name": "Sales tax",
+    "rate": 10.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 500,
+     "label": "CIF RM500 or less, air courier",
+     "duty": {
+      "kind": "none"
+     },
+     "tax": {
+      "kind": "none",
+      "at_sale": true
+     }
+    },
+    {
+     "max": null,
+     "label": "Above RM500, or by sea or road",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "Royal Malaysian Customs, MyLVG FAQ",
+     "url": "https://mylvg.customs.gov.my/FAQ"
+    },
+    {
+     "what": "Royal Malaysian Customs, guide to sales tax on low value goods (2024-08-01)",
+     "url": "https://mylvg.customs.gov.my/uploads/Guide%20Sales%20Tax%20on%20LVG%20Guide%20as%20of%201%C2%A0August%C2%A02024.pdf"
+    },
+    {
+     "what": "Ministry of Finance, sales tax on imported low-value goods sold online",
+     "url": "https://mof.gov.my/portal/en/news/press-release/sales-tax-on-imported-low-value-goods-sold-online"
+    }
+   ]
+  },
+  {
+   "id": "th",
+   "name": "Thailand",
+   "currency": "THB",
+   "state": "abolished",
+   "effective": "2026-01-01",
+   "threshold": {
+    "amount": 1500,
+    "currency": "THB",
+    "basis": "customs value",
+    "text": "฿1,500 — abolished"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 7.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": null,
+     "label": "Every consignment from 1 January 2026",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 10.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "Government Public Relations Department, import tax on all online goods from January 2026",
+     "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/440097"
+    },
+    {
+     "what": "DHL Thailand, FAQ on duty collection from one baht (2025-12-15)",
+     "url": "https://www.dhl.com/discover/en-th/logistics-advice/import-export-advice/import-duty-faq"
+    },
+    {
+     "what": "Khaosod English, Customs to tax online imports from one baht (2025-12-22)",
+     "url": "https://www.khaosodenglish.com/news/business/2025/12/22/thailand-customs-to-tax-online-imports-from-1-baht-in-2026/"
+    }
+   ]
+  },
+  {
+   "id": "vn",
+   "name": "Vietnam",
+   "currency": "USD",
+   "state": "abolished",
+   "effective": "2025-02-18",
+   "threshold": {
+    "amount": 1000000,
+    "currency": "VND",
+    "basis": "goods value",
+    "text": "VND 1 million — abolished"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 10.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": null,
+     "label": "Express consignments from 18 February 2025",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "Decision 01/2025/QD-TTg, full text (effective 2025-02-18)",
+     "url": "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Quyet-dinh-01-2025-QD-TTg-bai-bo-toan-bo-Quyet-dinh-78-2010-QD-TTg-638514.aspx"
+    },
+    {
+     "what": "VietnamPlus, Vietnam ends tax exemption for low-value imports",
+     "url": "https://en.vietnamplus.vn/vietnam-imposes-vat-on-low-value-imported-goods-post310103.vnp"
+    },
+    {
+     "what": "VCCI, low-value imports no longer exempt from VAT",
+     "url": "https://www.vccinews.com/news/60086/low-value-imports-no-longer-exempt-from-vat.html"
+    }
+   ]
+  },
+  {
+   "id": "id",
+   "name": "Indonesia",
+   "currency": "USD",
+   "state": "in force",
+   "effective": "2023-10-17",
+   "threshold": {
+    "amount": 3,
+    "currency": "USD",
+    "basis": "FOB value",
+    "text": "US$3"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 12.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 3,
+     "label": "FOB US$3 or less",
+     "duty": {
+      "kind": "none"
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": false,
+      "base_factor": 0.9166667
+     }
+    },
+    {
+     "max": 1500,
+     "label": "FOB US$3 to US$1,500",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 7.5
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 0.9166667
+     }
+    },
+    {
+     "max": null,
+     "label": "Above US$1,500",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 7.5
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 0.9166667
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "PMK 96/2023 (jdih.kemenkeu.go.id)",
+     "url": "https://jdih.kemenkeu.go.id/dok/pmk-96-tahun-2023"
+    },
+    {
+     "what": "PMK 4/2025, second amendment to PMK 96/2023 (specific rates)",
+     "url": "https://jdih.kemenkeu.go.id/api/download/b25e56eb-3cdc-4434-ad40-f77a864bb80f/2024pmkeuangan004.pdf"
+    },
+    {
+     "what": "PMK 131/2024, VAT on imports with the 11/12 base for non-luxury goods",
+     "url": "https://jdih.kemenkeu.go.id/dok/pmk-131-tahun-2024/summary"
+    },
+    {
+     "what": "Pos Indonesia, import regulation summary for shipment goods",
+     "url": "https://www.posindonesia.co.id/en/pages/import-regulation"
+    }
+   ]
+  },
+  {
+   "id": "br",
+   "name": "Brazil",
+   "currency": "USD",
+   "state": "in force",
+   "effective": "2024-08-01",
+   "threshold": {
+    "amount": 50,
+    "currency": "USD",
+    "basis": "customs value",
+    "text": "US$50 — a 20% rate, not an exemption"
+   },
+   "tax": {
+    "name": "ICMS",
+    "rate": 17.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 50,
+     "label": "US$50 or less, Remessa Conforme seller",
+     "duty": {
+      "kind": "rate",
+      "rate": 20.0
+     },
+     "tax": {
+      "kind": "icms",
+      "rate": 17.0
+     }
+    },
+    {
+     "max": null,
+     "label": "Above US$50, Remessa Conforme seller",
+     "duty": {
+      "kind": "progressive",
+      "rate": 60.0,
+      "deduction": 20.0
+     },
+     "tax": {
+      "kind": "icms",
+      "rate": 17.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "Correios, new rules for import declarations (tables from 2024-08-01)",
+     "url": "https://www.correios.com.br/central-de-informacoes/boletim-aos-clientes/novas-regras-declaracoes-de-importacoes-de-remessas"
+    },
+    {
+     "what": "Receita Federal, technical note 118/2024 on the new postal rates",
+     "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/estudos/notas-cetad/notas-tecnicas/2024/nota-cetad-coest-no-118-2024"
+    },
+    {
+     "what": "Senate news, taxation of purchases up to US$50 from August 2024 (Lei 14.902/2024)",
+     "url": "https://www12.senado.leg.br/noticias/materias/2024/06/28/taxacao-de-compras-de-ate-us-50-comeca-em-agosto-determina-mp"
+    }
+   ]
+  },
+  {
+   "id": "mx",
+   "name": "Mexico",
+   "currency": "USD",
+   "state": "in force",
+   "effective": "2026-01-01",
+   "threshold": {
+    "amount": 50,
+    "currency": "USD",
+    "basis": "customs value",
+    "text": "US$50, or US$117 for USMCA-origin goods"
+   },
+   "tax": {
+    "name": "IVA",
+    "rate": 16.0
+   },
+   "basis": "goods",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": null,
+     "label": "Goods from outside a Mexican trade agreement",
+     "duty": {
+      "kind": "global",
+      "rate": 33.5
+     },
+     "tax": {
+      "kind": "in_global"
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "RGCE 2026, rule 3.7.35: simplified procedure global rates",
+     "url": "https://dof.gob.mx/nota_detalle.php?codigo=5777199&fecha=27%2F12%2F2025"
+    },
+    {
+     "what": "RGCE 2026, rule 3.7.35 (consolidated text)",
+     "url": "http://www.apta.com.mx/aptace/reglasce/regla.php?regla=3.7.35"
+    },
+    {
+     "what": "trade.gov, Mexico customs regulations (last published 2026-02-10)",
+     "url": "https://www.trade.gov/country-commercial-guides/mexico-customs-regulations"
+    }
+   ]
+  },
+  {
+   "id": "ch",
+   "name": "Switzerland",
+   "currency": "CHF",
+   "state": "in force",
+   "effective": "2025-01-01",
+   "threshold": {
+    "amount": 150,
+    "currency": "CHF",
+    "basis": "value",
+    "text": "CHF 150 (and CHF 5 of tax)"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 8.1
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 62,
+     "label": "VAT would be CHF 5 or less",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "none",
+      "small_amount": true
+     }
+    },
+    {
+     "max": null,
+     "label": "VAT above CHF 5",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "FOCBS, courier, post, online shopping and mail-order companies",
+     "url": "https://www.bazg.admin.ch/en/courier-by-post-online-shopping-mail-order-importation-companies"
+    },
+    {
+     "what": "FOCBS, VAT rates on importation 2025 (8.1% / 2.6%)",
+     "url": "https://www.bazg.admin.ch/dam/en/sd-web/E6uJ8zU45LH4/vat-rates-2025-en.pdf"
+    },
+    {
+     "what": "FOCBS, the CHF 150 tax-free limit for travellers",
+     "url": "https://www.bazg.admin.ch/en/value-added-tax-vat-chf-150-tax-free-limit"
+    },
+    {
+     "what": "FTA, mail-order trade and platform taxation (updated 2026-11-27)",
+     "url": "https://www.estv.admin.ch/en/vat-mail-order-trade-and-platform-taxation"
+    }
+   ]
+  },
+  {
+   "id": "eu-de",
+   "name": "Germany",
+   "currency": "EUR",
+   "state": "abolished",
+   "effective": "2026-07-01",
+   "threshold": {
+    "amount": 150,
+    "currency": "EUR",
+    "basis": "intrinsic value",
+    "text": "€150 — abolished"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 19.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 150,
+     "label": "Up to €150",
+     "duty": {
+      "kind": "per_item",
+      "amount": 3.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    },
+    {
+     "max": null,
+     "label": "Above €150",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "European Commission, VAT rules and rates (standard rates by member state)",
+     "url": "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+    },
+    {
+     "what": "Council Regulation (EU) 2026/382: the €150 relief is deleted from 1 July 2026",
+     "url": "http://data.europa.eu/eli/reg/2026/382/oj"
+    },
+    {
+     "what": "European Commission, guidance on the €3 flat duty (2026-06-08)",
+     "url": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+     "what": "Delegated Regulation (EU) 2026/1022: what an 'item' is, and the H7 declaration",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601022"
+    },
+    {
+     "what": "European Commission, €3 customs duty and VAT guidelines (2026-06-16)",
+     "url": "https://vat-one-stop-shop.ec.europa.eu/eur-3-customs-duty-vat-guidelines-2026-06-16_en"
+    },
+    {
+     "what": "European Commission, EU customs reform overview",
+     "url": "https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en"
+    }
+   ]
+  },
+  {
+   "id": "eu-fr",
+   "name": "France",
+   "currency": "EUR",
+   "state": "abolished",
+   "effective": "2026-07-01",
+   "threshold": {
+    "amount": 150,
+    "currency": "EUR",
+    "basis": "intrinsic value",
+    "text": "€150 — abolished"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 20.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 150,
+     "label": "Up to €150",
+     "duty": {
+      "kind": "per_item",
+      "amount": 3.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    },
+    {
+     "max": null,
+     "label": "Above €150",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "European Commission, VAT rules and rates (standard rates by member state)",
+     "url": "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+    },
+    {
+     "what": "Council Regulation (EU) 2026/382: the €150 relief is deleted from 1 July 2026",
+     "url": "http://data.europa.eu/eli/reg/2026/382/oj"
+    },
+    {
+     "what": "European Commission, guidance on the €3 flat duty (2026-06-08)",
+     "url": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+     "what": "Delegated Regulation (EU) 2026/1022: what an 'item' is, and the H7 declaration",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601022"
+    },
+    {
+     "what": "European Commission, €3 customs duty and VAT guidelines (2026-06-16)",
+     "url": "https://vat-one-stop-shop.ec.europa.eu/eur-3-customs-duty-vat-guidelines-2026-06-16_en"
+    },
+    {
+     "what": "European Commission, EU customs reform overview",
+     "url": "https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en"
+    }
+   ]
+  },
+  {
+   "id": "eu-ie",
+   "name": "Ireland",
+   "currency": "EUR",
+   "state": "abolished",
+   "effective": "2026-07-01",
+   "threshold": {
+    "amount": 150,
+    "currency": "EUR",
+    "basis": "intrinsic value",
+    "text": "€150 — abolished"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 23.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 150,
+     "label": "Up to €150",
+     "duty": {
+      "kind": "per_item",
+      "amount": 3.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    },
+    {
+     "max": null,
+     "label": "Above €150",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "European Commission, VAT rules and rates (standard rates by member state)",
+     "url": "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+    },
+    {
+     "what": "Council Regulation (EU) 2026/382: the €150 relief is deleted from 1 July 2026",
+     "url": "http://data.europa.eu/eli/reg/2026/382/oj"
+    },
+    {
+     "what": "European Commission, guidance on the €3 flat duty (2026-06-08)",
+     "url": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+     "what": "Delegated Regulation (EU) 2026/1022: what an 'item' is, and the H7 declaration",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601022"
+    },
+    {
+     "what": "European Commission, €3 customs duty and VAT guidelines (2026-06-16)",
+     "url": "https://vat-one-stop-shop.ec.europa.eu/eur-3-customs-duty-vat-guidelines-2026-06-16_en"
+    },
+    {
+     "what": "European Commission, EU customs reform overview",
+     "url": "https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en"
+    }
+   ]
+  },
+  {
+   "id": "eu-nl",
+   "name": "Netherlands",
+   "currency": "EUR",
+   "state": "abolished",
+   "effective": "2026-07-01",
+   "threshold": {
+    "amount": 150,
+    "currency": "EUR",
+    "basis": "intrinsic value",
+    "text": "€150 — abolished"
+   },
+   "tax": {
+    "name": "VAT",
+    "rate": 21.0
+   },
+   "basis": "cif",
+   "value_factor": 1.0,
+   "tiers": [
+    {
+     "max": 150,
+     "label": "Up to €150",
+     "duty": {
+      "kind": "per_item",
+      "amount": 3.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    },
+    {
+     "max": null,
+     "label": "Above €150",
+     "duty": {
+      "kind": "rate",
+      "field": "product",
+      "default": 0.0
+     },
+     "tax": {
+      "kind": "rate",
+      "include_duty": true,
+      "base_factor": 1.0
+     }
+    }
+   ],
+   "gov_fee": null,
+   "carrier": null,
+   "sources": [
+    {
+     "what": "European Commission, VAT rules and rates (standard rates by member state)",
+     "url": "https://europa.eu/youreurope/business/finance-and-tax/vat/vat-rules-rates/index_en.htm"
+    },
+    {
+     "what": "Council Regulation (EU) 2026/382: the €150 relief is deleted from 1 July 2026",
+     "url": "http://data.europa.eu/eli/reg/2026/382/oj"
+    },
+    {
+     "what": "European Commission, guidance on the €3 flat duty (2026-06-08)",
+     "url": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+    },
+    {
+     "what": "Delegated Regulation (EU) 2026/1022: what an 'item' is, and the H7 declaration",
+     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202601022"
+    },
+    {
+     "what": "European Commission, €3 customs duty and VAT guidelines (2026-06-16)",
+     "url": "https://vat-one-stop-shop.ec.europa.eu/eur-3-customs-duty-vat-guidelines-2026-06-16_en"
+    },
+    {
+     "what": "European Commission, EU customs reform overview",
+     "url": "https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en"
+    }
+   ]
+  }
+ ]
+}

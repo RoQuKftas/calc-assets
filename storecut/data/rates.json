@@ -1,0 +1,5877 @@
+{
+ "site": {
+  "name": "StoreCut",
+  "base": "https://storecut.blogspot.com",
+  "checked": "2026-12-04"
+ },
+ "apple": {
+  "markets": [
+   {
+    "slug": "united-states",
+    "name": "United States",
+    "short": "US",
+    "currency": "USD",
+    "status": "in force",
+    "effective": "2025-05-01",
+    "effective_label": "30% baseline; link-outs since 1 May 2025",
+    "headline": "30% through Apple In-App Purchase, 15% in the Small Business Program.",
+    "iap": {
+     "standard": 30.0,
+     "reduced": 15.0
+    },
+    "apf": 0.0,
+    "alt": null,
+    "link": {
+     "standard": 0.0,
+     "reduced": 0.0
+    },
+    "ctc": null,
+    "caveat": {
+     "link": "0% is a court order, not an Apple rate. Since 1 May 2025 the injunction in Epic v. Apple bars Apple from charging commission on purchases made through links out of US apps, and no external-link entitlement is required. Apple has appealed; if a rate is later set, this row changes."
+    },
+    "sources": [
+     [
+      "Schedule 2 baseline (30%, 15% renewals)",
+      "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/"
+     ],
+     [
+      "App Review Guidelines 3.1.1(a) — US storefront",
+      "https://developer.apple.com/app-store/review/guidelines/"
+     ]
+    ],
+    "notes": [
+     "The US is the only storefront where the 30% baseline is still the rate for every developer not in a reduced program.",
+     "Apple offers no alternative in-app payment route on the US storefront; the only alternatives are a link out or IAP."
+    ]
+   },
+   {
+    "slug": "european-union",
+    "name": "European Union",
+    "short": "EU",
+    "currency": "EUR",
+    "status": "in force",
+    "effective": "2026-10-01",
+    "effective_label": "unified terms since 1 October 2026",
+    "headline": "26% through IAP, 20% through your own processor, 15% for a link out.",
+    "iap": {
+     "standard": 26.0,
+     "reduced": 15.0
+    },
+    "apf": 0.0,
+    "alt": {
+     "standard": 20.0,
+     "reduced": 10.0
+    },
+    "link": {
+     "standard": 15.0,
+     "reduced": 10.0
+    },
+    "ctc": 5.0,
+    "caveat": {},
+    "sources": [
+     [
+      "Payment options on the App Store in the EU",
+      "https://developer.apple.com/support/payment-options-on-the-app-store-in-the-eu/"
+     ],
+     [
+      "Changes for apps in the EU (unified terms, 5% CTC)",
+      "https://developer.apple.com/support/dma-and-apps-in-the-eu/"
+     ],
+     [
+      "Attachment 14 (effective 1 October 2026)",
+      "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/"
+     ]
+    ],
+    "notes": [
+     "The 1 October 2026 terms replaced the earlier EU addenda. The Core Technology Fee (a per-install charge) is gone; a 5% Core Technology Commission on sales outside the App Store replaced it.",
+     "Once you choose a payment mix in the EU you must keep it for 12 months across all EU storefronts.",
+     "The EU rate applies by storefront, not by where you are based: a US developer selling to a German Apple Account pays 26%, not 30%."
+    ]
+   },
+   {
+    "slug": "japan",
+    "name": "Japan",
+    "short": "JP",
+    "currency": "JPY",
+    "status": "in force",
+    "effective": "2025-12-17",
+    "effective_label": "announced 17 December 2025 (iOS 26.2)",
+    "headline": "21% plus a 5% processing fee through IAP — 26% in total.",
+    "iap": {
+     "standard": 21.0,
+     "reduced": 10.0
+    },
+    "apf": 5.0,
+    "alt": {
+     "standard": 21.0,
+     "reduced": 10.0
+    },
+    "link": {
+     "standard": 15.0,
+     "reduced": 10.0
+    },
+    "ctc": 5.0,
+    "caveat": {},
+    "sources": [
+     [
+      "Payment options on the App Store in Japan",
+      "https://developer.apple.com/support/payment-options-on-the-app-store-in-japan/"
+     ],
+     [
+      "Changes to iOS in Japan",
+      "https://developer.apple.com/support/app-distribution-in-japan/"
+     ]
+    ],
+    "notes": [
+     "Apple splits the charge in Japan: a 21% commission and a separate 5% payment processing fee. The total is 26% of the price the customer pays.",
+     "The 5% processing fee applies only to Apple In-App Purchase. Paying through your own processor costs 21% (10% in the reduced tier) with no 5% on top.",
+     "These terms come from Japan's Mobile Software Competition Act and apply to iOS 26.2 and later on the Japan storefront."
+    ]
+   },
+   {
+    "slug": "south-korea",
+    "name": "South Korea",
+    "short": "KR",
+    "currency": "KRW",
+    "status": "in force",
+    "effective": "2022",
+    "effective_label": "third-party payments since 2022; regulator order 28 October 2026",
+    "headline": "30% through IAP, 26% through a Korean third-party processor.",
+    "iap": {
+     "standard": 30.0,
+     "reduced": 15.0
+    },
+    "apf": 0.0,
+    "alt": {
+     "standard": 26.0,
+     "reduced": null
+    },
+    "link": null,
+    "ctc": null,
+    "caveat": {
+     "alt": "Apple publishes 26% for this route and no reduced rate, and states that the 26% is charged on the price paid by the user gross of VAT. Apple's Korea page does not mention the Small Business Program or the subscription-renewal discount for third-party payments."
+    },
+    "sources": [
+     [
+      "Distributing apps using a third-party payment provider in South Korea",
+      "https://developer.apple.com/support/storekit-external-entitlement-kr/"
+     ],
+     [
+      "Korea Communications Commission decision, 28 October 2026",
+      "https://www.kmcc.go.kr/"
+     ]
+    ],
+    "notes": [
+     "Because Korea's rules require a Korea-only binary, an app using the third-party route cannot also use Apple IAP in the same binary.",
+     "On 28 October 2026 the Korea Communications Commission ordered both Apple and Google to allow external payment methods and improve their fee systems, fining Apple KRW 20.81bn. The companies must submit compliance plans within a month and implement changes within three months — so these Korean rates are the most likely on this site to move in early 2027."
+    ]
+   },
+   {
+    "slug": "china-mainland",
+    "name": "China mainland",
+    "short": "CN",
+    "currency": "CNY",
+    "status": "in force",
+    "effective": "2026-03-15",
+    "effective_label": "since 15 March 2026",
+    "headline": "25% through IAP, 12% in the reduced tier.",
+    "iap": {
+     "standard": 25.0,
+     "reduced": 12.0
+    },
+    "apf": 0.0,
+    "alt": null,
+    "link": null,
+    "ctc": null,
+    "caveat": {},
+    "sources": [
+     [
+      "Adjustments to the China storefront",
+      "https://developer.apple.com/news/?id=dadukodv"
+     ]
+    ],
+    "notes": [
+     "Apple cut China from 30% to 25% (and 15% to 12% for the reduced tier) on 15 March 2026, after discussions with the Chinese regulator.",
+     "Apple has announced no alternative payment route or link-out terms for the China mainland storefront, so this site shows none rather than guessing."
+    ]
+   },
+   {
+    "slug": "taiwan",
+    "name": "Taiwan",
+    "short": "TW",
+    "currency": "TWD",
+    "status": "in force",
+    "effective": "2026-10-31",
+    "effective_label": "since 31 October 2026",
+    "headline": "26% through IAP. Apple publishes no reduced rate for Taiwan.",
+    "iap": {
+     "standard": 26.0,
+     "reduced": null
+    },
+    "apf": 0.0,
+    "alt": null,
+    "link": null,
+    "ctc": null,
+    "caveat": {
+     "iap": "Apple's Taiwan notice states the 26% standard rate only. It does not state a Small Business Program rate or a subscription-renewal rate, so this site does not print one."
+    },
+    "sources": [
+     [
+      "Adjustments to the Taiwan storefront",
+      "https://developer.apple.com/news/?id=w9mxlhek"
+     ],
+     [
+      "Attachment 15 (Taiwan, 26%)",
+      "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/"
+     ]
+    ],
+    "notes": [
+     "The cut from 30% to 26% took effect on 31 October 2026 after discussions with the Taiwan Fair Trade Commission; developers did not have to re-sign terms to get it.",
+     "Third-party news reports describe a 15% reduced rate for Taiwan. Apple's own notice does not, so the reduced row here says 'not published'."
+    ]
+   },
+   {
+    "slug": "brazil",
+    "name": "Brazil",
+    "short": "BR",
+    "currency": "BRL",
+    "status": "in force",
+    "effective": "2026",
+    "effective_label": "with iOS 26.5 (2026)",
+    "headline": "21% plus 5% processing through IAP, 21% through your own processor.",
+    "iap": {
+     "standard": 21.0,
+     "reduced": 10.0
+    },
+    "apf": 5.0,
+    "alt": {
+     "standard": 21.0,
+     "reduced": 10.0
+    },
+    "link": {
+     "standard": 15.0,
+     "reduced": 10.0
+    },
+    "ctc": 5.0,
+    "caveat": {},
+    "sources": [
+     [
+      "Payment options on the App Store in Brazil",
+      "https://developer.apple.com/support/payment-options-on-the-app-store-in-brazil/"
+     ],
+     [
+      "Changes to iOS in Brazil",
+      "https://developer.apple.com/support/app-distribution-in-brazil/"
+     ]
+    ],
+    "notes": [
+     "The Brazil terms follow an agreement with CADE and arrive with iOS 26.5. Apple's page does not print a calendar date, so this site says 'with iOS 26.5 (2026)' rather than inventing one.",
+     "As in Japan, IAP carries a separate 5% payment processing fee, so the effective IAP rate is 26% before the reduced tier."
+    ]
+   },
+   {
+    "slug": "rest-of-world",
+    "name": "Rest of world",
+    "short": "RoW",
+    "currency": "USD",
+    "status": "in force",
+    "effective": "2008-07-10",
+    "effective_label": "Schedule 2 baseline",
+    "headline": "30% through IAP, 15% in the reduced tier. No alternative route.",
+    "iap": {
+     "standard": 30.0,
+     "reduced": 15.0
+    },
+    "apf": 0.0,
+    "alt": null,
+    "link": null,
+    "ctc": null,
+    "caveat": {},
+    "sources": [
+     [
+      "Schedule 2 baseline (30%, 15% renewals)",
+      "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/"
+     ]
+    ],
+    "notes": [
+     "This row covers the 175 storefronts with no regional schedule of their own: the United Kingdom, Switzerland, India, Australia, Canada and the rest.",
+     "A country can move out of this row at any time, as China and Taiwan did in 2026. Each such change gets its own page here."
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "id": "iap",
+    "label": "Apple In-App Purchase",
+    "short": "The default route: Apple processes the payment and remits the rest.",
+    "detail": "Apple processes the payment, handles tax and refunds, and pays out the price minus its commission — plus, in Japan and Brazil, a separate 5% payment processing fee."
+   },
+   {
+    "id": "alt",
+    "label": "Alternative payment in the app",
+    "short": "Your own payment processor, inside the app, alongside Apple IAP.",
+    "detail": "You process the payment yourself (or through a PSP), collect and remit the tax, and report every transaction to Apple. Apple charges a lower commission but no payment processing fee, because it does not touch the money."
+   },
+   {
+    "id": "link",
+    "label": "Link out to your website",
+    "short": "An actionable link to a purchase on your own site.",
+    "detail": "Apple charges a 'store services commission' on sales made within seven days of the tap. You process the payment and owe the tax."
+   },
+   {
+    "id": "marketplace",
+    "label": "Alternative marketplace or web distribution",
+    "short": "Distribution outside the App Store, with the Core Technology Commission.",
+    "detail": "When the app is distributed outside the App Store (an alternative marketplace or the developer's own website), there is no App Store commission; Apple charges a flat 5% Core Technology Commission on digital sales instead."
+   }
+  ]
+ },
+ "google": {
+  "regions": [
+   {
+    "slug": "united-states-uk-eea",
+    "name": "United States, UK and EEA",
+    "short": "US / UK / EEA",
+    "currency": "USD",
+    "rollout": "2026-06-30",
+    "status": "in force",
+    "billing_fee": 5.0,
+    "billing_status": "published",
+    "effective_label": "30 June 2026 (rolled out)",
+    "headline": "20% service fee on new installs, 25% on existing, plus a 5% billing fee.",
+    "programs_available": true,
+    "sources": [
+     [
+      "Understanding Google Play's lower service fees",
+      "https://support.google.com/googleplay/android-developer/answer/16954621"
+     ],
+     [
+      "Service fees (10% first $1M, 5% billing fee in these markets)",
+      "https://support.google.com/paymentscenter/answer/112622"
+     ],
+     [
+      "Developer blog, 24 June 2026",
+      "https://developer.android.com/blog/posts/expanded-billing-choice-and-lower-fees-on-google-play"
+     ]
+    ],
+    "notes": [
+     "The United States, the United Kingdom and the EEA were the first markets on 30 June 2026, and the only ones where Google has published the billing fee: 5%.",
+     "Billing choice — alternative billing and external web links — became available in these markets at the same time."
+    ]
+   },
+   {
+    "slug": "australia-japan",
+    "name": "Australia and Japan",
+    "short": "AU / JP",
+    "currency": "USD",
+    "rollout": "2026-09-30",
+    "status": "in force",
+    "billing_fee": 5.0,
+    "billing_status": "published",
+    "effective_label": "30 September 2026 (rolled out)",
+    "headline": "The same table as the US: 20%/25% service fee plus a 5% billing fee.",
+    "programs_available": true,
+    "sources": [
+     [
+      "Understanding Google Play's lower service fees",
+      "https://support.google.com/googleplay/android-developer/answer/16954621"
+     ],
+     [
+      "Service fees (billing fee 5% in these markets)",
+      "https://support.google.com/paymentscenter/answer/112622"
+     ]
+    ],
+    "notes": [
+     "Australia and Japan moved on 30 September 2026, the same day the Apps Experience and Games Level Up program rate cards opened.",
+     "For a user whose first install was before 30 September 2026, Google still charges the existing-install rate — 25% rather than 20% on a one-time purchase."
+    ]
+   },
+   {
+    "slug": "korea-turkey-south-africa",
+    "name": "South Korea, Türkiye and South Africa",
+    "short": "KR / TR / ZA",
+    "currency": "USD",
+    "rollout": "2026-12-31",
+    "status": "scheduled",
+    "billing_fee": null,
+    "billing_status": "not announced",
+    "effective_label": "31 December 2026 (scheduled)",
+    "headline": "The new table in 27 days — with the billing fee still unpublished.",
+    "programs_available": true,
+    "sources": [
+     [
+      "Understanding Google Play's lower service fees (rollout 31 Dec 2026)",
+      "https://support.google.com/googleplay/android-developer/answer/16954621"
+     ],
+     [
+      "Service fees (current model and 4-point alternative-billing reduction)",
+      "https://support.google.com/paymentscenter/answer/112622"
+     ]
+    ],
+    "notes": [
+     "Until 31 December 2026 these markets run the old model: 15% on the first USD 1M of annual earnings, 30% above it, 15% on subscriptions.",
+     "Google has announced the new service-fee table for these markets but has not published the billing fee. This site therefore prints the service fee and marks the billing fee 'not announced' instead of copying the 5% that applies in the US, UK, EEA, Australia and Japan.",
+     "For 2026, Korea's alternative billing systems still reduce the service fee by 4 percentage points; that reduction is part of the current model."
+    ]
+   },
+   {
+    "slug": "rest-of-world",
+    "name": "Rest of world",
+    "short": "RoW",
+    "currency": "USD",
+    "rollout": "2027-09-30",
+    "status": "scheduled",
+    "billing_fee": null,
+    "billing_status": "not announced",
+    "effective_label": "30 September 2027 (scheduled)",
+    "headline": "The old model until 30 September 2027: 15% to $1M, then 30%.",
+    "programs_available": true,
+    "sources": [
+     [
+      "Understanding Google Play's lower service fees (rest of world, 30 Sep 2027)",
+      "https://support.google.com/googleplay/android-developer/answer/16954621"
+     ],
+     [
+      "Service fees (current model, all remaining markets)",
+      "https://support.google.com/paymentscenter/answer/112622"
+     ]
+    ],
+    "notes": [
+     "Every market not named in the rollout table keeps the current model until 30 September 2027: 15% on the first USD 1M of annual earnings, 30% above it, and 15% on every auto-renewing subscription.",
+     "Billing choice and the new fee table arrive together on 30 September 2027. Until then, Play Billing is the only route in these markets."
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "id": "play",
+    "label": "Google Play Billing",
+    "short": "Play processes the payment: service fee plus billing fee.",
+    "detail": "Google charges two separate percentages: a service fee for Play, and a billing fee for processing the payment. Only Play Billing carries the billing fee."
+   },
+   {
+    "id": "alt",
+    "label": "Alternative billing system",
+    "short": "Your own billing, in the app: service fee only.",
+    "detail": "The service fee still applies, because Google treats it as payment for Android and Play. There is no billing fee, because Google does not process the transaction."
+   },
+   {
+    "id": "web",
+    "label": "External web link",
+    "short": "A link to your own website: service fee only, at the web-link rate.",
+    "detail": "Google's program lets you link users to your website. The service fee applies at the web-link rate, which is lower than the in-app rate for existing installs, and there is no billing fee."
+   }
+  ],
+  "new_table": {
+   "one-time": {
+    "new": {
+     "standard": {
+      "play": 20.0,
+      "alt": 20.0,
+      "web": 20.0
+     },
+     "program": {
+      "play": 15.0,
+      "alt": 15.0,
+      "web": 15.0
+     },
+     "first-1m": {
+      "play": 10.0,
+      "alt": 10.0,
+      "web": 10.0
+     }
+    },
+    "existing": {
+     "standard": {
+      "play": 25.0,
+      "alt": 25.0,
+      "web": 20.0
+     },
+     "program": {
+      "play": 20.0,
+      "alt": 20.0,
+      "web": 15.0
+     },
+     "first-1m": {
+      "play": 10.0,
+      "alt": 10.0,
+      "web": 10.0
+     }
+    }
+   },
+   "subscription": {
+    "new": {
+     "standard": {
+      "play": 10.0,
+      "alt": 10.0,
+      "web": 10.0
+     },
+     "program": {
+      "play": 10.0,
+      "alt": 10.0,
+      "web": 10.0
+     },
+     "first-1m": {
+      "play": 10.0,
+      "alt": 10.0,
+      "web": 10.0
+     }
+    },
+    "existing": {
+     "standard": {
+      "play": 10.0,
+      "alt": 10.0,
+      "web": 10.0
+     },
+     "program": {
+      "play": 10.0,
+      "alt": 10.0,
+      "web": 10.0
+     },
+     "first-1m": {
+      "play": 10.0,
+      "alt": 10.0,
+      "web": 10.0
+     }
+    }
+   }
+  },
+  "legacy": {
+   "first_m": 15.0,
+   "standard": 30.0,
+   "subscription": 15.0,
+   "alt_reduction": 4.0
+  }
+ },
+ "scenarios": [
+  {
+   "key": "apple|united-states|one-time|iap|standard|new|current",
+   "market": "united-states",
+   "product": "one-time",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|united-states|one-time|link|standard|new|current",
+   "market": "united-states",
+   "product": "one-time",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 0.0
+    }
+   ],
+   "caveat": "0% is a court order, not an Apple rate. Since 1 May 2025 the injunction in Epic v. Apple bars Apple from charging commission on purchases made through links out of US apps, and no external-link entitlement is required. Apple has appealed; if a rate is later set, this row changes."
+  },
+  {
+   "key": "apple|united-states|one-time|iap|small-business|new|current",
+   "market": "united-states",
+   "product": "one-time",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|united-states|one-time|link|small-business|new|current",
+   "market": "united-states",
+   "product": "one-time",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 0.0
+    }
+   ],
+   "caveat": "0% is a court order, not an Apple rate. Since 1 May 2025 the injunction in Epic v. Apple bars Apple from charging commission on purchases made through links out of US apps, and no external-link entitlement is required. Apple has appealed; if a rate is later set, this row changes."
+  },
+  {
+   "key": "apple|united-states|subscription-first-year|iap|standard|new|current",
+   "market": "united-states",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|united-states|subscription-first-year|link|standard|new|current",
+   "market": "united-states",
+   "product": "subscription-first-year",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 0.0
+    }
+   ],
+   "caveat": "0% is a court order, not an Apple rate. Since 1 May 2025 the injunction in Epic v. Apple bars Apple from charging commission on purchases made through links out of US apps, and no external-link entitlement is required. Apple has appealed; if a rate is later set, this row changes."
+  },
+  {
+   "key": "apple|united-states|subscription-first-year|iap|small-business|new|current",
+   "market": "united-states",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|united-states|subscription-first-year|link|small-business|new|current",
+   "market": "united-states",
+   "product": "subscription-first-year",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 0.0
+    }
+   ],
+   "caveat": "0% is a court order, not an Apple rate. Since 1 May 2025 the injunction in Epic v. Apple bars Apple from charging commission on purchases made through links out of US apps, and no external-link entitlement is required. Apple has appealed; if a rate is later set, this row changes."
+  },
+  {
+   "key": "apple|united-states|subscription-renewal|iap|standard|new|current",
+   "market": "united-states",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|united-states|subscription-renewal|link|standard|new|current",
+   "market": "united-states",
+   "product": "subscription-renewal",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 0.0
+    }
+   ],
+   "caveat": "0% is a court order, not an Apple rate. Since 1 May 2025 the injunction in Epic v. Apple bars Apple from charging commission on purchases made through links out of US apps, and no external-link entitlement is required. Apple has appealed; if a rate is later set, this row changes."
+  },
+  {
+   "key": "apple|united-states|subscription-renewal|iap|small-business|new|current",
+   "market": "united-states",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|united-states|subscription-renewal|link|small-business|new|current",
+   "market": "united-states",
+   "product": "subscription-renewal",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 0.0
+    }
+   ],
+   "caveat": "0% is a court order, not an Apple rate. Since 1 May 2025 the injunction in Epic v. Apple bars Apple from charging commission on purchases made through links out of US apps, and no external-link entitlement is required. Apple has appealed; if a rate is later set, this row changes."
+  },
+  {
+   "key": "apple|european-union|one-time|iap|standard|new|current",
+   "market": "european-union",
+   "product": "one-time",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 26.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|one-time|alt|standard|new|current",
+   "market": "european-union",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|one-time|link|standard|new|current",
+   "market": "european-union",
+   "product": "one-time",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|one-time|marketplace|standard|new|current",
+   "market": "european-union",
+   "product": "one-time",
+   "route": "marketplace",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|one-time|iap|small-business|new|current",
+   "market": "european-union",
+   "product": "one-time",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|one-time|alt|small-business|new|current",
+   "market": "european-union",
+   "product": "one-time",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|one-time|link|small-business|new|current",
+   "market": "european-union",
+   "product": "one-time",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|one-time|marketplace|small-business|new|current",
+   "market": "european-union",
+   "product": "one-time",
+   "route": "marketplace",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-first-year|iap|standard|new|current",
+   "market": "european-union",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 26.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-first-year|alt|standard|new|current",
+   "market": "european-union",
+   "product": "subscription-first-year",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-first-year|link|standard|new|current",
+   "market": "european-union",
+   "product": "subscription-first-year",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-first-year|marketplace|standard|new|current",
+   "market": "european-union",
+   "product": "subscription-first-year",
+   "route": "marketplace",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-first-year|iap|small-business|new|current",
+   "market": "european-union",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-first-year|alt|small-business|new|current",
+   "market": "european-union",
+   "product": "subscription-first-year",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-first-year|link|small-business|new|current",
+   "market": "european-union",
+   "product": "subscription-first-year",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-first-year|marketplace|small-business|new|current",
+   "market": "european-union",
+   "product": "subscription-first-year",
+   "route": "marketplace",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-renewal|iap|standard|new|current",
+   "market": "european-union",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-renewal|alt|standard|new|current",
+   "market": "european-union",
+   "product": "subscription-renewal",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-renewal|link|standard|new|current",
+   "market": "european-union",
+   "product": "subscription-renewal",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-renewal|marketplace|standard|new|current",
+   "market": "european-union",
+   "product": "subscription-renewal",
+   "route": "marketplace",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-renewal|iap|small-business|new|current",
+   "market": "european-union",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-renewal|alt|small-business|new|current",
+   "market": "european-union",
+   "product": "subscription-renewal",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-renewal|link|small-business|new|current",
+   "market": "european-union",
+   "product": "subscription-renewal",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|european-union|subscription-renewal|marketplace|small-business|new|current",
+   "market": "european-union",
+   "product": "subscription-renewal",
+   "route": "marketplace",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|one-time|iap|standard|new|current",
+   "market": "japan",
+   "product": "one-time",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 21.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|one-time|alt|standard|new|current",
+   "market": "japan",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 21.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|one-time|link|standard|new|current",
+   "market": "japan",
+   "product": "one-time",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|one-time|marketplace|standard|new|current",
+   "market": "japan",
+   "product": "one-time",
+   "route": "marketplace",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|one-time|iap|small-business|new|current",
+   "market": "japan",
+   "product": "one-time",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|one-time|alt|small-business|new|current",
+   "market": "japan",
+   "product": "one-time",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|one-time|link|small-business|new|current",
+   "market": "japan",
+   "product": "one-time",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|one-time|marketplace|small-business|new|current",
+   "market": "japan",
+   "product": "one-time",
+   "route": "marketplace",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-first-year|iap|standard|new|current",
+   "market": "japan",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 21.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-first-year|alt|standard|new|current",
+   "market": "japan",
+   "product": "subscription-first-year",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 21.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-first-year|link|standard|new|current",
+   "market": "japan",
+   "product": "subscription-first-year",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-first-year|marketplace|standard|new|current",
+   "market": "japan",
+   "product": "subscription-first-year",
+   "route": "marketplace",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-first-year|iap|small-business|new|current",
+   "market": "japan",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-first-year|alt|small-business|new|current",
+   "market": "japan",
+   "product": "subscription-first-year",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-first-year|link|small-business|new|current",
+   "market": "japan",
+   "product": "subscription-first-year",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-first-year|marketplace|small-business|new|current",
+   "market": "japan",
+   "product": "subscription-first-year",
+   "route": "marketplace",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-renewal|iap|standard|new|current",
+   "market": "japan",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-renewal|alt|standard|new|current",
+   "market": "japan",
+   "product": "subscription-renewal",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-renewal|link|standard|new|current",
+   "market": "japan",
+   "product": "subscription-renewal",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-renewal|marketplace|standard|new|current",
+   "market": "japan",
+   "product": "subscription-renewal",
+   "route": "marketplace",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-renewal|iap|small-business|new|current",
+   "market": "japan",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-renewal|alt|small-business|new|current",
+   "market": "japan",
+   "product": "subscription-renewal",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-renewal|link|small-business|new|current",
+   "market": "japan",
+   "product": "subscription-renewal",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|japan|subscription-renewal|marketplace|small-business|new|current",
+   "market": "japan",
+   "product": "subscription-renewal",
+   "route": "marketplace",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|south-korea|one-time|iap|standard|new|current",
+   "market": "south-korea",
+   "product": "one-time",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|south-korea|one-time|alt|standard|new|current",
+   "market": "south-korea",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 26.0
+    }
+   ],
+   "caveat": "Apple publishes 26% for this route and no reduced rate, and states that the 26% is charged on the price paid by the user gross of VAT. Apple's Korea page does not mention the Small Business Program or the subscription-renewal discount for third-party payments."
+  },
+  {
+   "key": "apple|south-korea|one-time|iap|small-business|new|current",
+   "market": "south-korea",
+   "product": "one-time",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|south-korea|one-time|alt|small-business|new|current",
+   "market": "south-korea",
+   "product": "one-time",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": null
+    }
+   ],
+   "caveat": "Apple publishes 26% for this route and no reduced rate, and states that the 26% is charged on the price paid by the user gross of VAT. Apple's Korea page does not mention the Small Business Program or the subscription-renewal discount for third-party payments."
+  },
+  {
+   "key": "apple|south-korea|subscription-first-year|iap|standard|new|current",
+   "market": "south-korea",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|south-korea|subscription-first-year|alt|standard|new|current",
+   "market": "south-korea",
+   "product": "subscription-first-year",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 26.0
+    }
+   ],
+   "caveat": "Apple publishes 26% for this route and no reduced rate, and states that the 26% is charged on the price paid by the user gross of VAT. Apple's Korea page does not mention the Small Business Program or the subscription-renewal discount for third-party payments."
+  },
+  {
+   "key": "apple|south-korea|subscription-first-year|iap|small-business|new|current",
+   "market": "south-korea",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|south-korea|subscription-first-year|alt|small-business|new|current",
+   "market": "south-korea",
+   "product": "subscription-first-year",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": null
+    }
+   ],
+   "caveat": "Apple publishes 26% for this route and no reduced rate, and states that the 26% is charged on the price paid by the user gross of VAT. Apple's Korea page does not mention the Small Business Program or the subscription-renewal discount for third-party payments."
+  },
+  {
+   "key": "apple|south-korea|subscription-renewal|iap|standard|new|current",
+   "market": "south-korea",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|south-korea|subscription-renewal|alt|standard|new|current",
+   "market": "south-korea",
+   "product": "subscription-renewal",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": null
+    }
+   ],
+   "caveat": "Apple publishes 26% for this route and no reduced rate, and states that the 26% is charged on the price paid by the user gross of VAT. Apple's Korea page does not mention the Small Business Program or the subscription-renewal discount for third-party payments."
+  },
+  {
+   "key": "apple|south-korea|subscription-renewal|iap|small-business|new|current",
+   "market": "south-korea",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|south-korea|subscription-renewal|alt|small-business|new|current",
+   "market": "south-korea",
+   "product": "subscription-renewal",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": null
+    }
+   ],
+   "caveat": "Apple publishes 26% for this route and no reduced rate, and states that the 26% is charged on the price paid by the user gross of VAT. Apple's Korea page does not mention the Small Business Program or the subscription-renewal discount for third-party payments."
+  },
+  {
+   "key": "apple|china-mainland|one-time|iap|standard|new|current",
+   "market": "china-mainland",
+   "product": "one-time",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 25.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|china-mainland|one-time|iap|small-business|new|current",
+   "market": "china-mainland",
+   "product": "one-time",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 12.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|china-mainland|subscription-first-year|iap|standard|new|current",
+   "market": "china-mainland",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 25.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|china-mainland|subscription-first-year|iap|small-business|new|current",
+   "market": "china-mainland",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 12.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|china-mainland|subscription-renewal|iap|standard|new|current",
+   "market": "china-mainland",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 12.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|china-mainland|subscription-renewal|iap|small-business|new|current",
+   "market": "china-mainland",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 12.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|taiwan|one-time|iap|standard|new|current",
+   "market": "taiwan",
+   "product": "one-time",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 26.0
+    }
+   ],
+   "caveat": "Apple's Taiwan notice states the 26% standard rate only. It does not state a Small Business Program rate or a subscription-renewal rate, so this site does not print one."
+  },
+  {
+   "key": "apple|taiwan|one-time|iap|small-business|new|current",
+   "market": "taiwan",
+   "product": "one-time",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": null
+    }
+   ],
+   "caveat": "Apple's Taiwan notice states the 26% standard rate only. It does not state a Small Business Program rate or a subscription-renewal rate, so this site does not print one."
+  },
+  {
+   "key": "apple|taiwan|subscription-first-year|iap|standard|new|current",
+   "market": "taiwan",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 26.0
+    }
+   ],
+   "caveat": "Apple's Taiwan notice states the 26% standard rate only. It does not state a Small Business Program rate or a subscription-renewal rate, so this site does not print one."
+  },
+  {
+   "key": "apple|taiwan|subscription-first-year|iap|small-business|new|current",
+   "market": "taiwan",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": null
+    }
+   ],
+   "caveat": "Apple's Taiwan notice states the 26% standard rate only. It does not state a Small Business Program rate or a subscription-renewal rate, so this site does not print one."
+  },
+  {
+   "key": "apple|taiwan|subscription-renewal|iap|standard|new|current",
+   "market": "taiwan",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": null
+    }
+   ],
+   "caveat": "Apple's Taiwan notice states the 26% standard rate only. It does not state a Small Business Program rate or a subscription-renewal rate, so this site does not print one."
+  },
+  {
+   "key": "apple|taiwan|subscription-renewal|iap|small-business|new|current",
+   "market": "taiwan",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": null
+    }
+   ],
+   "caveat": "Apple's Taiwan notice states the 26% standard rate only. It does not state a Small Business Program rate or a subscription-renewal rate, so this site does not print one."
+  },
+  {
+   "key": "apple|brazil|one-time|iap|standard|new|current",
+   "market": "brazil",
+   "product": "one-time",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 21.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|one-time|alt|standard|new|current",
+   "market": "brazil",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 21.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|one-time|link|standard|new|current",
+   "market": "brazil",
+   "product": "one-time",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|one-time|marketplace|standard|new|current",
+   "market": "brazil",
+   "product": "one-time",
+   "route": "marketplace",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|one-time|iap|small-business|new|current",
+   "market": "brazil",
+   "product": "one-time",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|one-time|alt|small-business|new|current",
+   "market": "brazil",
+   "product": "one-time",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|one-time|link|small-business|new|current",
+   "market": "brazil",
+   "product": "one-time",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|one-time|marketplace|small-business|new|current",
+   "market": "brazil",
+   "product": "one-time",
+   "route": "marketplace",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-first-year|iap|standard|new|current",
+   "market": "brazil",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 21.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-first-year|alt|standard|new|current",
+   "market": "brazil",
+   "product": "subscription-first-year",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 21.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-first-year|link|standard|new|current",
+   "market": "brazil",
+   "product": "subscription-first-year",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-first-year|marketplace|standard|new|current",
+   "market": "brazil",
+   "product": "subscription-first-year",
+   "route": "marketplace",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-first-year|iap|small-business|new|current",
+   "market": "brazil",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-first-year|alt|small-business|new|current",
+   "market": "brazil",
+   "product": "subscription-first-year",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-first-year|link|small-business|new|current",
+   "market": "brazil",
+   "product": "subscription-first-year",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-first-year|marketplace|small-business|new|current",
+   "market": "brazil",
+   "product": "subscription-first-year",
+   "route": "marketplace",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-renewal|iap|standard|new|current",
+   "market": "brazil",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-renewal|alt|standard|new|current",
+   "market": "brazil",
+   "product": "subscription-renewal",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-renewal|link|standard|new|current",
+   "market": "brazil",
+   "product": "subscription-renewal",
+   "route": "link",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-renewal|marketplace|standard|new|current",
+   "market": "brazil",
+   "product": "subscription-renewal",
+   "route": "marketplace",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-renewal|iap|small-business|new|current",
+   "market": "brazil",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    },
+    {
+     "name": "Apple payment processing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-renewal|alt|small-business|new|current",
+   "market": "brazil",
+   "product": "subscription-renewal",
+   "route": "alt",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-renewal|link|small-business|new|current",
+   "market": "brazil",
+   "product": "subscription-renewal",
+   "route": "link",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Store services commission",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|brazil|subscription-renewal|marketplace|small-business|new|current",
+   "market": "brazil",
+   "product": "subscription-renewal",
+   "route": "marketplace",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "Core Technology Commission",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|rest-of-world|one-time|iap|standard|new|current",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|rest-of-world|one-time|iap|small-business|new|current",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|rest-of-world|subscription-first-year|iap|standard|new|current",
+   "market": "rest-of-world",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|rest-of-world|subscription-first-year|iap|small-business|new|current",
+   "market": "rest-of-world",
+   "product": "subscription-first-year",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|rest-of-world|subscription-renewal|iap|standard|new|current",
+   "market": "rest-of-world",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "standard",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "apple|rest-of-world|subscription-renewal|iap|small-business|new|current",
+   "market": "rest-of-world",
+   "product": "subscription-renewal",
+   "route": "iap",
+   "program": "small-business",
+   "install": "new",
+   "state": "current",
+   "components": [
+    {
+     "name": "App Store commission",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|standard|new|before",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|program|new|before",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|first-1m|new|before",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|standard|existing|before",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|program|existing|before",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|first-1m|existing|before",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|standard|new|before",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|program|new|before",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|first-1m|new|before",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|standard|existing|before",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|program|existing|before",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|first-1m|existing|before",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|standard|new|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|alt|standard|new|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|web|standard|new|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "web",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|program|new|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|alt|program|new|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|web|program|new|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "web",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|first-1m|new|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|alt|first-1m|new|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|web|first-1m|new|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "web",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|standard|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 25.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|alt|standard|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 25.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|web|standard|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "web",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|program|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|alt|program|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|web|program|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "web",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|play|first-1m|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|alt|first-1m|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|one-time|web|first-1m|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "one-time",
+   "route": "web",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|standard|new|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|alt|standard|new|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|web|standard|new|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "web",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|program|new|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|alt|program|new|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|web|program|new|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "web",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|first-1m|new|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|alt|first-1m|new|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|web|first-1m|new|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "web",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|standard|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|alt|standard|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|web|standard|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "web",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|program|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|alt|program|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|web|program|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "web",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|play|first-1m|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|alt|first-1m|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|united-states-uk-eea|subscription|web|first-1m|existing|after",
+   "market": "united-states-uk-eea",
+   "product": "subscription",
+   "route": "web",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|standard|new|before",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|program|new|before",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|first-1m|new|before",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|standard|existing|before",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|program|existing|before",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|first-1m|existing|before",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|standard|new|before",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|program|new|before",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|first-1m|new|before",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|standard|existing|before",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|program|existing|before",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|first-1m|existing|before",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|standard|new|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|alt|standard|new|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|web|standard|new|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "web",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|program|new|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|alt|program|new|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|web|program|new|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "web",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|first-1m|new|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|alt|first-1m|new|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|web|first-1m|new|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "web",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|standard|existing|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 25.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|alt|standard|existing|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 25.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|web|standard|existing|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "web",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|program|existing|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|alt|program|existing|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|web|program|existing|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "web",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|play|first-1m|existing|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|alt|first-1m|existing|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|one-time|web|first-1m|existing|after",
+   "market": "australia-japan",
+   "product": "one-time",
+   "route": "web",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|standard|new|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|alt|standard|new|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|web|standard|new|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "web",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|program|new|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|alt|program|new|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|web|program|new|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "web",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|first-1m|new|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|alt|first-1m|new|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|web|first-1m|new|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "web",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|standard|existing|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|alt|standard|existing|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|web|standard|existing|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "web",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|program|existing|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|alt|program|existing|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|web|program|existing|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "web",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|play|first-1m|existing|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": 5.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|alt|first-1m|existing|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|australia-japan|subscription|web|first-1m|existing|after",
+   "market": "australia-japan",
+   "product": "subscription",
+   "route": "web",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|standard|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|standard|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 26.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|program|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|program|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 26.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|first-1m|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|first-1m|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 11.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|standard|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|standard|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 26.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|program|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|program|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 26.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|first-1m|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|first-1m|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 11.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|standard|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|standard|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 11.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|program|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|program|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 11.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|first-1m|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|first-1m|new|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 11.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|standard|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|standard|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 11.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|program|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|program|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 11.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|first-1m|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|first-1m|existing|before",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 11.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|standard|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|standard|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|web|standard|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "web",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|program|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|program|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|web|program|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "web",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|first-1m|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|first-1m|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|web|first-1m|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "web",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|standard|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 25.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|standard|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 25.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|web|standard|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "web",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|program|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|program|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|web|program|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "web",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|play|first-1m|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|alt|first-1m|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|one-time|web|first-1m|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "one-time",
+   "route": "web",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|standard|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|standard|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|web|standard|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "web",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|program|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|program|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|web|program|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "web",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|first-1m|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|first-1m|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|web|first-1m|new|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "web",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|standard|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|standard|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|web|standard|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "web",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|program|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|program|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|web|program|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "web",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|play|first-1m|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|alt|first-1m|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|korea-turkey-south-africa|subscription|web|first-1m|existing|after",
+   "market": "korea-turkey-south-africa",
+   "product": "subscription",
+   "route": "web",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|standard|new|before",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|program|new|before",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|first-1m|new|before",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|standard|existing|before",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|program|existing|before",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 30.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|first-1m|existing|before",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|standard|new|before",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|program|new|before",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|first-1m|new|before",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|standard|existing|before",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|program|existing|before",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|first-1m|existing|before",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "before",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|standard|new|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|one-time|alt|standard|new|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|web|standard|new|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "web",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|program|new|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|one-time|alt|program|new|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|web|program|new|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "web",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|first-1m|new|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|one-time|alt|first-1m|new|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|web|first-1m|new|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "web",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|standard|existing|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 25.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|one-time|alt|standard|existing|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 25.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|web|standard|existing|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "web",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|program|existing|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|one-time|alt|program|existing|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 20.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|web|program|existing|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "web",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 15.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|play|first-1m|existing|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|one-time|alt|first-1m|existing|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|one-time|web|first-1m|existing|after",
+   "market": "rest-of-world",
+   "product": "one-time",
+   "route": "web",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|standard|new|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|subscription|alt|standard|new|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|web|standard|new|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "web",
+   "program": "standard",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|program|new|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|subscription|alt|program|new|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|web|program|new|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "web",
+   "program": "program",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|first-1m|new|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|subscription|alt|first-1m|new|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|web|first-1m|new|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "web",
+   "program": "first-1m",
+   "install": "new",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|standard|existing|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|subscription|alt|standard|existing|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "alt",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|web|standard|existing|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "web",
+   "program": "standard",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|program|existing|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|subscription|alt|program|existing|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "alt",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|web|program|existing|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "web",
+   "program": "program",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|play|first-1m|existing|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "play",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    },
+    {
+     "name": "Billing fee",
+     "pct": null
+    }
+   ],
+   "caveat": "Google has not announced the billing fee for this market. The service fee is published; the billing fee is not, so the net shown is a maximum before that fee."
+  },
+  {
+   "key": "google|rest-of-world|subscription|alt|first-1m|existing|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "alt",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  },
+  {
+   "key": "google|rest-of-world|subscription|web|first-1m|existing|after",
+   "market": "rest-of-world",
+   "product": "subscription",
+   "route": "web",
+   "program": "first-1m",
+   "install": "existing",
+   "state": "after",
+   "components": [
+    {
+     "name": "Service fee",
+     "pct": 10.0
+    }
+   ],
+   "caveat": null
+  }
+ ],
+ "license": "Free to use with attribution and the checked date."
+}
