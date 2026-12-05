@@ -1,0 +1,40 @@
+/* Blogger host overrides — loaded only by the HTML/JavaScript gadget on each
+   blog (storecut / platecut / dutycut), never by the static build. The stock
+   Blogger theme's post furniture is hidden so the page bodies built by
+   sites/*/build.py render exactly as they do on their own stylesheet.
+   Deleting the gadget and this <link> restores the stock theme untouched. */
+
+/* Sheet: the fragments are full-width sections; drop the stock container. */
+.page_body .centered { display: block !important; max-width: none !important; min-height: 0 !important; padding: 0 !important; }
+.centered-bottom { max-width: none !important; padding: 0 !important; }
+.page_body .widget { margin-bottom: 0 !important; }
+.page_body, .page, html, body { background: #fff !important; }
+.bg-photo-container, .bg-photo-overlay, .bg-photo { display: none !important; }
+
+/* Stock post furniture: the fragments carry their own headings, stamps,
+   bylines and citation blocks, so the theme's copies would be duplicates. */
+.post-title, .post-header, .post-footer, .post-bottom,
+.post-share-buttons, .jump-link, .blog-pager, .post-pagination,
+.post-filter-message, .main-heading, #comments, .comments,
+.item-view .return_link, .featured-post, .post-hero { display: none !important; }
+.post-outer-container, .post-outer, .post { margin: 0 !important; padding: 0 !important; border: 0 !important; }
+.post-body, .post-body.entry-content { font: inherit !important; color: inherit !important; padding: 0 !important; margin: 0 !important; }
+
+/* The gadget that loads this file lives in the sidebar; everything else the
+   stock theme put there repeats the pages' own navigation. */
+aside.sidebar-container { display: none !important; }
+
+/* Header: keep the blog title bar, drop the photographic backdrop and the
+   stock menu/search, which the page itself does not use. */
+.centered-top-container { background: #fff !important; box-shadow: none !important; border-bottom: 1px solid #dde2ec !important; }
+.centered-top-container .centered-top { margin: 0 auto !important; max-width: 1080px !important; min-height: 0 !important; padding: 10px 22px !important; }
+.centered-top-container .blog-name { margin: 0 !important; padding: 0 !important; }
+.centered-top-container .Header h1,
+.centered-top-container .Header h1 a { color: #10131c !important; font: 650 1.05rem/1.3 ui-sans-serif, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important; }
+.centered-top-container .Header p { display: none !important; }
+.centered-top-container .hamburger-menu, .centered-top-container .search { display: none !important; }
+.blog-name .PageList { margin: 4px 0 0 !important; padding: 0 !important; text-align: left !important; }
+.blog-name .PageList .tabs li a,
+.blog-name .PageList ul li a { color: #2a3040 !important; font: 500 .92rem/1.4 inherit !important; padding: 4px 8px !important; }
+
+
