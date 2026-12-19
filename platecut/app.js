@@ -356,7 +356,6 @@
     function chipOptions() {
       var market = marketOf(state.market), i;
       chips.innerHTML = "";
-      chips.children = chips.children || [];
       for (i = 0; i < market.sample_prices.length; i++) {
         var b = el("button", {"type": "button", "data-price": String(market.sample_prices[i])});
         b.textContent = market.symbol + market.sample_prices[i];
