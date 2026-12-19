@@ -592,6 +592,26 @@
         return;
       }
 
+      /* A negative price is not a sale: say what to type instead of showing a negative payout. */
+      if (price < 0) {
+        var askPrice = "Enter a price of $0.00 or more.";
+        setText("out-net", "-");
+        setText("out-sub", askPrice);
+        setText("out-take", "-");
+        setText("out-store", "-");
+        var badLines = document.getElementById("out-lines");
+        if (badLines) { badLines.innerHTML = ""; }
+        var badVerdict = document.getElementById("verdict");
+        if (badVerdict) { badVerdict.className = "verdict warn"; badVerdict.textContent = askPrice; }
+        var badBar = document.getElementById("out-split");
+        if (badBar) { badBar.innerHTML = ""; badBar.setAttribute("aria-label", askPrice); }
+        var badCaveat = document.getElementById("out-caveat");
+        if (badCaveat) { badCaveat.textContent = ""; badCaveat.style.display = "none"; }
+        writeState();
+        syncPresets();
+        return;
+      }
+
       setText("out-net", (!res.exact && res.total === 0) ? "not published"
         : (res.exact ? "" : "\u2264 ") + money(res.net));
       setText("out-sub", "of " + money(price) + " in " + m.name + ", " + storeName);

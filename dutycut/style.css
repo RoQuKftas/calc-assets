@@ -315,6 +315,11 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
 .post-index a:hover { color: var(--accent-dark); text-decoration: none; }
 
 /* Print ------------------------------------------------------------------- */
+/* Touch targets: presets and quick-price chips are worth a full-size tap on a phone. */
+@media (max-width: 560px) {
+  .chips button, .presets .preset, .presets button, .presets .pill { padding: 8px 13px; min-height: 34px; }
+}
+
 @media print {
   .site-header, .site-footer { display: none; }
   body { font-size: 11pt; }

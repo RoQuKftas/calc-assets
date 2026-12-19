@@ -262,7 +262,7 @@
     var marketSel = el("select", {"data-f": "market", "aria-label": "Market"});
     var planSel = el("select", {"data-f": "plan", "aria-label": "Plan"});
     var channelSel = el("select", {"data-f": "channel", "aria-label": "Channel"});
-    var priceInput = el("input", {"data-f": "price", type: "number", step: "0.5", min: "0",
+    var priceInput = el("input", {"data-f": "price", type: "number", step: "0.01", min: "0",
                                   inputmode: "decimal",
                                   "aria-label": mode === "reverse"
                                     ? "Target you keep per order" : "Order value"});
@@ -563,6 +563,28 @@
         return;
       }
 
+      /* A negative order value is not an order. Show the prompt instead of a negative payout. */
+      if (price < 0) {
+        setOut(root, "channel", channel.label);
+        var askMsg = "Enter " + (mode === "reverse" ? "a target" : "an order value") + " of " +
+          money(0, sym) + " or more.";
+        setOut(root, "net", "-");
+        setOut(root, "take", "-");
+        setOut(root, "keep", "-");
+        setOut(root, "needed", "-");
+        setOut(root, "sub", askMsg);
+        setOut(root, "split-caption", "");
+        var badList = find(root, "data-out", "lines");
+        if (badList) { badList.innerHTML = ""; }
+        var badVerdict = find(root, "data-out", "verdict");
+        if (badVerdict) { badVerdict.className = "verdict warn"; badVerdict.textContent = askMsg; }
+        var badBar = find(root, "data-split", "");
+        if (badBar) { badBar.innerHTML = ""; badBar.setAttribute("aria-label", askMsg); }
+        syncChips();
+        syncPresets();
+        return;
+      }
+
       var netText = (!res.exact && !res.publishedAny) ? "not published"
         : (res.exact ? "" : "\u2264 ") + money(res.net, sym);
 
@@ -711,7 +733,8 @@
         var next = parseHash();
         if (!next || !next.plan || !next.channel) { return; }
         var plan = planOf(next.plan), price = parseFloat(next.price);
-        if (!plan || plan.channels.indexOf(next.channel) === -1 || !isFinite(price)) { return; }
+        if (!plan || plan.channels.indexOf(next.channel) === -1 || !isFinite(price) ||
+            price < 0 || price > 1000000) { return; }
         state.platform = plan.platform;
         state.market = plan.market;
         state.plan = plan.id;

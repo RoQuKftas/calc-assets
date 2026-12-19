@@ -453,13 +453,13 @@
         els.origin = null;
       }
 
-      els.value = el("input", { type: "number", step: "1", min: "0", inputmode: "decimal",
+      els.value = el("input", { type: "number", step: "0.01", min: "0", inputmode: "decimal",
                                 "aria-label": "Goods value" });
       els.value.value = String(state.value);
       grid.appendChild(field("Goods value (" + d.currency + ")", els.value));
 
       if (d.fields.indexOf("freight") !== -1) {
-        els.freight = el("input", { type: "number", step: "1", min: "0", inputmode: "decimal",
+        els.freight = el("input", { type: "number", step: "0.01", min: "0", inputmode: "decimal",
                                     "aria-label": "Freight and insurance" });
         els.freight.value = String(state.freight);
         grid.appendChild(field("Freight and insurance (" + d.currency + ")", els.freight));
@@ -519,14 +519,14 @@
     }
 
     function readInto() {
-      if (els.value) { state.value = num(els.value.value, 0); }
-      if (els.freight) { state.freight = num(els.freight.value, 0); }
+      if (els.value) { state.value = Math.max(num(els.value.value, 0), 0); }
+      if (els.freight) { state.freight = Math.max(num(els.freight.value, 0), 0); }
       if (els.items) { state.items = Math.max(num(els.items.value, 1), 1); }
       if (els.product) {
-        state.product = els.product.value === "" ? null : num(els.product.value, 0);
+        state.product = els.product.value === "" ? null : Math.max(num(els.product.value, 0), 0);
       }
       if (els.extra) {
-        state.extra = els.extra.value === "" ? null : num(els.extra.value, 0);
+        state.extra = els.extra.value === "" ? null : Math.max(num(els.extra.value, 0), 0);
       }
     }
 
@@ -837,6 +837,19 @@
           render();
         });
       }
+
+      /* A negative amount is treated as 0 in the maths; when the field loses focus,
+         show that 0 in the field too so the number typed and the result agree. */
+      [els.value, els.freight, els.product, els.extra].forEach(function (input) {
+        if (!input) { return; }
+        input.addEventListener("blur", function () {
+          if (num(input.value, 0) < 0) {
+            input.value = "0";
+            readInto();
+            render();
+          }
+        });
+      });
     }
 
     touched = resume();
