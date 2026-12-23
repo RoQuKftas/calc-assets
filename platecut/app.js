@@ -426,6 +426,22 @@
       if (mode === "reverse") { return; }
       var bar = find(root, "data-split", "");
       if (!bar) { return; }
+      /* No component has a published rate: the headline says "not published", so the
+         bar must not paint a "you keep" share either. One hatched bar, said in words. */
+      if (!res.publishedAny) {
+        bar.innerHTML = "";
+        var unk = el("span", {"class": "seg missing", "data-part": "missing", "data-w": "100.00",
+                              "title": "No rate is published for this route"});
+        unk.style.width = "100%";
+        unk.textContent = "not published";
+        bar.appendChild(unk);
+        if (bar.setAttribute) {
+          bar.setAttribute("aria-label", "Share of a " + money(res.price, symbol()) +
+            " order: no commission is published for this route, so there is no share to show.");
+        }
+        setOut(root, "split-caption", "No commission is published for this route, so there is no share to show.");
+        return;
+      }
       var parts = barParts(res), kids = bar.childNodes || [], i, node;
       if (kids.length !== parts.fees.length + 1) {
         bar.innerHTML = "";
@@ -503,9 +519,14 @@
         lines.push("Target " + money(price, sym) + " per order \u2192 charge " +
                    (wanted === null ? "not published" : money(wanted, sym)));
       } else if (res) {
-        lines.push("Order " + money(price, sym) + " \u2192 you keep " +
-                   (res.exact ? "" : "at most ") + money(res.net, sym) +
-                   " (effective take " + pct(res.take) + ")");
+        if (!res.publishedAny) {
+          lines.push("Order " + money(price, sym) + " \u2192 you keep: not published (" +
+                     res.unknown.join(", ") + " not published)");
+        } else {
+          lines.push("Order " + money(price, sym) + " \u2192 you keep " +
+                     (res.exact ? "" : "at most ") + money(res.net, sym) +
+                     " (effective take " + pct(res.take) + ")");
+        }
       }
       if (res) {
         var i, c;

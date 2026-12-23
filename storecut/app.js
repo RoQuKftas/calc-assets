@@ -435,6 +435,21 @@
       if (!bar) { return; }
       bar.innerHTML = "";
       if (!res) { bar.setAttribute("aria-label", ""); return; }
+      /* No published rate: the headline says "not published", so the bar must not
+         claim "You keep 100%". One striped "not published" bar and an honest label. */
+      if (!res.exact && res.total === 0) {
+        var only = el("span", {"class": "seg keep est", "data-w": "100.0"});
+        only.style.width = "100.0%";
+        var onlyLabel = el("b");
+        onlyLabel.textContent = "not published";
+        only.appendChild(onlyLabel);
+        bar.appendChild(only);
+        bar.setAttribute("data-price", price.toFixed(2));
+        if (key) { bar.setAttribute("data-scenario", key); }
+        bar.setAttribute("aria-label", "Share of a " + money(price) +
+          " sale: no fee is published on this route, checked " + APPFEE.checked + ".");
+        return;
+      }
       var segs = [{role: "keep", pct: Math.max(0, 100 - res.total), label: "You keep"}];
       res.components.forEach(function (c) {
         if (!isMissing(c)) { segs.push({role: "fee", pct: c.pct, label: c.name}); }
@@ -474,8 +489,13 @@
       var install = sel.store === "google" ? findById(APPFEE.stores.google.installs, sel.install) : null;
       var lines = [];
       lines.push((APPFEE.site || "StoreCut") + " — " + storeData().name + ", " + m.name);
-      lines.push(money(res.price) + " sale → " + (res.exact ? "" : "at most ") + money(res.net) +
-                 " kept (total take " + pct(res.total) + ")");
+      if (!res.exact && res.total === 0) {
+        lines.push(money(res.price) + " sale → payout not published (" +
+                   res.unknown.join(", ") + " not published)");
+      } else {
+        lines.push(money(res.price) + " sale → " + (res.exact ? "" : "at most ") + money(res.net) +
+                   " kept (total take " + pct(res.total) + ")");
+      }
       res.components.forEach(function (c) {
         lines.push("  " + c.name + ": " + (isMissing(c) ? "not published" : pct(c.pct)));
       });
@@ -612,11 +632,12 @@
         return;
       }
 
-      setText("out-net", (!res.exact && res.total === 0) ? "not published"
+      var unpublishedAll = !res.exact && res.total === 0;
+      setText("out-net", unpublishedAll ? "not published"
         : (res.exact ? "" : "\u2264 ") + money(res.net));
       setText("out-sub", "of " + money(price) + " in " + m.name + ", " + storeName);
-      setText("out-take", pct(res.total));
-      setText("out-store", money(Math.max(price - res.net, 0)));
+      setText("out-take", unpublishedAll ? "not published" : pct(res.total));
+      setText("out-store", unpublishedAll ? "-" : money(Math.max(price - res.net, 0)));
 
       renderSplit(res, price, key);
 
@@ -651,6 +672,10 @@
           verdict.className = "verdict info";
           verdict.textContent = "Every rate on this route is published, so this net is exact. "
             + "Checked " + APPFEE.checked + ".";
+        } else if (unpublishedAll) {
+          verdict.className = "verdict warn";
+          verdict.textContent = "No rate is published for this route (" + res.unknown.join(", ")
+            + "), so this calculator prints no number for it.";
         } else {
           verdict.className = "verdict warn";
           verdict.textContent = "One fee on this route is not published: " + res.unknown.join(", ")
